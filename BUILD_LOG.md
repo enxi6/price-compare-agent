@@ -9460,3 +9460,98 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 155 — 2026-11-28: Daily refresh — 41 moves, 11 page-confirmed, ranking unchanged (194)
+
+- Meta sweep: the scheduled 10:52 PT cron run was killed mid-way
+  by a runtime restart (SIGTERM) with 314/600 raw files fetched;
+  resume pass fetched the remaining 286, 600/600 OK, 0 failed
+  (11,977 raw listings). Identified collection: full clean run,
+  82 offers, 71 models, 3 skips (Silarius Buds3 FE bundle title,
+  Heart Rate Monitors USA 404, Datavision Tab S10 FE Plus 404 —
+  same as yesterday; HyperX 429 resolved, OMEN OLED 27Q row back).
+  Snapshot: 2,508 offers, 517 models with quotes (prev 2,454 /
+  508). Corrected diff (after KNOWN_BAD rebuild): 41 moves, 392
+  new quotes, 332 disappeared. Identified: 2 moves (QuadCast 2 S
+  HyperX $149.99 -> $145.00; Tab A11+ Datavision $234.99 ->
+  $219.99), 1 new pair (HyperX OMEN OLED 27Q $399.99, back after
+  the 429), 0 gone; offers 80 -> 81. Site rebuilt (603 pages):
+  2,702 offers, 211 matched, 194 ranked, 538 models with offers.
+  Tests 57 pass.
+- Page-confirmed (7 cuts): Edge 1050 Dannyscycles $699.99 ->
+  $559.99 (JSON-LD InStock), Pixel 10 Pro Best Buy $749.99 ->
+  $699.99 (JSON-LD $699.99 InStock, Verizon activation price),
+  PartyBox 520 BrandsMart $699.95 -> $649.99 (JSON-LD InStock),
+  Bose TV Speaker Sweetwater $299 -> $259 ($40 off through
+  2027-01-03), Zone Vibe 100 Logitech $99.99 -> $75.99 (Special
+  Pricing, Graphite InStock), Shokz OpenRun $89.95 -> $77.95
+  (Grey Standard variant, OG $77.95), Xbox Wireless Headset
+  Microsoft $107.99 -> $90.61 (JSON-LD $90.61 — a cut, not the
+  rise the feed order suggested).
+- Page-confirmed (4 rises): PA279CRV ASUS $349 -> $469 (OG $469
+  InStock, promo ended), LinkBuds Open Crutchfield $205.77 ->
+  $228 (JSON-LD $228 InStock; $205.77 was Scratch & Dent),
+  35W adapter Adorama $69 -> $89 (JSON-LD InStock, UPC
+  194253299738, promo ended), MDR-MV1 Crutchfield $314.34 ->
+  $328 (JSON-LD $328 InStock; $418 minus $90).
+- Feed rows proven wrong: Focus Camera MDR-M1 $268 (live OG
+  $198.00 — feed picked up the struck-through was-price); Kohl's
+  Echo Show 8 $199.99 (live JSON-LD $99.99, OutOfStock; $199.99
+  is list price); Fleet Feet Forerunner 265 $449.99 (live OG
+  $299.99; $449.99 is list price); Silarius BT10 $441.99 (URL /
+  title is the 1-pack BT10W-1-PK, not the pinned 2-pack; the
+  $749.99 2-pack row stays); House of Scuba Descent $1,099.99
+  (title is the Descent Mk3i, a different model); JCPenney Dell
+  Pro 32 $639.00 (bundle with cables, not the standalone
+  monitor); Macy's PS5 Pro $1,941.99 (live JSON-LD $1,975.99,
+  marketplace-fulfilled — "Orders will not ship in Macy's
+  packaging"); Macy's Portal $299.99 (live JSON-LD $249.99);
+  Macy's Pulse Elite $199.00 (live JSON-LD $0.00, OutOfStock).
+  Comandato PartyBox 330 $572.09: comandato.com added to
+  BLOCKED_HOSTS (Ecuador, Spanish-language store; live JSON-LD
+  $573.09). Unverified: Alienware 16 Aurora Dell $1,749.99 ->
+  $2,649.99 is config churn (two Dell URLs, different configs —
+  the $900 swing flipped back from yesterday); Watch7 Tecisoft
+  $271.21 -> $455.16 (obscure merchant); all 5 Walmart moves
+  (bot wall, not re-attempted); Drtechpr rows x3 (Boombox 4
+  $449.00, Beats Solo 4 $199.00, AirPods 5 $149.99 — unverified
+  Shopify storefront, suspected-only); Fenix 9
+  Outdoorsportsexpress $949.99 -> $899.99 (obscure merchant);
+  Switch 2 Pro Controller ShopMyExchange $89.95 -> $39.95
+  (page returns no price in text; far below the $84.99 list);
+  WF-1000XM6 BuyDig $298 -> $248 (no price in page text);
+  Buds4 Pro Target $259.99 -> $219.99 (Target bot-check, not
+  re-attempted); Z Flip8 NFM $934.99 -> $974.99 (no price in
+  page text); HSTN Oakleysi $449 -> $479 (feed churn, $399/$479
+  rotation); Space A40 Soundcore $99.99 -> $79.99 (page shows
+  $99.99; $79.99 not in page text); Space Q45 Soundcore $149.99
+  -> $139.99 (page now redirects to the new Space 2 at $129.99 —
+  Q45 superseded, row likely stale); Pop Keys Dell $89.99 ->
+  $99.99 (Dell URL redirects to a generic accessories page).
+- Builder: +9 KNOWN_BAD (see build_snapshot.py 2026-11-28
+  block). +1 BLOCKED_HOSTS: comandato.com (Ecuador). No
+  CARRIED additions.
+- Rotation: Apple patrol — Apple-direct rows 19 -> 18.
+  Confirmed delistings at apple.com: iPhone 17 Pro Max (URL
+  redirects to the iPhone 18 Pro page; first noted 2026-11-21)
+  and AirPods 4 ANC (MXP93LL/A redirects to the AirPods 5 page
+  — superseded by AirPods 5 at $129). Pencil Pro still listed
+  at $129.00 InStock at apple.com — the feed drop is churn. New
+  Apple rows in the feed: iMac M6 24" Blue $1,499, Studio
+  Display XDR $3,299. MX Master 4 retailer hunt stays PAUSED
+  (user-nodded 2026-11-18). MacBook Pro 14 M6 UPC 195951080291
+  already verified in the catalog (2026-11-07, commit 2577c605)
+  — resolved, not pending.
+- Watch items: Macy's PS5 Pro page lists UPC 711719024538 for
+  the PS5 Pro — a second source for the pending PS5 Pro UPC
+  candidate (decision still awaits user nod; no catalog change
+  made). Silarius Buds3 FE $195.99 stale row persists in the
+  site union (identified stream has no expiry); NFM Studio
+  Display two-SKU confusion stands; Bose Lifestyle Ultra $899 /
+  $1,099 rows standing (config unresolved); Switch 2 carrying
+  case no rows (sold out); MacBook Neo zero offers; Quest 3S
+  256GB Prosimhq $381.99 is an unverified Shopify storefront —
+  suspected-only.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.

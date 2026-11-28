@@ -11,6 +11,37 @@ releases; breaking changes are called out in the release notes.
 
 ### Fixed
 
+- Daily refresh 2026-11-28: 41 price moves (after KNOWN_BAD
+  rebuild), 392 new quotes, 332 disappeared; snapshot 2,508
+  offers, 517 models with quotes (prev 2,454 / 508). The scheduled
+  10:52 PT run was killed mid-way by a runtime restart (SIGTERM)
+  with 314/600 raw files fetched; the resume pass fetched the
+  remaining 286, 600/600 OK. Page-confirmed cuts: Edge 1050
+  $699.99 → $559.99 (Dannyscycles, JSON-LD InStock), Pixel 10 Pro
+  $749.99 → $699.99 (Best Buy, Verizon activation), PartyBox 520
+  $699.95 → $649.99 (BrandsMart, JSON-LD InStock), Bose TV Speaker
+  $299 → $259 (Sweetwater, $40 off through 2027-01-03), Zone Vibe
+  100 $99.99 → $75.99 (Logitech, Special Pricing), Shokz OpenRun
+  $89.95 → $77.95 (Grey Standard variant), Xbox Wireless Headset
+  $107.99 → $90.61 (Microsoft). Page-confirmed rises: PA279CRV
+  $349 → $469 (ASUS, promo ended), LinkBuds Open $205.77 → $228
+  (Crutchfield; $205.77 was Scratch & Dent), 35W adapter $69 →
+  $89 (Adorama, promo ended), MDR-MV1 $314.34 → $328
+  (Crutchfield). Identified-stream: 2 moves (QuadCast 2 S HyperX
+  $149.99 → $145.00; Tab A11+ Datavision $234.99 → $219.99),
+  HyperX OMEN OLED 27Q $399.99 back after the 429. Feed rows proven
+  wrong: Focus Camera MDR-M1 $268 (live $198, feed took the
+  was-price), Kohl's Echo Show 8 $199.99 (live $99.99 OOS),
+  Fleet Feet Forerunner 265 $449.99 (live $299.99), Silarius BT10
+  $441.99 (1-pack, not the pinned 2-pack), House of Scuba Descent
+  $1,099.99 (Mk3i, different model), JCPenney Dell Pro 32 $639
+  (bundle with cables), Macy's PS5 Pro $1,941.99 (live $1,975.99,
+  marketplace-fulfilled), Macy's Portal $299.99 (live $249.99),
+  Macy's Pulse Elite $199 (live $0.00 OOS); comandato.com blocked
+  as a non-US (Ecuador) store. Apple patrol: Apple-direct rows
+  19 → 18; iPhone 17 Pro Max and AirPods 4 ANC confirmed delisted
+  at apple.com (superseded by iPhone 18 Pro and AirPods 5);
+  Pencil Pro still $129 InStock — feed churn.
 - Daily refresh 2026-11-27: 61 price moves (after KNOWN_BAD
   rebuild), 322 new quotes, 434 disappeared; snapshot 2,454
   offers, 508 models with quotes (prev 2,569 / 520). Page-confirmed
