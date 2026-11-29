@@ -9555,3 +9555,195 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 156 — 2026-11-29: Daily refresh — 50 moves, 34 page-confirmed (26 cuts, 8 rises), ranking unchanged (194)
+
+- Meta sweep: first pass stalled at 520/600 — 8 consecutive
+  180 s CLI timeouts (indices 520–527), child processes blocked
+  in unix_stream_read_generic on unnamed Unix sockets; direct
+  CLI calls for the same queries in fresh sessions finished in
+  ~2–3 s. Killed the sweep (SIGTERM), deleted the one 0-byte raw
+  file (gopro-lit-hero-4k60-black), re-ran sweep.py in a fresh
+  session: 80 new, 520 already present, 0 failed, 600/600 OK
+  (11,995 raw listings). Lesson: if the sweep stalls again, kill
+  and re-run in a fresh session, deleting 0-byte raw files first
+  (the sweep skips existing files, so a 0-byte file would poison
+  the snapshot). Identified collection: full clean run, 82
+  offers, 71 models, 3 skips — identical counts to 2026-11-28.
+  Snapshot: 2,491 offers, 518 models with quotes (prev 2,508 /
+  517). Excluded: title-mismatch 6,310; non-US/blocked 2,422;
+  known-bad 142; marketplace 258; prev-median-sanity 56.
+  Corrected diff (after three KNOWN_BAD rebuilds): 50 moves, 317
+  new quotes, 340 disappeared. Identified: 4 moves (HyperX OMEN
+  OLED 27Q $399.99 -> $499.99; Tab A11+ Datavision $219.99 ->
+  $234.99; Ultra Open Earbuds 2nd Gen Beach Camera $289 ->
+  $279; Xtreme 4 Rock & Soul $279.95 -> $269.95), 0 new, 0 gone;
+  offers 82, models 71. Site rebuilt (603 pages): 2,685 offers,
+  211 matched, 194 ranked, 536 models with offers. Tests 57
+  pass.
+- Page-confirmed cuts (26 rows): HP OMEN Transcend 32
+  $1,299.99 -> $599.99 at HP and at HyperX (JSON-LD InStock,
+  two-source confirmation); JBL Authentics 300 $499.95 ->
+  $279.95 (Urban Outfitters, OG InStock); Bose QC Headphones
+  2nd Gen $359 -> $219 (Crutchfield, Save $140); Kindle
+  Colorsoft $289.99 -> $169.99 (Target, JSON-LD InStock); GoPro
+  LIT Hero $269.99 -> $169.99 (BrandsMart, JSON-LD InStock,
+  CHDHF-132-AT); Oura Ring 5 Size 8 Silver $399 -> $299
+  (Target, JSON-LD InStock); Sony WH-CH720N $178 -> $99.99
+  (Focus Camera, 43% off); Sony ULT Tower 10 $799.99 -> $749.99
+  (Best Buy, Cyber Deal, JSON-LD InStock); JBL Vibe Beam 2
+  $64.95 -> $39.95 (Nordstrom, JSON-LD InStock); Oakley Meta
+  HSTN Clear $479 -> $399 (Lensabl, variants table: Clear $399
+  / Transitions $479 — feed variant rotation); Sony ULT FIELD 3
+  $144.95 -> $129.99 (Sony direct, carried, patrol-verified);
+  JBL PartyBox Encore Essential 2 $329.99 -> $199.99 (T-Mobile,
+  live browser); Sony WH1000XM4C $248 -> $198 (BuyDig, live
+  browser); Logitech G502 X $99.99 -> $49.99 (Electronic
+  Express, live browser, In Stock); Bose Sport Open Earbuds
+  $199 -> $189 at Beach Camera and at BuyDig (OG InStock);
+  JBL Xtreme 4 $279.95 -> $269.95 (Rock & Soul); Logitech G Pro
+  X Superlight 2C $161.49 -> $153.99 (Best Buy, Model
+  910-007518, JSON-LD InStock); HP OMEN 27QS G2 $229.99 ->
+  $224.00 (Best Buy, JSON-LD InStock); HyperX Cloud III
+  Black-Red $67.11 -> $57.99 (HyperX variants table: Black-Red
+  $57.99 is the correct variant price); HyperX QuadCast 2 S
+  $149.99 -> $145.00 (HP, Cyber Monday DOORBUSTER, JSON-LD
+  InStock). Price confirmed with stock caveats: DJI Osmo Pocket
+  3 $439 -> $373 (Samy's, live browser, Temporarily Out of
+  Stock, $66 rebate expires 11/30/2026); Logitech Pro X3
+  $249.99 -> $209.99 (NFM, JSON-LD OutOfStock); Razer Viper V3
+  Pro $119.99 -> $99.99 (P.C. Richard, JSON-LD OutOfStock);
+  Sony WH-CH520 $69.95 -> $57.98 (P.C. Richard, JSON-LD
+  OutOfStock).
+- Page-confirmed rises (8): Razer Leviathan V2 $99.99 ->
+  $249.99 (NFM, back to list; "In Stock in Omaha Store Only 3
+  Left!" but also "Not Currently Available (PB001)"); iPhone 17
+  Pro Max $1,099.99 -> $1,149.99 (Best Buy, carrier-activation
+  price — activation discount shrank $100 -> $50 off the
+  $1,199.99 comp; unlocked "connect later" $1,049.99);
+  Soundcore Space A40 $79.99 -> $99.99 (page shows $99.99 "Sale
+  Sold out" — back to list AND sold out); Shokz OpenDots Air
+  $69.99 -> $89.99 (NFM, JSON-LD InStock); Razer Basilisk V3 X
+  $40.99 -> $59.98 (NFM, JSON-LD InStock); ASUS ROG Strix Scope
+  II 96 Wireless $113.99 -> $129.99 feed, $131.99 live (black
+  and white, rog.asus.com JSON-LD InStock); Razer Kraken V4
+  $149.99 -> $159.99 (Best Buy, Sold by Best Buy, Save $20 off
+  $179.99). Lenovo Legion Pro 7 $3,099.99 -> $3,230.13 (Lenovo
+  page confirms $3,230.13, JSON-LD InStock — configurator price,
+  config churn, not a clean move). HyperX Cloud III Black
+  $67.11 -> $69.99 (variants table confirms $69.99 is the Black
+  price; the $57.99 feed row was Black-Red).
+- Feed rows proven wrong (+37 KNOWN_BAD, see
+  build_snapshot.py 2026-11-29 blocks; known-bad exclusions 104
+  -> 142): Walt's JBL Bar 1300X MK2 $1,349.90 and Bar 1000 MK2
+  $1,239.99 (3-yr Amber warranty bundles, not standalone —
+  live standalone $1,199.95 / $939.99, so the Bar 1300X
+  "$1,349.90 -> $1,199.95" and Bar 500 "$449.95 -> $399.95"
+  diff moves are feed artifacts, not real cuts); Walt's Bar 500
+  $449.95 (BAR-500-MK2 page, different model); Abt BlackShark
+  V3 Pro $219.99 (Xbox variant RZ04-05400300-R3U1; catalog pins
+  PC RZ04-05400100-R3U1; live page $249.99 anyway); Macy's
+  Lifestyle Ultra $1,998.00, Smart Ultra $999.00, TV Speaker
+  $299.00 (marketplace — "Orders will not ship in Macy's
+  packaging"; live JSON-LD $1,798 / $679 / $259); Macy's QC
+  Ultra Earbuds 2nd Gen $299.00 (Plum colorway, Adorama
+  marketplace; live JSON-LD $253.09); Summit Racing Fenix 8
+  Solar $1,071.99 (51mm case, part 010-02907-21, not the pinned
+  47mm Carbon Gray); Best Buy Moto G Stylus $472.60 (PANTONE
+  Surf the Web colorway, marketplace seller SpaceBound, Inc.)
+  and $512.37 (marketplace seller antonline; Best Buy's own
+  price on the page is $199.99); ASUS ZenWiFi BT8 $699.99 and
+  $849.99 (same ma1b4t 3-pack BT8(W-3-PK) page, not the pinned
+  2-pack); B&H Mac Studio M5 Max $3,799.00 (64GB/1TB config;
+  catalog pins 36GB/512GB); Best Buy Huntsman V3 Pro $249.99
+  (marketplace seller SPA LLC); Logitech Zone Vibe 100 $99.99
+  (list price; live "Special Pricing" $75.99); Bloomingdale's
+  LinkBuds Fit $228.00 (third-party seller); Best Buy Galaxy
+  Buds3 Pro $179.97 (marketplace seller Reliant Cellular Inc.);
+  Shokz OpenRun $89.95 (Blue variant; Grey Standard still
+  $77.95); BrandsMart OmniBook 3 $799.99 (different config
+  D3MZ5UA#ABA, Ryzen 3, 8GB/512GB); ASUS ROG Strix Scope II 96
+  RX $179.99 (live OG $113.99, Out of Stock); P.C. Richard
+  BlackWidow V4 X $89.99 (Minecraft Edition URL, not the
+  standard Green Switch); Corsair K70 CORE TKL $69.99 (K70 CORE
+  TKL WIRELESS Revival Series CH-914901E-NA-RV, not the pinned
+  wired CH-911911E-NA); B&H OmniBook 3 $429.00 / $519.00 /
+  $699.00 (hz0488nr / hz0588nr / hz0288nr configs, not the
+  pinned hz0788dx); HyperX Cloud III Black $57.99 (Black-Red
+  variant — variants table: Black $69.99, Black-Red $57.99);
+  Best Buy Superlight 2 $153.99 (URL is the Superlight 2C
+  product page, Model 910-007518); Crutchfield Bose Smart Ultra
+  $679.00 (live browser: $749.00, was $999.00, save $250.00);
+  Crutchfield Garmin Edge 850 $599.99 (live browser: $499.99,
+  was $599.99, sale $100 off); Crutchfield HW-Q990H $1,423.09
+  (live browser: Open Box price; new stock $1,497.99); Dell Pop
+  Keys Cosmos $89.99 (live browser: $99.99, MPN 920-011233
+  confirmed); Walmart Xbox Series X $1,249.00 (live browser:
+  marketplace seller BTP Beauty), $1,298.00 (PrimeGear Tech;
+  the listing is the Digital Edition, white, not the pinned
+  black disc version), $1,348.00 (VoltHeavenAMZ) — no Walmart
+  itself among the seller options on any of the three listings;
+  Walmart Momentum TW4 $249.95 (live browser: marketplace
+  seller Buy Top Tech); Walmart HyperX QuadCast 2 $118.49 (live
+  browser: marketplace seller IOT Warehouse, Fulfilled by
+  Walmart; Walmart's own $109.99 offer is Not Available / OOS).
+  CARRIED: Sony ULT FIELD 3 $129.99 (feed $144.95 row points at
+  a Sony blog URL; live Sony page SRSULT30/B $129.99 sale, list
+  $209.99, InStock).
+- Unverified: Oura Ring 5 Walmart $299 -> $399 (marketplace
+  churn suspected — every other Walmart row checked today
+  proved marketplace; seller not checked); HP OmniBook 3 @ HP
+  $519.99 -> $499.99 (config churn — HP rows include $879.99 /
+  $1,179.99 configs); Surface Laptop 13 2025 @ Walmart
+  $1,149.99 -> $1,129.99 (Walmart bot wall for text fetch; not
+  in the live-browser batch); sub-$5 moves (TUF M3 Gen II
+  $24.99 -> $29.99, Elite Series 2 Core White $149.99 ->
+  $144.99, Cloud III S $94.99 -> $99.69, 8BitDo SN30 Pro $34.99
+  -> $32.99, Edge 840 $358 -> $359, TUF VG27AQ3A $166 ->
+  $166.91, Xbox Stereo Headset Macy's $87.11 -> $87.47, Alarmo
+  $86.19 -> $86.21, Fire TV Stick 4K Max $65.72 -> $65.71).
+  New quote Ballersclubkickz Xbox Series X $790.00 — unverified
+  Shopify storefront, suspected-only.
+- Rotation: Sony patrol (live browser, 10:59–11:09 PT) — all 55
+  Sony catalog models checked at electronics.sony.com /
+  PlayStation Direct; 49 in stock, 6 not (DualSense White, PS5
+  Pro, PS5 Slim Digital 825GB, PS5 Slim 1TB, PULSE Elite,
+  WF-C700N). No delistings/redirects, no blocks. Changes vs the
+  2026-11-24 patrol: DualSense White $54 sale ended -> $74.00
+  and now Currently Unavailable at PlayStation Direct (no new
+  UPC evidence — price/stock signal only); ULT FIELD 5 $189.99
+  -> $179.99 sale (list $349.99); ULT FIELD 3 live $129.99 sale
+  (list $209.99), unchanged vs 2026-11-24, but Meta feed still
+  $144.95 (stale); PULSE Elite now shows $109 sale (list $149)
+  but still Currently Unavailable. Unchanged: WH-1000XM5 $198,
+  WH-1000XM6 $348, WF-1000XM6 $248, ULT FIELD 7 $349.99, BRAVIA
+  Bar 9 $1,399.99 sale; PS5 Pro $899 / PS5 Slim Digital $599 /
+  PS5 Slim 1TB $649 still Currently Unavailable; WF-C700N
+  $119.99 still out of stock. Sony Electronics "Cyber Monday
+  Sale — up to 55% off" (no end date shown); PlayStation Direct
+  deal end dates — DualSense controllers 12/07/2026, DualSense
+  Edge 12/14/2026, PULSE headsets + Access Controller
+  11/15–12/21/2026, 27" Gaming Monitor 12/31/2026. PS Direct
+  repeatedly showed a "session timed out, sign in again" dialog;
+  it did not block verification and no sign-in was used. Next
+  patrol: Nintendo. MX Master 4 retailer hunt stays PAUSED
+  (user-nodded 2026-11-18). MacBook Pro 14 M6 UPC 195951080291
+  already verified in the catalog (2026-11-07, commit 2577c605)
+  — resolved, not pending.
+- Watch items: Macy's PS5 Pro page lists UPC 711719024538 for
+  the PS5 Pro — a second source for the pending PS5 Pro UPC
+  candidate (decision still awaits user nod; no catalog change
+  made). Silarius Buds3 FE $195.99 stale row persists in the
+  site union (identified stream has no expiry); NFM Studio
+  Display two-SKU confusion stands; Bose Lifestyle Ultra $899 /
+  $1,099 rows standing (config unresolved); Switch 2 carrying
+  case no rows (sold out); MacBook Neo zero offers; Quest 3S
+  256GB Prosimhq $381.99 is an unverified Shopify storefront —
+  suspected-only. Xbox Series X now has no seller-direct Walmart
+  row at all (all four Walmart rows proved marketplace);
+  Ballersclubkickz $790.00 is a new unverified storefront row.
+  Samy's Pocket 3 $373 is Temporarily Out of Stock (rebate
+  expires 11/30/2026).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.

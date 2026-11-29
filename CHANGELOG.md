@@ -11,6 +11,81 @@ releases; breaking changes are called out in the release notes.
 
 ### Fixed
 
+- Daily refresh 2026-11-29: 50 price moves (after KNOWN_BAD
+  rebuild), 317 new quotes, 340 disappeared; snapshot 2,491
+  offers, 518 models with quotes (prev 2,508 / 517). The Meta
+  sweep stalled at 520/600 (8 consecutive 180 s CLI timeouts,
+  child processes blocked on Unix sockets); killed and re-ran in
+  a fresh session, 600/600 OK. Page-confirmed cuts: HP OMEN
+  Transcend 32 $1,299.99 → $599.99 (HP and HyperX, JSON-LD
+  InStock), JBL Authentics 300 $499.95 → $279.95 (Urban
+  Outfitters), Bose QC Headphones 2nd Gen $359 → $219
+  (Crutchfield), Kindle Colorsoft $289.99 → $169.99 (Target),
+  GoPro LIT Hero $269.99 → $169.99 (BrandsMart), Oura Ring 5
+  Size 8 Silver $399 → $299 (Target), Sony WH-CH720N $178 →
+  $99.99 (Focus Camera), Sony ULT Tower 10 $799.99 → $749.99
+  (Best Buy), JBL Vibe Beam 2 $64.95 → $39.95 (Nordstrom),
+  Oakley Meta HSTN Clear $479 → $399 (Lensabl, pinned Clear
+  variant), Sony ULT FIELD 3 $144.95 → $129.99 (Sony direct,
+  patrol-verified), JBL PartyBox Encore Essential 2 $329.99 →
+  $199.99 (T-Mobile), Sony WH1000XM4C $248 → $198 (BuyDig),
+  Logitech G502 X $99.99 → $49.99 (Electronic Express), Bose
+  Sport Open Earbuds $199 → $189 (Beach Camera and BuyDig), JBL
+  Xtreme 4 $279.95 → $269.95 (Rock & Soul), Logitech G Pro X
+  Superlight 2C $161.49 → $153.99 (Best Buy), HP OMEN 27QS G2
+  $229.99 → $224 (Best Buy), HyperX Cloud III Black-Red $67.11
+  → $57.99 (HyperX, correct variant), HyperX QuadCast 2 S
+  $149.99 → $145 (HP); DJI Osmo Pocket 3 $439 → $373 (Samy's,
+  price confirmed but Temporarily Out of Stock, rebate expires
+  11/30); Logitech Pro X3 $249.99 → $209.99 (NFM, price
+  confirmed, OutOfStock), Razer Viper V3 Pro $119.99 → $99.99
+  (P.C. Richard, price confirmed, OutOfStock), Sony WH-CH520
+  $69.95 → $57.98 (P.C. Richard, price confirmed, OutOfStock).
+  Page-confirmed rises: Razer Leviathan V2 $99.99 → $249.99
+  (NFM, back to list), iPhone 17 Pro Max $1,099.99 → $1,149.99
+  (Best Buy, carrier-activation price; unlocked $1,049.99),
+  Soundcore Space A40 $79.99 → $99.99 (back to list and sold
+  out), Shokz OpenDots Air $69.99 → $89.99 (NFM), Razer
+  Basilisk V3 X $40.99 → $59.98 (NFM), ASUS ROG Strix Scope II
+  96 Wireless $113.99 → $129.99 feed ($131.99 live), Razer
+  Kraken V4 $149.99 → $159.99 (Best Buy). Identified-stream: 4
+  moves (HyperX OMEN OLED 27Q $399.99 → $499.99; Tab A11+
+  Datavision $219.99 → $234.99; Ultra Open Earbuds 2nd Gen
+  Beach Camera $289 → $279; Xtreme 4 Rock & Soul $279.95 →
+  $269.95). Feed rows proven wrong: 37 new KNOWN_BAD entries —
+  Walt's JBL Bar 1300X MK2 $1,349.90 and Bar 1000 MK2 $1,239.99
+  (warranty bundles), Walt's Bar 500 $449.95 (BAR-500-MK2 page),
+  Abt BlackShark V3 Pro $219.99 (Xbox variant), Macy's
+  Lifestyle Ultra $1,998 / Smart Ultra $999 / TV Speaker $299
+  (marketplace), Macy's QC Ultra Earbuds $299 (Plum, Adorama
+  marketplace), Summit Racing Fenix 8 $1,071.99 (51mm case),
+  Best Buy Moto G Stylus $472.60 (wrong colorway, SpaceBound
+  marketplace) and $512.37 (antonline marketplace), ASUS
+  ZenWiFi BT8 $699.99 and $849.99 (3-pack page), B&H Mac Studio
+  $3,799 (64GB/1TB config), Best Buy Huntsman V3 Pro $249.99
+  (SPA LLC marketplace), Logitech Zone Vibe 100 $99.99 (list
+  price; live $75.99), Bloomingdale's LinkBuds Fit $228
+  (third-party seller), Best Buy Galaxy Buds3 Pro $179.97
+  (Reliant Cellular marketplace), Shokz OpenRun $89.95 (Blue
+  variant), BrandsMart OmniBook 3 $799.99 (wrong config), ASUS
+  Scope II 96 RX $179.99 (live $113.99 OOS), P.C. Richard
+  BlackWidow V4 X $89.99 (Minecraft Edition), Corsair K70 CORE
+  TKL $69.99 (wireless Revival), B&H OmniBook 3 $429 / $519 /
+  $699 (wrong configs), HyperX Cloud III Black $57.99
+  (Black-Red variant), Best Buy Superlight 2 $153.99 (2C page),
+  Crutchfield Bose Smart Ultra $679 (live $749), Crutchfield
+  Garmin Edge 850 $599.99 (live $499.99 was-price), Crutchfield
+  HW-Q990H $1,423.09 (open-box; new $1,497.99), Dell Pop Keys
+  $89.99 (live $99.99), Walmart Xbox Series X $1,249 / $1,298 /
+  $1,348 (marketplace sellers BTP Beauty / PrimeGear Tech /
+  VoltHeavenAMZ; the $1,298 listing is the Digital Edition),
+  Walmart Momentum TW4 $249.95 (Buy Top Tech marketplace),
+  Walmart HyperX QuadCast 2 $118.49 (IOT Warehouse marketplace).
+  Sony patrol: 55 models, 49 in stock; ULT FIELD 5 $189.99 →
+  $179.99 sale, ULT FIELD 3 $129.99 sale, DualSense White $74
+  (sale ended) and Currently Unavailable at PlayStation Direct,
+  PULSE Elite $109 sale but still unavailable, PS5 Pro / Slim
+  Digital / Slim 1TB still unavailable.
 - Daily refresh 2026-11-28: 41 price moves (after KNOWN_BAD
   rebuild), 392 new quotes, 332 disappeared; snapshot 2,508
   offers, 517 models with quotes (prev 2,454 / 508). The scheduled
