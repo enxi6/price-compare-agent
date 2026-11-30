@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T20:16:05.357160+00:00",
+    "generated_at": "2026-11-30T14:29:30.122224+00:00",
     "snapshot_date": "2026-11-29",
     "source_files": 69,
     "identified_source_files": 27,
     "models": 600,
     "verified_identifiers": 257,
     "pending_identifiers": 343,
-    "total_offers": 2685,
-    "matched_offers": 211,
-    "suspected_offers": 2474,
+    "total_offers": 2686,
+    "matched_offers": 214,
+    "suspected_offers": 2472,
     "verified_ranking_models": 194,
     "models_with_offers": 536,
     "note": "Latest snapshot per model (by collected_at) from the Meta Catalog stream, unioned with identifier-bearing quotes (Shopify public product JSON and browser-verified retailer spec pages). An offer enters the verified ranking only when its identifier matches the catalog's verified identifier for that exact variant; everything else is title-matched (suspected). Prices are as of their snapshot date; anything older than 24h needs re-check."
@@ -6873,6 +6873,19 @@
       },
       "offers": [
         {
+          "merchant": "Focus Camera",
+          "price": 99.99,
+          "title": "Sony WHCH720N Wireless Over the Ear Noise Canceling Headphones with 2 Microphones (Black)",
+          "url": "https://focuscamera.com/products/sony-whch720nb-audio-electronics-headphones-earbuds?variant=42152086634544",
+          "collected_at": "2026-11-30T14:26:00Z",
+          "identifier": "027242925397",
+          "identifier_kind": "UPC",
+          "source_tier": 4,
+          "source": "focuscamera.com public Shopify product JSON (fetched 2026-11-30; variant 42152086634544, SKU WHCH720NB, barcode 027242925397 matches catalog UPC, price $99.99, available true; added on user approval 2026-11-30)",
+          "in_stock": true,
+          "suspected": false
+        },
+        {
           "merchant": "Beach Camera",
           "price": 178.0,
           "title": "Sony Wireless Noise Cancelling Headphone, Black WHCH720N/B - none",
@@ -6884,19 +6897,6 @@
           "source": "shopify:beachcamera.com",
           "in_stock": true,
           "suspected": false
-        },
-        {
-          "merchant": "Focus Camera",
-          "price": 99.99,
-          "title": "Sony WHCH720N Wireless Over the Ear Noise Canceling Headphones with 2 Microphones (Black)",
-          "url": "https://focuscamera.com/products/sony-whch720nb-audio-electronics-headphones-earbuds?variant=42152086634544",
-          "collected_at": "2026-11-29T20:15:51.100058+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
         },
         {
           "merchant": "BuyDig",
@@ -18941,6 +18941,19 @@
       },
       "offers": [
         {
+          "merchant": "Sony",
+          "price": 129.99,
+          "title": "Sony ULT FIELD 3 Wireless Portable Speaker - Black",
+          "url": "https://electronics.sony.com/audio/speakers/all-speakers/p/srsult30-b",
+          "collected_at": "2026-11-30T14:28:00Z",
+          "identifier": "027242931886",
+          "identifier_kind": "UPC",
+          "source_tier": 4,
+          "source": "electronics.sony.com product page (live browser verified 2026-11-30; Model SRS-ULT30, gallery SRSULT30/B, Color Black selected, Sale Price $129.99 / Original $209.99, Add to Cart enabled, Free Delivery Est. Dec 1-2, Free Pickup ready today; added on user approval 2026-11-30)",
+          "in_stock": true,
+          "suspected": false
+        },
+        {
           "merchant": "Best Buy",
           "price": 209.99,
           "title": "Sony ULT FIELD 3 Wireless Speaker - Black",
@@ -18971,19 +18984,6 @@
           "price": 128.0,
           "title": "ULT FIELD 3 Wireless Speaker - Black",
           "url": "https://www.electronicexpress.com/catalog/568308/sony-srsult30b-ult-field-3-wireless-speaker-black",
-          "collected_at": "2026-11-29T20:15:51.100058+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Sony",
-          "price": 129.99,
-          "title": "Sony ULT Field 3",
-          "url": "https://www.sony.com/en/SonyInfo/blog/",
           "collected_at": "2026-11-29T20:15:51.100058+00:00",
           "identifier": null,
           "identifier_kind": null,
@@ -19036,6 +19036,19 @@
         "MPN": "SRSULT50/B"
       },
       "offers": [
+        {
+          "merchant": "Sony",
+          "price": 189.99,
+          "title": "Sony ULT FIELD 5 Wireless Portable Speaker - Black",
+          "url": "https://electronics.sony.com/audio/speakers/all-speakers/p/srsult50-b",
+          "collected_at": "2026-11-30T14:28:00Z",
+          "identifier": "027242931947",
+          "identifier_kind": "UPC",
+          "source_tier": 4,
+          "source": "electronics.sony.com product page (live browser verified 2026-11-30; Model SRS-ULT50, gallery SRSULT50/B, Color Black selected, Sale Price $189.99 / Original $349.99, sale price $10 above 2026-11-29 patrol $179.99, live price written per add-time rule; Add to Cart enabled, Free Delivery Est. Dec 1-2, Free Pickup ready today; added on user approval 2026-11-30)",
+          "in_stock": true,
+          "suspected": false
+        },
         {
           "merchant": "Best Buy",
           "price": 349.99,

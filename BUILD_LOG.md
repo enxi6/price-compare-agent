@@ -9747,3 +9747,25 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 157 — 2026-11-30: Three Cyber Monday hand rows added (user-nodded), matched 211 → 214, ranking stays 194
+
+- User approved "三行都加" 2026-11-30 06:26 PT. Add-time live
+  re-verification 06:26–06:28 PT: Focus Camera WH-CH720N Shopify
+  JSON re-fetched ($99.99, available true, barcode matches);
+  Sony pages live-browser verified (text fetch 403s on both).
+- Rows: ULT FIELD 3 Sony direct $129.99 (list $209.99, Add to
+  Cart enabled; real URL /p/srsult30-b — unhyphenated slug 404s;
+  feed row's blog URL already KNOWN_BAD); ULT FIELD 5 Sony direct
+  $189.99 (list $349.99 — patrol said $179.99, live price $10
+  higher, live price written per add-time rule); WH-CH720N Focus
+  Camera $99.99 (variant 42152086634544, SKU WHCH720NB).
+- Correction delivered first: the 2026-11-29 week-ahead message
+  wrongly said all Cyber Monday drops were on unverified models.
+  A queued draft claiming ranking 194 → 196 was also wrong and
+  was not delivered — all three models were already ranked, so
+  ranking stays 194; matched 211 → 214, total 2,685 → 2,686.
+- Hand file 139 → 140 entries (40 insertions, 0 deletions).
+  Snapshot rebuilt, site rebuilt (603 pages), tests 57 passed.
+  DECISIONS 092. No catalog identifier changes, no models added,
+  no Amazon touch, no spending.

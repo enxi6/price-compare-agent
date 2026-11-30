@@ -9,6 +9,15 @@ releases; breaking changes are called out in the release notes.
 
 ## [Unreleased]
 
+### Added
+
+- Three Cyber Monday hand rows (2026-11-30, user-approved):
+  Sony ULT FIELD 3 direct $129.99 (was $209.99), Sony ULT
+  FIELD 5 direct $189.99 (was $349.99; patrol said $179.99,
+  live price $10 higher at add time), Sony WH-CH720N Focus
+  Camera $99.99 (was $178.00). Matched offers 211 → 214;
+  ranking stays 194 (all three models already ranked).
+
 ### Fixed
 
 - Daily refresh 2026-11-29: 50 price moves (after KNOWN_BAD
