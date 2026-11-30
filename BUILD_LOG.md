@@ -9769,3 +9769,168 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
   Snapshot rebuilt, site rebuilt (603 pages), tests 57 passed.
   DECISIONS 092. No catalog identifier changes, no models added,
   no Amazon touch, no spending.
+
+## 158 — 2026-11-30: Daily refresh — 53 moves, 33 page-confirmed (11 cuts, 22 rises), ranking unchanged (194)
+
+- Meta sweep: first pass SIGTERM'd at 363/600 after ~21 min
+  (runtime kill, no CLI failures, no FAIL lines); deleted the
+  one 0-byte raw file (logitech-g515-lightspeed-tkl-tactile),
+  re-ran sweep.py in a fresh session: 237 new, 363 already
+  present, 0 failed, 600/600 OK (11,995 raw listings). Lesson
+  (same as 2026-11-28): a long sweep can be killed by the
+  runtime around 21 min — the resume pass is the recovery, and
+  0-byte raw files must be deleted first. Identified collection:
+  full clean run, 81 offers, 70 models, 4 skips (new: Razer
+  Kraken V4 Pro @ Beach Camera product JSON 404s; the other 3
+  are the same as 2026-11-29). Snapshot: 2,441 offers, 512
+  models with offers (prev 2,491 / 518). Excluded:
+  title-mismatch 6,372; non-US/blocked 2,432; known-bad 164;
+  marketplace 254; prev-median-sanity 52; price-sanity 2.
+  Corrected diff (after three KNOWN_BAD rebuilds): 53 moves, 345
+  new quotes, 374 disappeared. Identified: 0 moves, 0 new, 1
+  gone (Kraken V4 Pro Beach Camera); offers 81, models 70. Site
+  rebuilt (603 pages): 2,638 offers, 214 matched, 194 ranked,
+  534 models with offers. Tests 57 pass.
+- Page-confirmed cuts (11): Sony WF-1000XM5 $329.95 -> $178.99
+  (P.C. Richard, JSON-LD OutOfStock); Samsung Smart Monitor
+  M70F 43 $514.99 -> $411.99 (Target, JSON-LD InStock) and
+  $499.99 -> $399.99 (Beach Camera, sold by Beach Camera);
+  Garmin Venu 4 $549.99 -> $449.99 (Fleet Feet, catalog
+  $449.99 sale / $549.99 list, exact variant 42473188589627);
+  iPhone 17 Pro Max $1,149.99 -> $1,099.99 (Best Buy, unlocked
+  "connect later"; carrier-activated $999.99); HP 920 mouse
+  $114.99 -> $64.99 (HP direct, InStock); Soundcore Liberty 4
+  NC $99.99 -> $69.99 (carried black variant 42843160608958,
+  was $99.99, InStock — the feed's $79.99 row is Clear White);
+  Razer Kraken V4 $149.99 -> $129.00 (NFM, JSON-LD InStock);
+  Bose SoundLink Micro 2nd Gen $99.99 -> $79.99 (HSN, price
+  confirmed but sold out); Anker Nano Charger 70W $39.99 ->
+  $25.99 (Anker, price confirmed, "Sale Sold out" text);
+  GoPro Hero13 $666.41 -> $626.84 (Tecisoft, in stock; part
+  CHDHX-131-TH — the -TH suffix is unchecked, watch item).
+- Page-confirmed rises (22): JBL PartyBox Club 120 $279.95 ->
+  $449.99 (Downey Camera, Club 120 variant, InStock);
+  Technics AZ100 $150.00 -> $299.95 (ListenUp, in stock);
+  GoPro LIT Hero $169.99 -> $269.99 (BrandsMart, back to list,
+  InStock, CHDHF-132-AT) and $169.99 -> $197.00 (B&H, Holiday
+  Savings $72.99, was $269.99); Samsung Smart Monitor M70F 32
+  $299.99 -> $399.99 (Samsung, JSON-LD InStock); Sony BRAVIA
+  Bar 9 $1,398 -> $1,498 (Audio Advice, JSON-LD InStock); Sony
+  ULT Tower 9 $648 -> $748 (Crutchfield, InStock, ships free);
+  Oakley Meta HSTN $359.20 -> $449.00 (Bigdogtackle, PRIZM
+  BLACK / DEEP WATER variant); Razer BlackWidow V4 75 $129.99
+  -> $199.99 (Abt, JSON-LD InStock); HyperX Cloud Alpha
+  Wireless $44.99 -> $108.99 (HyperX, Black-Red variant
+  42135502422173 — yesterday's $44.99 was not this variant);
+  Anker Prime Power Bank 20K $119.99 -> $179.99 (Anker, price
+  confirmed; page text "Sold out" vs OG InStock conflict);
+  Shokz OpenDots 2 $139.95 -> $199.95 (Confluence Running);
+  Pixel 10 Pro $699.99 -> $749.99 (Best Buy, AT&T Activate
+  Today; $20.83/mo x 36 is financing, full price $1,049.99;
+  unlocked "connect later" not shown on this SKU); Samsung
+  Buds4 Pro $219.99 -> $259.99 (Target, JSON-LD InStock);
+  Razer Huntsman V3 Pro $149.99 -> $184.99 (NFM, JSON-LD
+  InStock); Logitech G309 $59.99 -> $89.99 (Logitech direct,
+  InStock — Abt still shows $59.99 rebate price); Shokz
+  OpenRun Air 2 $99.95 -> $129.95 (Confluence Running);
+  Corsair K65 Pro Mini $79.99 -> $99.99 (Best Buy, Sold by
+  Best Buy, InStock); Sony MDR-7506 $99.99 -> $114.99
+  (Glazer's Camera, InStock); Sony LinkBuds Open $228.00 ->
+  $239.99 (Beach Camera, sold by Beach Camera); Soundcore
+  Space Q45 $139.99 -> $149.99 (Soundcore, price confirmed,
+  SOLD OUT); Logitech MX Mechanical $136.89 -> $142.99
+  (Ultimate Ears, special pricing, was $179.99, InStock).
+- Unverified (2, sign-in gates, no workaround attempted):
+  Razer Wolverine V3 Pro $179 -> $299 (ShopMyExchange, "Log in
+  for Exchange pricing"); Oakley Meta HSTN $479 -> $449
+  (Oakley SI, members-only pricing, no price for signed-out
+  visitors). Sub-$5 moves (Z Flip8 $974.99 -> $969.99 at NFM,
+  MX Vertical $90.12 -> $93.99 at Walmart, Cloud III Black
+  $69.99 -> $67.11 at HyperX, Venu 4 $601.17 -> $598.50 at
+  Gemsjewellers, Joy-Con 2 Charging Grip $39.88 -> $37.50 at
+  Walmart, MDR-MV1 $458 -> $456 at Kmraudio, Stealth Pro II
+  $244.99 -> $246.99 at NFM, MDR-MV1 $329.99 -> $328 at B&H,
+  WH-CH720N $179.95 -> $178 at P.C. Richard, Kraken V4 X $48.99
+  -> $48 at NFM, Switch 2 Pro Controller $74.12 -> $73.70,
+  Alarmo $86.21 -> $85.82 and Switch Pro Controller $57.99 ->
+  $57.66 at Playpeak, WF-C710N $80.34 -> $80.59 at Target,
+  QuadCast 2 $119 -> $118.87 at HP, Echo Show 8 $156.55 ->
+  $156.63 and Fitbit Inspire 3 $94.40 -> $94.36 and WH-1000XM4C
+  $230.79 -> $230.75 at Best Buy).
+- Feed rows proven wrong (+36 KNOWN_BAD, see
+  build_snapshot.py 2026-11-30 blocks; known-bad exclusions 124
+  -> 164): all five Walmart rows are marketplace sellers (HP
+  920 sold by HP; Surface Laptop 13 by antonline, Platinum not
+  Ocean; Alarmo by Gamechest, Multicolor; Legion Go 2 by
+  GreatDeals Electronics; Xbox Stereo Headset by TechEase, 20th
+  Anniversary SE); Lenovo Legion Pro 7 $4,419.99 (configurator,
+  live starting price $3,139.96); Sonos Era 100 $358.00
+  (2-speaker pair); Walt's Bar 500 $474.99 (BNDL warranty
+  bundle); Technics AZ100 $299.99 (live $149.99 OOS); Focus
+  Camera XM5 $328.00 (Silver variant); MusicArts MDR-MV1
+  $399.99 (live $329.99); Target Anker Docking Station $299.99
+  (live $239.99 sale); Keychron K2 HE $159.99 (Resin Edition
+  K2H-F1R); Abt G309 $89.99 (live $59.99 rebate); Macy's
+  Colorsoft $279.99 (live $259.99) and $289.99 (second listing,
+  marketplace-fulfillment note); HyperX Cloud III Black-Red
+  $67.11 (White variant); Adorama Bose TV Speaker $264.99
+  (wall-mount kit) and $299.99 (universal-mounts bundle); HP
+  OmniBook 3 $519.99 (hz0188nr), $879.99 (hz0388nr), $1,179.99
+  (hz0688nr) and B&H $399.00 (hz0488nr); Corsair Scimitar
+  $59.99 (Revival Series -RV); Target Xbox controller $56.27
+  (Beach Camera via Target Plus); Westenditstore Pro X TKL
+  $226.56 (White variant); T-Mobile Clip 5 $49.99 (live $79.99);
+  ASUS Scope II 96 $96.00 (live $131.99, both colors); Crutchfield
+  MDR-MV1 $298.62 (live new $328.00); Samy's Pocket 3 $439.00
+  (live payable $373.00, rebate expires 11/30/2026 — the carry
+  and this KNOWN_BAD entry must be removed 2026-12-01);
+  Soundcore Liberty 4 NC $79.99 (Clear White variant); NFM Tab
+  S10 Lite $394.99 (live $294.99); NFM Wolverine V3 Pro $166.99
+  (live $132.99); Kits HSTN $449.00 (black-polarized, not
+  clear); Electronics Expo Tour One M3 $199.95 (Blue variant).
+  CARRIED: Soundcore Liberty 4 NC black $69.99; Electronics
+  Expo Tour One M3 black $149.95 (was $199.95 Blue row); Samy's
+  Pocket 3 $373.00 (rebate still active today).
+- Rotation: Nintendo patrol (live browser, 10:58–11:09 PT) —
+  all 18 Nintendo catalog models checked at nintendo.com/us/
+  store; no price changes vs the 2026-11-29 feed (all 12 feed
+  prices match). 14 in stock (OLED White/Neon $399.99, Switch
+  Lite Turquoise $229.99, Switch 2 $499.99, Switch 2 Pro
+  Controller $89.99, Joy-Con 2 pair $99.99, Joy-Con pair $89.99,
+  Switch Neon $339.99, Switch Pro Controller $79.99, Switch 2
+  Camera $54.99, Switch 2 Dock Set $124.99, Joy-Con 2 Charging
+  Grip $39.99, Alarmo $109.99, Joy-Con 2 Wheel Set $24.99);
+  N64 Controller $54.99 and Switch 2 GameCube Controller $69.99
+  listed but NSO sign-in gated (stock unverifiable without
+  sign-in); Switch 2 Carrying Case has no live plain listing
+  (only the Zelda 40th Anniversary Edition, $39.99, SOLD OUT)
+  and All-in-One Carrying Case has no listing at all; Alarmo
+  lists red only, no black variant found. Promos: no Cyber
+  Monday banner; Switch 2 + Mario Kart World Bundle $499.99
+  (was $549.99) "on sale for Black Friday!", no end date;
+  Adventure Awaits Sale ends 12/2 11:59 p.m. PT (digital games
+  only). Next patrol: Apple. MX Master 4 retailer hunt stays
+  PAUSED (user-nodded 2026-11-18). MacBook Pro 14 M6 UPC
+  195951080291 already verified in the catalog (2026-11-07) —
+  resolved, not pending.
+- Watch items: REMOVE the Samy's Pocket 3 $373.00 carry and the
+  Samys $439.00 KNOWN_BAD entry on 2026-12-01 (rebate ends
+  11/30); Macy's Colorsoft rows carry the "will not ship in
+  Macy's packaging" note — seller determination still pending
+  if the feed returns a Macy's Colorsoft row; Best Buy OmniBook
+  3 $851.49 (Snapdragon X1 config) still unverified as a config;
+  Apple Watch Ultra 3 $9.99 at Thinlinesanctuary is a junk row
+  (suspected-only); Silarius Buds3 FE $195.99 stale row persists
+  in the site union (identified stream has no expiry); NFM
+  Studio Display two-SKU confusion stands; Bose Lifestyle Ultra
+  $899 / $1,099 rows standing (config unresolved); Switch 2
+  carrying cases no rows (sold out / delisted); MacBook Neo zero
+  offers; Quest 3S 256GB Prosimhq $381.99 is an unverified
+  Shopify storefront — suspected-only; Ballersclubkickz Xbox
+  Series X $790.00 is a new unverified storefront row; Kraken
+  V4 Pro Beach Camera product JSON 404s (delisted or renamed —
+  identified stream lost the row); Tecisoft Hero13 part
+  CHDHX-131-TH (-TH suffix unchecked for US-market fit).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
