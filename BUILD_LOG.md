@@ -9949,3 +9949,134 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
   2,638. Site rebuilt (603 pages), tests 57 passed.
   DECISIONS 093. No catalog identifier changes, no models added,
   no Amazon touch, no spending.
+
+## 160 — 2026-12-01: Daily refresh — 192 moves, Cyber Monday promo wave ends, ranking unchanged (194)
+
+- Meta sweep: 600/600 calls OK, 0 failed (11,987 raw listings).
+  Interrupted by a runtime restart at 428/600 (8 CLI timeouts,
+  180 s each); the resume pass fetched the remaining 171, 0
+  failed. One raw file (logitech-brio-500-graphite) was empty —
+  the restart killed its CLI call mid-write while the file
+  already existed, so the resume skipped it; re-fetched by hand
+  (20 listings). Identified stream: 70 models, 81 offers,
+  4 skipped (Beach Camera Kraken V4 Pro product JSON 404s —
+  same as 11-30 watch item; Silarius Buds3 FE title is a "Pack
+  of 10" bundle; Heart Rate Monitors USA Vivoactive 6 404;
+  Datavision Tab S10 FE+ 404).
+- Snapshot: 2,469 offers, 512 models with quotes (prev 2,441 /
+  512). 192 price moves: 29 cuts, 163 rises; 358 new quotes,
+  338 disappeared. Exclusions: title-mismatch 6,286, known-bad
+  144, non-us/blocked 2,504, marketplace 257, prev-median-sanity
+  51, price-sanity 0 (after rebuild). The rises are the Cyber
+  Monday promo wave ending (biggest: ROG Strix G16 Walmart
+  $2,109.97 → $2,519.97, LG C6 RC Willey $1,399.99 → $1,699.99,
+  Sonos Arc Ultra Bloomingdale's $849 → $1,099, S90H Abt /
+  Thebigscreenstore $1,397.99–$1,399 → $1,597.99–$1,599, Bose
+  Lifestyle Ultra QVC $899.98 → $1,099, PS5 Pro Macy's
+  $1,790.99 → $1,984.99, Legion 5a Lenovo $1,559.96 →
+  $1,749.99).
+- Page-confirmed cuts: JBL Xtreme 4 $379.95 → $269.95
+  (Electronics Expo, Black $269.95 in stock; the feed URL's
+  variant ID is Blue, Black is 43797157609647, same price),
+  Logitech G309 $89.99 → $59.99 (Logitech direct, Black, in
+  stock), Bose Smart Soundbar 600 $399 → $369 (Beach Camera,
+  in stock; BuyDig also $369, not page-checked). Page-confirmed
+  rises: Mac Studio M5 Max 36GB/512GB $2,299 → $2,449 (B&H,
+  MHL64LL/A, list $2,499 less $50 holiday coupon, in stock),
+  Technics AZ100 $149.99 → $299.99 (Best Buy, EAH-AZ100-K,
+  in stock). Bose Smart Ultra $629 → $599 NOT confirmed —
+  bose.com text fetch carries no price; feed-reported only.
+- Falsified by page checks (+18 KNOWN_BAD, two rebuilds):
+  B&H Studio Display $1,999 is MFEW4LL/A tilt-and-height
+  (UPC 195950528794; configurator: tilt-only $1,599) — the
+  "+$500 rise" was the wrong config at a new price (was
+  $1,799, already KNOWN_BAD); NFM Beats Solo 4 page JSON-LD
+  $199.95, not $99.95; BuyDig U4025QW page $1,599.00, not
+  $1,549; RC Willey S90H 65 page JSON-LD $1,599.99, not
+  $1,899.99 (real move $1,399.99 → $1,599.99, but the feed
+  never returned the $1,599.99 row); HyperX Cloud Alpha
+  Wireless $59.99 sits on the WIRED Cloud Alpha page (variant
+  41031691239581; wireless Black-Red is $108.99 live); Bose
+  Smart Ultra $899 row points at the Lifestyle Ultra page
+  (LSULT-SOUNDBAR); Walmart ULT Tower Max $1,498 is
+  marketplace seller Datavision Computer Video, not Walmart;
+  Walmart Pixel 10a $399.99 is a Restored unit from
+  marketplace seller YYWireless, New out of stock; Best Buy
+  Pixel 10a $549 row is titled Fog, not pinned Obsidian; Best
+  Buy OmniBook 3 $799.99 is sold & shipped by HP Inc
+  (marketplace) and shows no 14-hz0xxx model number; B&H
+  OmniBook 3 $499 is config 14-hz0288nr and ThinkEdu $599.99
+  is 14-hz0188nr, neither the pinned 14-hz0788dx.
+- Poisoned prev-median anchors (+7 KNOWN_BAD, first rebuild):
+  the 11-30 snapshot held ONLY junk rows for three models,
+  whose median dropped every real row today — Watch Ultra 3
+  (sole row Thinlinesanctuary $9.99), Cobra Pro (sole row
+  Zeroedincontroller $14.99 thumbsticks), Pixel 10a (all five
+  rows were phone cases, $18.99–$65.00). Excluding the junk
+  rows from the anchor restored: Ultra 3 Mikestechshop $799
+  (Apple's own $799 rows never reach the snapshot — the
+  /go/product/ URLs carry no title for the builder's check;
+  pre-existing gap), Cobra Pro Razer-direct $129.99 Black
+  (RZ01-04660100-R3U1), Pixel 10a Walmart $399.99 / Total
+  Wireless $449.99 / Best Buy $549 — of which Walmart was
+  then falsified (refurb) and Best Buy was Fog, leaving
+  Total Wireless $449.99 prepaid as the model's only row.
+  Builder gaps noted: (1) dedupe on (merchant, price) keeps
+  the shortest URL and collapses colorways at equal price —
+  the real Obsidian $549 row lost to the Fog URL; (2) the
+  config check does not parse hz-numbers, so wrong-config
+  OmniBook 3 rows (hz0288nr/hz0188nr) slipped through; (3)
+  the bundle-word filter misses bundle SKUs whose titles say
+  "Includes ..." — Quest 3S Best Buy $498 → $379 is a bundle
+  SKU switch (Batman bundle → GOLF+ bundle), same bundle as
+  Target's standing $297.49 row, not a standalone cut; the
+  model's real story is the $296.99 Cyber Monday standalone
+  prices at B&H/Meta/Beach Camera ending (rows disappeared,
+  now $349+). Pixel 10 Pro Best Buy $749.99 → $699.99 is a
+  new Verizon carrier-activated row (AT&T $749.99 unchanged);
+  no unlocked row exists in either snapshot.
+- Rotation: Apple patrol (live browser, 11:04 PT) — 15 of 18
+  Apple-direct rows live at feed prices, all in stock (AirPods
+  Pro 3 $249, AirPods 5 $129, MBP M6 $1,999, iPad Air 11 $749,
+  AirPods Max 2 $549, Watch S12 42mm $399, Watch Ultra 4 $799,
+  Studio Display $1,599, Studio Display XDR $3,299, Pencil Pro
+  $129, Pencil USB-C $79, Watch SE3 44mm $279, TV 4K $299,
+  HomePod mini 2 $149, HomePod 2 $349, iPhone Air $1,099).
+  Delisted: AirPods 4 ANC (MXP93LL/A → "no longer available",
+  superseded by AirPods 5), iPhone 17 Pro 256GB (buy page
+  redirects to generic buy-iphone, absent from model list;
+  NEW since the 11-28 patrol), iPhone 17 Pro Max (404 today,
+  not the 11-28 redirect). Successors iPhone 18 Pro / Pro Max
+  from $1,199. Next patrol: Sony. MX Master 4 retailer hunt
+  stays PAUSED (user-nodded 2026-11-18). MacBook Pro 14 M6 UPC
+  resolved (2026-11-07) — not pending.
+- Samy's Pocket 3: the -$66 rebate was EXTENDED — live page
+  2026-12-01 says "Rebate Expires 12/09/2026", payable still
+  $373.00. The planned removal of the $373 carry and the Samys
+  $439 KNOWN_BAD entry did NOT happen today; both stay, removal
+  moves to 2026-12-10. build_snapshot.py comments and the carry
+  title updated to the 12/09 expiry.
+- Watch items: Macy's Colorsoft rows carry the "will not ship
+  in Macy's packaging" note — seller determination still pending
+  if the feed returns a Macy's Colorsoft row; Best Buy OmniBook
+  3 $851.49 (Snapdragon X1 config) still unverified as a config
+  (no 14-hz0xxx on the page); Apple Watch Ultra 3 $9.99 junk row
+  gone from the feed but its $799 Mikestechshop row is an
+  unverified Shopify storefront — suspected-only; Silarius
+  Buds3 FE $195.99 stale row persists in the site union
+  (identified stream has no expiry); NFM Studio Display two-SKU
+  confusion stands; Bose Lifestyle Ultra $899 / $1,099 rows
+  standing (config unresolved); Switch 2 carrying cases no rows
+  (sold out / delisted); MacBook Neo zero offers; Quest 3S
+  256GB Prosimhq $381.99 → $499.99 is an unverified Shopify
+  storefront row — suspected-only; Ballersclubkickz Xbox
+  Series X $790.00 is a new unverified storefront row; Kraken
+  V4 Pro Beach Camera product JSON 404s (identified stream lost
+  the row); Tecisoft Hero13 part CHDHX-131-TH (-TH suffix
+  unchecked for US-market fit); Bose Smart Ultra $629 → $599
+  feed-reported only (bose.com text fetch has no price);
+  Macy's ULT Tower Max $1,498 row stands (page said
+  unavailable 11-22; not re-checked today).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.

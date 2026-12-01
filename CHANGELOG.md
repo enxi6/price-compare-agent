@@ -26,6 +26,48 @@ releases; breaking changes are called out in the release notes.
 
 ### Fixed
 
+- Daily refresh 2026-12-01: 192 price moves (29 cuts, 163 rises —
+  Cyber Monday promos ending), 358 new quotes, 338 disappeared;
+  snapshot 2,469 offers, 512 models with quotes (prev 2,441 /
+  512). The Meta sweep was interrupted by a runtime restart at
+  428/600 (8 CLI timeouts); the resume pass fetched the remaining
+  171, then one empty raw file (Brio 500, killed mid-write) was
+  re-fetched by hand — 600/600 OK. Identified stream: 70 models,
+  81 offers, 4 skipped (Beach Camera Kraken V4 Pro 404, Silarius
+  Buds3 FE bundle title, Heart Rate Monitors USA Vivoactive 6
+  404, Datavision Tab S10 FE+ 404). Page-confirmed cuts: JBL
+  Xtreme 4 $379.95 → $269.95 (Electronics Expo, Black in stock),
+  Logitech G309 $89.99 → $59.99 (Logitech direct, in stock), Bose
+  Smart Soundbar 600 $399.00 → $369.00 (Beach Camera, in stock).
+  Page-confirmed rises: Mac Studio M5 Max 36GB/512GB $2,299.00 →
+  $2,449.00 (B&H, MHL64LL/A, $50 holiday coupon), Technics
+  AZ100 $149.99 → $299.99 (Best Buy, Cyber Monday price ended).
+  Falsified by page checks (+18 KNOWN_BAD): B&H Studio Display
+  $1,999 is the tilt-and-height MFEW4LL/A, not the pinned
+  tilt-only (page: tilt-only $1,599); NFM Beats Solo 4 page
+  $199.95, not $99.95; BuyDig U4025QW page $1,599, not $1,549;
+  RC Willey S90H 65 page $1,599.99, not $1,899.99; HyperX Cloud
+  Alpha Wireless $59.99 is the wired Cloud Alpha page; Bose
+  Smart Ultra $899 row points at the Lifestyle Ultra page;
+  Walmart ULT Tower Max $1,498 is marketplace seller Datavision;
+  Walmart Pixel 10a $399.99 is a refurbished unit from
+  marketplace seller YYWireless (New out of stock); Best Buy
+  Pixel 10a $549 is the Fog colorway; Best Buy OmniBook 3
+  $799.99 is sold by HP Inc (marketplace); B&H OmniBook 3 $499
+  is config 14-hz0288nr and ThinkEdu $599.99 is 14-hz0188nr,
+  neither the pinned 14-hz0788dx. Three poisoned prev-median
+  anchors fixed (junk-only 11-30 rows dropped every real row
+  today): Watch Ultra 3 Thinlinesanctuary $9.99, Cobra Pro
+  Zeroedincontroller $14.99 thumbsticks, Pixel 10a's five case
+  rows — after the fix, Ultra 3 regained a $799 row, Cobra Pro
+  its Razer-direct $129.99, Pixel 10a its real phone rows.
+  Ranking unchanged (194, matched 215). Apple patrol: 15 of 18
+  Apple-direct rows live at feed prices; AirPods 4 ANC, iPhone
+  17 Pro and iPhone 17 Pro Max are delisted at apple.com
+  (iPhone 17 Pro newly gone; successors iPhone 18 Pro from
+  $1,199). Samy's Pocket 3 rebate was EXTENDED to 12/09/2026 —
+  payable still $373.00, so the $373 carry and $439 KNOWN_BAD
+  entry stay until 2026-12-10, not removed today as planned.
 - Daily refresh 2026-11-30: 53 price moves (after KNOWN_BAD
   rebuild), 345 new quotes, 374 disappeared; snapshot 2,441
   offers, 512 models with quotes (prev 2,491 / 518). The Meta
