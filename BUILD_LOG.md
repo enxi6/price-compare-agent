@@ -9934,3 +9934,18 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 159 — 2026-11-30: M70F B&H row added (matched 214 → 215); Liberty 4 NC held — $69.99 promo ended
+
+- User approved "两行都加" 2026-11-30 18:59 PT. Add-time
+  re-check 19:00 PT: B&H M70F 43" confirmed live ($399.99,
+  In Stock, UPC on page, Add to Cart) — row written.
+- Liberty 4 NC $69.99 did NOT survive re-check: rendered page
+  now $99.99 with "Sale Sold out", Shopify JSON also $99.99 —
+  promo ended between the 13:15 PT probe and add time. Row held
+  per the Bose Smart Ultra precedent (promo ended → do not add
+  at list price); model stays unranked, re-probe later.
+- Snapshot rebuilt: matched 214 → 215, ranking 194, total
+  2,638. Site rebuilt (603 pages), tests 57 passed.
+  DECISIONS 093. No catalog identifier changes, no models added,
+  no Amazon touch, no spending.

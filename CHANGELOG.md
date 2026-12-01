@@ -11,6 +11,12 @@ releases; breaking changes are called out in the release notes.
 
 ### Added
 
+- Samsung M70F 43" B&H Photo $399.99 hand row (2026-11-30,
+  user-approved; cuts lowest verified $499.99 → $399.99).
+  Matched offers 214 → 215; ranking stays 194. Soundcore
+  Liberty 4 NC $69.99 was approved in the same nod but HELD:
+  its promo ended before add time (page now $99.99, "Sale
+  Sold out"), so no row was written.
 - Three Cyber Monday hand rows (2026-11-30, user-approved):
   Sony ULT FIELD 3 direct $129.99 (was $209.99), Sony ULT
   FIELD 5 direct $189.99 (was $349.99; patrol said $179.99,

@@ -2124,6 +2124,18 @@
           "source_tier": 4,
           "source": "samsung.com product page (live browser verified 2026-11-21 16:37-16:49 PT; $499.99; Add to Cart clickable; Samsung direct; free delivery Nov 24 - default ZIP first showed unavailable, ZIP popup then confirmed deliverable; UPC 198957005435 / MPN LS43FM702UNXZA; added on user approval 2026-11-21)",
           "in_stock": true
+        },
+        {
+          "merchant": "B&H Photo",
+          "price": 399.99,
+          "title": "Samsung M7 M70F 43\" 4K HDR Smart Monitor (Black)",
+          "url": "https://www.bhphotovideo.com/c/product/1883348-REG/samsung_ls43fm702unxza_m70f_43_4k_hdr.html",
+          "collected_at": "2026-12-01T02:59:00Z",
+          "identifier": "198957005435",
+          "identifier_kind": "UPC",
+          "source_tier": 4,
+          "source": "bhphotovideo.com product page (text-fetch verified 2026-11-30; In Stock, $399.99 / struck-through $499.99, Cyber Monday Savings $100.00, Add to Cart present, JSON-LD Price 399.99 USD / InStock, UPC 198957005435 on page, Samsung Authorized Dealer; added on user approval 2026-11-30)",
+          "in_stock": true
         }
       ]
     },

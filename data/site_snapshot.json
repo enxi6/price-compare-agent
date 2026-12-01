@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T19:56:14.084875+00:00",
+    "generated_at": "2026-12-01T02:59:51.423905+00:00",
     "snapshot_date": "2026-11-30",
     "source_files": 70,
     "identified_source_files": 28,
@@ -8,8 +8,8 @@
     "verified_identifiers": 257,
     "pending_identifiers": 343,
     "total_offers": 2638,
-    "matched_offers": 214,
-    "suspected_offers": 2424,
+    "matched_offers": 215,
+    "suspected_offers": 2423,
     "verified_ranking_models": 194,
     "models_with_offers": 534,
     "note": "Latest snapshot per model (by collected_at) from the Meta Catalog stream, unioned with identifier-bearing quotes (Shopify public product JSON and browser-verified retailer spec pages). An offer enters the verified ranking only when its identifier matches the catalog's verified identifier for that exact variant; everything else is title-matched (suspected). Prices are as of their snapshot date; anything older than 24h needs re-check."
@@ -42388,6 +42388,19 @@
       },
       "offers": [
         {
+          "merchant": "B&H Photo",
+          "price": 399.99,
+          "title": "Samsung M7 M70F 43\" 4K HDR Smart Monitor (Black)",
+          "url": "https://www.bhphotovideo.com/c/product/1883348-REG/samsung_ls43fm702unxza_m70f_43_4k_hdr.html",
+          "collected_at": "2026-12-01T02:59:00Z",
+          "identifier": "198957005435",
+          "identifier_kind": "UPC",
+          "source_tier": 4,
+          "source": "bhphotovideo.com product page (text-fetch verified 2026-11-30; In Stock, $399.99 / struck-through $499.99, Cyber Monday Savings $100.00, Add to Cart present, JSON-LD Price 399.99 USD / InStock, UPC 198957005435 on page, Samsung Authorized Dealer; added on user approval 2026-11-30)",
+          "in_stock": true,
+          "suspected": false
+        },
+        {
           "merchant": "Samsung",
           "price": 499.99,
           "title": "43 Inch Smart Monitor M7 M70F 4K USB-C | Smart TV Apps | Samsung Vision AI",
@@ -42405,19 +42418,6 @@
           "price": 399.99,
           "title": "Samsung 43-Inch Smart Monitor M7 M70F 4K in Black",
           "url": "https://www.abt.com/Samsung-43-Inch-Smart-Monitor-M7-M70F-4K-in-Black-LS43FM702UNXZA/p/247596.html",
-          "collected_at": "2026-11-30T19:56:02.066375+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "B&H Photo",
-          "price": 399.99,
-          "title": "Samsung M7 M70F 43\" 4K HDR Smart Monitor (Black)",
-          "url": "https://www.bhphotovideo.com/c/product/1883348-REG/samsung_ls43fm702unxza_m70f_43_4k_hdr.html?BI=20177",
           "collected_at": "2026-11-30T19:56:02.066375+00:00",
           "identifier": null,
           "identifier_kind": null,
