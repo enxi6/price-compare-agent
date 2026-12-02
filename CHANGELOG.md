@@ -11,6 +11,14 @@ releases; breaking changes are called out in the release notes.
 
 ### Added
 
+- Price history page (DECISIONS 069, built 2026-12-02): daily
+  lowest verified price per model since 2026-11-07 (25 days,
+  194 models, 3,656 points), as `site/history.html` plus one
+  `site/history/<model>.html` page per ranked model with an SVG
+  chart and a per-day table. Verified rows only; missing days are
+  gaps, never zero. The Black Friday / Cyber Monday window
+  (2026-11-24–2026-12-01) is shaded, and a dip is labelled a
+  sale only when it later returns to its pre-window low.
 - Samsung M70F 43" B&H Photo $399.99 hand row (2026-11-30,
   user-approved; cuts lowest verified $499.99 → $399.99).
   Matched offers 214 → 215; ranking stays 194. Soundcore

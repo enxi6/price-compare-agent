@@ -10080,3 +10080,36 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+## 161 — 2026-12-02: Price history page built (DECISIONS 069/094)
+
+- Built `site/history.html` + 194 per-model history pages
+  (SVG chart + per-day table), linked from nav, home, and
+  ranked product pages. Coverage 2026-11-07–2026-12-01
+  (25 days, 3,656 points), verified rows only; gaps are gaps,
+  never zero. Black Friday / Cyber Monday window
+  (2026-11-24–2026-12-01) shaded; promo labels only on a dip
+  that later returns to its pre-window low (1 pair: Tab S10 FE
+  $429 → $399 → $429, Nov 25–26) or a still-open window low
+  (42 notes).
+- Reconstruction uses the merge rules verbatim (identified
+  stream only; Meta rows can never match — 0 of 215 matched
+  are meta-catalog) with per-day identifiers from a new git
+  timeline (`price_agent/identifier_history.py` +
+  `data/identifier_history.json`; regenerate it whenever
+  catalog.py gains a verification or a batch — tests fail if
+  it goes stale). Without the as-of gate, 104 of 195 models
+  would have been backfilled to Nov 7.
+- Hand-checked vs raw files: WF-1000XM5 flat Best Buy $199.99
+  from Nov 10 (the P.C. Richard $329.95 → $178.99 move is
+  Meta-only and correctly absent); ULT FIELD 5 $349.99
+  Nov 16–29 → $189.99 Nov 30, no $179.99 point anywhere;
+  M70F 43" $499.99 Nov 22–29 → $399.99 Nov 30. Dec 1
+  reconstruction equals the merged snapshot exactly (194
+  models, 215 offers, 0 diffs).
+- Snapshot rebuilt: numbers unchanged (600 models, 2,667
+  offers, 215 matched, ranking 194; only `generated_at`
+  moved). Site rebuilt 603 → 798 pages. Tests 57 → 66, all
+  passing. DECISIONS 094. No catalog changes, no models
+  added, no Amazon touch, no spending. Not pushed, not
+  deployed — local commit only, for user review.
+

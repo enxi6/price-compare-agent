@@ -32,7 +32,9 @@ import json
 import os
 import shutil
 import tempfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+
+from . import build_price_history
 
 DEFAULT_INPUT = "data/site_snapshot.json"
 DEFAULT_OUT = "site"
@@ -68,6 +70,7 @@ BASE = """<!DOCTYPE html>
 <a href="{root}index.html">Home</a>
 <a href="{root}method.html">Method &amp; principles</a>
 <a href="{root}coverage.html">Coverage &amp; gaps</a>
+<a href="{root}history.html">Price history</a>
 </nav></header>
 {body}
 <footer><p>Prices are from our latest snapshot ({snapshot_date}). Quotes older
@@ -173,7 +176,8 @@ def verified_rows(model: dict, now: datetime) -> str:
 
 
 def product_page(model: dict, now: datetime, snapshot_date: str,
-                 generated_at: str, source_file: str) -> str:
+                 generated_at: str, source_file: str,
+                 has_history: bool = False) -> str:
     if model["status"] == "verified":
         id_html = "<p>Identifier verified: " + ", ".join(
             f"{esc(k)} {esc(v)}" for k, v in model["identifiers"].items()
@@ -255,12 +259,20 @@ def product_page(model: dict, now: datetime, snapshot_date: str,
             f"{esc(model['identified_source_file'])} &middot; fetched "
             f"{esc((model.get('identified_collected_at') or '')[:16].replace('T', ' '))} UTC."
         )
+    history_link = ""
+    if has_history:
+        history_link = (
+            f"<p><a href=\"../history/{esc(model['key'])}.html\">"
+            "Price history for this model</a> — lowest verified price "
+            "per day, with gaps shown as gaps.</p>"
+        )
     body = f"""<p><a href="../index.html">&larr; All models</a> &middot;
 {esc(model['category'])}</p>
 <h1>{esc(model['brand'])} {esc(model['model'])}</h1>
 <p>{esc(model['variant'])} &middot; {status_tag}</p>
 {id_html}
 {ranking}
+{history_link}
 {table}
 <p class="muted">Source snapshot: {esc(model['source_file'] or 'none')}
 &middot; fetched {esc((model['source_collected_at'] or '')[:16].replace('T', ' '))} UTC.{identified_note}
@@ -274,7 +286,8 @@ at $0.00. Check the merchant page before buying.</p>"""
 
 
 def home_page(data: dict, now: datetime, snapshot_date: str,
-              generated_at: str, source_file: str) -> str:
+              generated_at: str, source_file: str,
+              has_history: bool = False) -> str:
     meta = data["meta"]
     models = data["models"]
     index = [
@@ -315,6 +328,12 @@ def home_page(data: dict, now: datetime, snapshot_date: str,
             "bug &mdash; see "
             '<a href="method.html">Method &amp; principles</a>.</p>'
         )
+    history_line = (
+        "<p><a href=\"history.html\">Price history</a> — daily lowest "
+        "verified price per model since 2026-11-07, with gaps shown as "
+        "gaps.</p>"
+        if has_history else ""
+    )
     body = f"""<h1>Buyer-side price comparison</h1>
 <p>Compare prices for 400 standardized electronics models sold in the
 US. Ranking is by delivered total price only. We earn no commission
@@ -327,6 +346,7 @@ latest snapshot (<strong>{esc(snapshot_date)}</strong>) &middot;
 <span class="stat">{ranked_models}</span> models with a verified ranking
 (<span class="stat">{matched_count}</span> matched offers)</p>
 <div class="notice">{notice}</div>
+{history_line}
 <input type="search" id="q" placeholder="Search by product name, UPC or MPN&hellip;" autocomplete="off">
 <div id="results"><p class="muted">Type to search all 400 models.</p></div>
 <h2>Browse by category</h2><ul>{cat_list}</ul>
@@ -556,6 +576,232 @@ states their identifier.</li>
     )
 
 
+def history_chart(model: dict, days: list[str],
+                  sale_window: list[str]) -> str:
+    """SVG line chart of the daily lowest verified price.
+
+    One polyline segment per run of consecutive days with data; a
+    missing day breaks the line (never a zero, never interpolated).
+    The Black Friday / Cyber Monday sale window is shaded.
+    Annotated points are marked with a ring and carry the note as
+    a tooltip. Pure SVG, no JavaScript, no external assets.
+    """
+    points = {p["date"]: p for p in model["points"]}
+    lows = [p["low"] for p in model["points"]]
+    lo, hi = min(lows), max(lows)
+    pad = max((hi - lo) * 0.1, 1.0)
+    ymin, ymax = lo - pad, hi + pad
+    width, height = 880, 280
+    pad_l, pad_r, pad_t, pad_b = 64, 16, 16, 30
+    span = max(len(days) - 1, 1)
+
+    def x_pos(index: int) -> float:
+        return pad_l + index * (width - pad_l - pad_r) / span
+
+    def y_pos(value: float) -> float:
+        return pad_t + (ymax - value) * (height - pad_t - pad_b) / (
+            ymax - ymin
+        )
+
+    day_index = {day: i for i, day in enumerate(days)}
+    parts = [
+        f'<svg width="{width}" height="{height}" '
+        'viewBox="0 0 880 280" role="img" '
+        'aria-label="Daily lowest verified price chart">'
+    ]
+    win_start, win_end = sale_window
+    if win_start in day_index and win_end in day_index:
+        x0 = x_pos(day_index[win_start])
+        x1 = x_pos(day_index[win_end])
+        parts.append(
+            f'<rect x="{x0:.1f}" y="{pad_t}" width="{x1 - x0:.1f}" '
+            f'height="{height - pad_t - pad_b}" fill="#fff3cd" />'
+        )
+        parts.append(
+            f'<text x="{(x0 + x1) / 2:.1f}" y="{pad_t + 12}" '
+            'text-anchor="middle" font-size="11" fill="#7a5b00">'
+            "Black Friday / Cyber Monday window</text>"
+        )
+    parts.append(
+        f'<line x1="{pad_l}" y1="{pad_t}" x2="{pad_l}" '
+        f'y2="{height - pad_b}" stroke="#ccc" />'
+        f'<line x1="{pad_l}" y1="{height - pad_b}" '
+        f'x2="{width - pad_r}" y2="{height - pad_b}" stroke="#ccc" />'
+    )
+    parts.append(
+        f'<text x="{pad_l - 6}" y="{y_pos(hi):.1f}" text-anchor="end" '
+        f'font-size="11">{money(hi)}</text>'
+        f'<text x="{pad_l - 6}" y="{y_pos(lo):.1f}" text-anchor="end" '
+        f'font-size="11">{money(lo)}</text>'
+        f'<text x="{pad_l}" y="{height - 8}" font-size="11">'
+        f"{esc(days[0])}</text>"
+        f'<text x="{width - pad_r}" y="{height - 8}" font-size="11" '
+        f'text-anchor="end">{esc(days[-1])}</text>'
+    )
+    # Polyline segments: consecutive days only; a gap breaks the line.
+    run: list[dict] = []
+    segments: list[list[dict]] = []
+    prev_index = None
+    for i, day in enumerate(days):
+        point = points.get(day)
+        if point is None or (prev_index is not None and i != prev_index + 1):
+            if len(run) > 1:
+                segments.append(run)
+            elif len(run) == 1:
+                segments.append(run)
+            run = []
+        if point is not None:
+            run.append({**point, "_index": i})
+        prev_index = i if point is not None else None
+    if run:
+        segments.append(run)
+    for segment in segments:
+        if len(segment) == 1:
+            continue
+        coords = " ".join(
+            f"{x_pos(p['_index']):.1f},{y_pos(p['low']):.1f}"
+            for p in segment
+        )
+        parts.append(
+            f'<polyline points="{coords}" fill="none" '
+            'stroke="#0b5fff" stroke-width="2" />'
+        )
+    for point in model["points"]:
+        i = day_index[point["date"]]
+        cx, cy = x_pos(i), y_pos(point["low"])
+        note = point.get("note")
+        ring = (
+            ' stroke="#b3261e" stroke-width="2"'
+            if note else ""
+        )
+        title = f"<title>{esc(note)}</title>" if note else ""
+        parts.append(
+            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="4" '
+            f'fill="#0b5fff"{ring}>{title}</circle>'
+        )
+    parts.append("</svg>")
+    return "".join(parts)
+
+
+def history_model_page(model: dict, history_meta: dict, days: list[str],
+                       snapshot_date: str, generated_at: str,
+                       source_file: str) -> str:
+    """One model's price history: chart + one row per coverage day."""
+    points = {p["date"]: p for p in model["points"]}
+    rows = []
+    for day in days:
+        point = points.get(day)
+        if point is None:
+            rows.append(
+                f"<tr><td>{esc(day)}</td><td>&mdash;</td>"
+                "<td>&mdash;</td><td>No verified row that day</td>"
+                "<td></td></tr>"
+            )
+        else:
+            offers = "<br>".join(
+                f"{esc(o['merchant'])} {money(o['price'])}"
+                + ("" if o["in_stock"] else " (out of stock)")
+                for o in point["offers"]
+            )
+            rows.append(
+                f"<tr><td>{esc(day)}</td><td>{money(point['low'])}</td>"
+                f"<td>{point['merchants']}</td><td>{offers}</td>"
+                f"<td>{esc(point.get('note', ''))}</td></tr>"
+            )
+    if model["first_ranked_date"] > days[0]:
+        gap_note = (
+            f"<p>No verified ranking before "
+            f"{esc(model['first_ranked_date'])}: the model's identifier "
+            "was not verified yet, or no matched row had been read. "
+            "The line starts there. That is a gap in the record, not "
+            "a zero.</p>"
+        )
+    else:
+        gap_note = ""
+    body = f"""<p><a href="../history.html">&larr; All price histories</a>
+&middot; <a href="../products/{esc(model['key'])}.html">Current
+comparison for this model</a></p>
+<h1>{esc(model['brand'])} {esc(model['model'])} — price history</h1>
+<p>{esc(model['variant'])} &middot; {esc(model['category'])} &middot;
+lowest verified price per day, {esc(history_meta['coverage_start'])}
+to {esc(history_meta['coverage_end'])} ({history_meta['days']} days).
+Only identifier-matched offers count; days with no matched offer
+are gaps, never zero.</p>
+{gap_note}
+{history_chart(model, days, history_meta['sale_window'])}
+<p class="muted">Lowest ever in this window:
+{money(model['low_ever'])} &middot; highest daily low:
+{money(model['high_ever'])} &middot; days with data:
+{model['days_with_data']} of {history_meta['days']}.</p>
+<p class="muted">The shaded band is the Black Friday / Cyber Monday
+sale window ({esc(history_meta['sale_window'][0])}–
+{esc(history_meta['sale_window'][1])}). A dip inside the band that
+later returns to its pre-sale level is labelled as a sale ending;
+a return to the old level is not a price rise. Any other move is
+just a move — no promo label is invented for it.</p>
+<table><tr><th>Date</th><th>Lowest verified</th><th>Merchants</th>
+<th>Matched offers</th><th>Note</th></tr>
+{''.join(rows)}</table>"""
+    return render_page(
+        f"{model['brand']} {model['model']} — price history",
+        body, "../", snapshot_date, generated_at, source_file,
+    )
+
+
+def history_index_page(history: dict, snapshot_date: str,
+                       generated_at: str, source_file: str) -> str:
+    """Index of every model with a verified price history."""
+    meta = history["meta"]
+    rows = "".join(
+        "<tr><td><a href=\"history/{key}.html\">{brand} {model}</a></td>"
+        "<td>{first}</td><td>{days}</td><td>{low}</td>"
+        "<td>{low_ever}</td><td>{high_ever}</td></tr>".format(
+            key=esc(m["key"]),
+            brand=esc(m["brand"]),
+            model=esc(m["model"]),
+            first=esc(m["first_ranked_date"]),
+            days=m["days_with_data"],
+            low=money(m["points"][-1]["low"]),
+            low_ever=money(m["low_ever"]),
+            high_ever=money(m["high_ever"]),
+        )
+        for m in history["models"]
+    )
+    body = f"""<h1>Price history</h1>
+<p>Daily lowest <strong>verified</strong> price per model — only
+identifier-matched offers count. Coverage:
+<strong>{esc(meta['coverage_start'])}</strong> to
+<strong>{esc(meta['coverage_end'])}</strong>
+({meta['days']} days, {meta['models_with_history']} models with a
+history, {meta['total_points']} daily points). This is 25 days of
+verified history, just short of the ~30 days this page was held for:
+it is early December, so the page is live now and keeps growing one
+day at a time. Nothing is padded to look longer.</p>
+<div class="notice"><p><strong>How to read it.</strong> A model
+appears only on days it actually had a matched offer; a missing day
+is a gap in the line and a "No verified row" entry in the table —
+never a zero, never interpolated. A model enters its history only
+from the day its identifier was verified and its first matched row
+was read; earlier quotes are not backfilled. Title-matched
+(suspected) quotes never appear here: the P.C. Richard
+WF-1000XM5 $329.95 &rarr; $178.99 move around 2026-11-30, for
+example, is a feed quote with no identifier, so it is not on the
+WF-1000XM5 chart — that chart is a flat $199.99 Best Buy line.</p>
+<p>The shaded band on every chart is the Black Friday / Cyber
+Monday sale window (2026-11-24–2026-12-01). A dip inside the band
+that later returns to its pre-sale level is labelled as a sale
+ending; the return is not a price rise. A dip still in effect on
+the last day is labelled as a window low with no post-window
+reading yet. Any other move carries no promo label.</p></div>
+<table><tr><th>Model</th><th>History from</th><th>Days with data</th>
+<th>Latest low</th><th>Lowest in window</th>
+<th>Highest daily low</th></tr>{rows}</table>"""
+    return render_page(
+        "Price history — verified daily lows",
+        body, "", snapshot_date, generated_at, source_file,
+    )
+
+
 def build_site(input_path: str, out_dir: str) -> dict:
     """Render the whole site into a temp dir, then move it into place."""
     with open(input_path, encoding="utf-8") as handle:
@@ -565,19 +811,72 @@ def build_site(input_path: str, out_dir: str) -> dict:
     snapshot_date = data["meta"]["snapshot_date"]
     source_file = os.path.basename(input_path)
 
+    # Price history (DECISIONS 069/094): computed from the dated
+    # identified files and the identifier timeline, and persisted
+    # as data/price_history.json next to the input snapshot. If the
+    # timeline is missing the history pages are skipped with a
+    # warning — the rest of the site still builds.
+    history = None
+    history_path = os.path.join(
+        os.path.dirname(os.path.abspath(input_path)),
+        "price_history.json",
+    )
+    timeline_path = os.path.join(
+        os.path.dirname(os.path.abspath(input_path)),
+        "identifier_history.json",
+    )
+    if os.path.exists(timeline_path):
+        history = build_price_history.build_history(
+            data_dir=os.path.dirname(os.path.abspath(input_path))
+        )
+        with open(history_path, "w", encoding="utf-8") as handle:
+            json.dump(history, handle, indent=2, ensure_ascii=False)
+    else:
+        print(
+            "warning: no identifier_history.json next to the input; "
+            "skipping price history pages"
+        )
+    history_keys = (
+        {m["key"] for m in history["models"]} if history else set()
+    )
+    history_days: list[str] = []
+    if history:
+        start = datetime.fromisoformat(
+            history["meta"]["coverage_start"]
+        ).date()
+        end = datetime.fromisoformat(
+            history["meta"]["coverage_end"]
+        ).date()
+        day = start
+        while day <= end:
+            history_days.append(day.isoformat())
+            day += timedelta(days=1)
+
     tmp = tempfile.mkdtemp(prefix="price-compare-site-")
     try:
         os.makedirs(os.path.join(tmp, "products"))
         pages = {}
         pages["index.html"] = home_page(
-            data, now, snapshot_date, generated_at, source_file)
+            data, now, snapshot_date, generated_at, source_file,
+            has_history=bool(history))
         pages["method.html"] = method_page(
             data, snapshot_date, generated_at, source_file)
         pages["coverage.html"] = coverage_page(
             data, now, snapshot_date, generated_at, source_file)
         for model in data["models"]:
             pages[f"products/{model['key']}.html"] = product_page(
-                model, now, snapshot_date, generated_at, source_file)
+                model, now, snapshot_date, generated_at, source_file,
+                has_history=model["key"] in history_keys)
+        if history:
+            os.makedirs(os.path.join(tmp, "history"))
+            pages["history.html"] = history_index_page(
+                history, snapshot_date, generated_at, source_file)
+            for model in history["models"]:
+                pages[f"history/{model['key']}.html"] = (
+                    history_model_page(
+                        model, history["meta"], history_days,
+                        snapshot_date, generated_at, source_file)
+                )
         for rel, content in pages.items():
             path = os.path.join(tmp, rel)
             with open(path, "w", encoding="utf-8") as handle:
@@ -596,6 +895,10 @@ def build_site(input_path: str, out_dir: str) -> dict:
         "verified_ranking_models": data["meta"].get(
             "verified_ranking_models", 0
         ),
+        "history_models": len(history_keys),
+        "history_points": (
+            history["meta"]["total_points"] if history else 0
+        ),
         "out_dir": out_dir,
     }
 
@@ -612,7 +915,9 @@ def main() -> None:
         f"wrote {result['pages']} pages to {result['out_dir']}/ "
         f"({result['models']} models, {result['offers']} offers, "
         f"{result['matched_offers']} matched in "
-        f"{result['verified_ranking_models']} verified rankings)"
+        f"{result['verified_ranking_models']} verified rankings, "
+        f"{result['history_models']} models with price history, "
+        f"{result['history_points']} history points)"
     )
 
 

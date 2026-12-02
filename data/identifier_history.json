@@ -1,0 +1,5169 @@
+{
+  "meta": {
+    "generated_at": "2026-12-02T16:22:37.154387+00:00",
+    "source": "git log price_agent/catalog.py",
+    "commits": 71,
+    "models": 615
+  },
+  "models": {
+    "sony-wh1000xm5-black": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242923232"
+        }
+      }
+    ],
+    "apple-airpods-pro-2-lightning": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194253397168",
+          "MPN": "MQD83AM/A"
+        }
+      }
+    ],
+    "logitech-mx-master-3s-graphite": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855174789",
+          "MPN": "910-006557"
+        }
+      }
+    ],
+    "nintendo-switch-oled-white": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496883386",
+          "SKU": "115461"
+        }
+      }
+    ],
+    "bose-qc-ultra-2-black": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817859585",
+          "MPN": "890101-0100"
+        }
+      }
+    ],
+    "samsung-buds2-pro-white": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276668741",
+          "MPN": "SM-R510NZWAXAR"
+        }
+      }
+    ],
+    "sony-wf1000xm5-black": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242925601"
+        }
+      }
+    ],
+    "apple-airpods-4-usbc": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949688522",
+          "MPN": "MXP63LL/A"
+        }
+      }
+    ],
+    "apple-watch-se2-40mm": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949641756",
+          "MPN": "MXE93LL/A"
+        }
+      }
+    ],
+    "kindle-paperwhite-16gb-2024": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840268942847",
+          "MPN": "B0CFPL6CFY"
+        }
+      },
+      {
+        "date": "2026-11-07",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840268989538",
+          "MPN": "B0CFPJYX7P"
+        }
+      }
+    ],
+    "logitech-mx-keys-s-graphite": [
+      {
+        "date": "2026-10-31",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-k8-pro": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "EAN": "4895248806837",
+          "SKU": "K8P-G1"
+        }
+      }
+    ],
+    "nintendo-switch-lite-turquoise": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496882266",
+          "MPN": "HDHSBAZAA"
+        }
+      }
+    ],
+    "sony-dualsense-white": [
+      {
+        "date": "2026-10-31",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "xbox-wireless-controller-black": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "196388518159",
+          "MPN": "1914"
+        }
+      }
+    ],
+    "meta-quest-3s-128gb": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "815820025825",
+          "MPN": "SK-1000926-01"
+        }
+      }
+    ],
+    "anker-737-120w": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644099008",
+          "MPN": "A2148111"
+        }
+      }
+    ],
+    "apple-magic-mouse-usbc": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949655883",
+          "MPN": "MXK53AM/A"
+        }
+      }
+    ],
+    "logitech-g-pro-x-superlight-2-black": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855177797",
+          "MPN": "910-006628"
+        }
+      }
+    ],
+    "google-pixel-buds-pro-2-porcelain": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840244604448",
+          "MPN": "GA05760-US"
+        }
+      }
+    ],
+    "logitech-mx-keys-s-pale-grey": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855187857",
+          "MPN": "920-011559"
+        }
+      }
+    ],
+    "apple-macbook-air-13-m4": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949837197",
+          "MPN": "MW0Y3LL/A"
+        }
+      }
+    ],
+    "apple-macbook-air-15-m4": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949893162",
+          "MPN": "MC7A4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-14-m4": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949507786",
+          "MPN": "MW2U3LL/A"
+        }
+      }
+    ],
+    "apple-mac-mini-m4": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949080296",
+          "MPN": "MU9D3LL/A"
+        }
+      }
+    ],
+    "apple-ipad-a16-11": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950086232",
+          "MPN": "MD3Y4LL/A"
+        }
+      }
+    ],
+    "apple-ipad-air-m3-11": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949997952",
+          "MPN": "MCA04LL/A"
+        }
+      }
+    ],
+    "apple-ipad-pro-m4-11": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949222467",
+          "MPN": "MVV83LL/A"
+        }
+      }
+    ],
+    "apple-airpods-max-usbc": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949543890",
+          "MPN": "MWW43AM/A"
+        }
+      }
+    ],
+    "apple-airpods-pro-3": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950543698",
+          "MPN": "MFHP4LL/A"
+        }
+      }
+    ],
+    "apple-watch-se3-40mm": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950387070",
+          "MPN": "MEH94LW/A"
+        }
+      }
+    ],
+    "apple-macbook-air-13-m5": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950690200",
+          "MPN": "MDHE4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-air-15-m5": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950697087",
+          "MPN": "MDVH4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-14-m6": [
+      {
+        "date": "2026-10-31",
+        "status": "pending",
+        "identifiers": {}
+      },
+      {
+        "date": "2026-11-07",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951080291",
+          "MPN": "MHWT4LL/A"
+        }
+      }
+    ],
+    "apple-mac-mini-m6": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951021089",
+          "MPN": "MHQK4LL/A"
+        }
+      }
+    ],
+    "apple-ipad-air-m4-11": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950823578",
+          "MPN": "MH304LL/A"
+        }
+      }
+    ],
+    "apple-ipad-pro-m5-11": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950395419",
+          "MPN": "MDWK4LL/A"
+        }
+      }
+    ],
+    "apple-airpods-max-2": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951039060",
+          "MPN": "MHWK4AM/A"
+        }
+      }
+    ],
+    "samsung-buds4-pro-white": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957273582",
+          "MPN": "SM-R640NZWAXAR"
+        }
+      }
+    ],
+    "anker-prime-100w": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644040635",
+          "MPN": "A2688"
+        }
+      }
+    ],
+    "apple-airpods-5-usbc": [
+      {
+        "date": "2026-10-31",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951378978",
+          "MPN": "MKFW4LL/A"
+        }
+      }
+    ],
+    "logitech-mx-master-4-graphite": [
+      {
+        "date": "2026-11-01",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855207623",
+          "MPN": "910-007558"
+        }
+      }
+    ],
+    "keychron-k8-ultra-8k": [
+      {
+        "date": "2026-11-01",
+        "status": "verified",
+        "identifiers": {
+          "EAN": "4894979057969",
+          "SKU": "K8U-J1"
+        }
+      }
+    ],
+    "nintendo-switch-2": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496885816",
+          "MPN": "BEE-001"
+        }
+      }
+    ],
+    "sony-wh1000xm6-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242930698",
+          "MPN": "WH1000XM6/B"
+        }
+      }
+    ],
+    "apple-watch-series-12-42mm-gps-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-mx-anywhere-3s-graphite": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855184030",
+          "MPN": "910-006928"
+        }
+      }
+    ],
+    "samsung-buds4-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957277207",
+          "MPN": "SM-R540NZKAXAR"
+        }
+      }
+    ],
+    "sony-wf1000xm6-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242933460",
+          "MPN": "WF1000XM6/B"
+        }
+      }
+    ],
+    "apple-watch-ultra-4-49mm-gps-cellular-natural": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-switch-2-pro-controller": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496885861",
+          "MPN": "BEE-008"
+        }
+      }
+    ],
+    "logitech-mx-keys-mini-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855169617",
+          "MPN": "920-010475"
+        }
+      }
+    ],
+    "samsung-buds3-fe-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "0198957213090",
+          "MPN": "SM-R420NZKAXAR"
+        }
+      }
+    ],
+    "sony-ps5-pro": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "711719595946",
+          "MPN": "1000046529"
+        }
+      }
+    ],
+    "nintendo-switch-oled-neon": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496883409",
+          "MPN": "HEGSKABAA"
+        }
+      }
+    ],
+    "logitech-lift-graphite": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855170927",
+          "MPN": "910-006466"
+        }
+      }
+    ],
+    "meta-quest-3-512gb": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "815820024071",
+          "MPN": "899-00583-01"
+        }
+      }
+    ],
+    "apple-ipad-mini-a20-128gb-wifi-starlight": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951205595",
+          "MPN": "MJ6J4LL/A"
+        }
+      }
+    ],
+    "sony-ps5-digital-825gb": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "711719541035",
+          "MPN": "CFI-2015"
+        }
+      },
+      {
+        "date": "2026-11-08",
+        "status": "pending",
+        "identifiers": {}
+      },
+      {
+        "date": "2026-11-10",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "711719021483",
+          "MPN": "1000049898"
+        }
+      }
+    ],
+    "nintendo-joy-con-2-pair-light-blue-light-red": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496885892",
+          "MPN": "BEEAJAAAA"
+        }
+      }
+    ],
+    "logitech-g502-x-plus-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855166951",
+          "MPN": "910-006160"
+        }
+      }
+    ],
+    "google-pixel-buds-2a-hazel": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840353930506",
+          "MPN": "GA06155-US"
+        }
+      }
+    ],
+    "apple-ipad-air-m4-13": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950797817",
+          "MPN": "MH5N4LL/A"
+        }
+      }
+    ],
+    "sony-dualsense-edge-black-white": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-joy-con-pair-neon-red-neon-blue": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496590130",
+          "MPN": "HACAJAEAA"
+        }
+      }
+    ],
+    "logitech-mx-vertical-graphite": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855144461",
+          "MPN": "910-005447"
+        }
+      }
+    ],
+    "bose-qc-earbuds-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817853460",
+          "MPN": "888507-0100"
+        }
+      }
+    ],
+    "apple-ipad-pro-m5-13": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950398090",
+          "MPN": "MDYJ4LL/A"
+        }
+      }
+    ],
+    "sony-playstation-portal": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "711719579779",
+          "MPN": "1000041319"
+        }
+      }
+    ],
+    "nintendo-switch-neon": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496883775",
+          "MPN": "HADSKABAA"
+        }
+      },
+      {
+        "date": "2026-11-07",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496883775",
+          "MPN": "HADSKABAH"
+        }
+      }
+    ],
+    "logitech-g-pro-x-superlight-2-dex-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-ultra-open-earbuds-2nd-gen-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817862714",
+          "MPN": "897806-0010"
+        }
+      }
+    ],
+    "apple-macbook-neo-13-256gb-blush": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ps5-1tb": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "711719021452",
+          "MPN": "1000049888"
+        }
+      }
+    ],
+    "nintendo-switch-pro-controller": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496590161",
+          "MPN": "HACAFSSKA"
+        }
+      }
+    ],
+    "logitech-mx-mechanical-tactile-quiet-graphite": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855174659",
+          "MPN": "920-010547"
+        }
+      }
+    ],
+    "xbox-elite-series-2-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "889842196344",
+          "MPN": "FST-00001"
+        }
+      }
+    ],
+    "apple-imac-m6-24-10core-blue": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950838091",
+          "MPN": "MH094LL/A"
+        }
+      }
+    ],
+    "sony-wh1000xm4c-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-pulse-elite-midnight-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-ergo-k860-graphite": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855151667",
+          "MPN": "920-009166"
+        }
+      }
+    ],
+    "keychron-k8-he-special-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "EAN": "4894979028990",
+          "SKU": "K8H-F1"
+        }
+      }
+    ],
+    "apple-mac-studio-m5-max-36gb-512gb-silver": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951078564",
+          "MPN": "MHL64LL/A"
+        }
+      }
+    ],
+    "sony-ult-wear-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242928688",
+          "MPN": "WHULT900N/B"
+        }
+      }
+    ],
+    "sony-pulse-explore-midnight-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-wave-keys-graphite": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-sport-open-earbuds-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-studio-display-2026-standard-tilt": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950529173",
+          "MPN": "MFEX4LL/A"
+        }
+      }
+    ],
+    "sony-linkbuds-fit-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242929289",
+          "MPN": "WFLS910N/B"
+        }
+      }
+    ],
+    "sony-access-controller-white": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-pop-keys-cosmos": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "xbox-elite-series-2-core-white": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-magic-trackpad-usbc": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949654305",
+          "MPN": "MXK93AM/A"
+        }
+      }
+    ],
+    "sony-wh-ch720n-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242925397",
+          "MPN": "WHCH720N/B"
+        }
+      }
+    ],
+    "logitech-g915-x-lightspeed-tactile-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855195005",
+          "MPN": "920-012670"
+        }
+      }
+    ],
+    "xbox-adaptive-controller": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-k8-hot-swappable-red": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "617748997921",
+          "SKU": "K8-G1"
+        }
+      }
+    ],
+    "apple-magic-keyboard-touch-id-numeric-keypad-white": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-wf-c710n-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242931770",
+          "MPN": "WFC710N/B"
+        }
+      }
+    ],
+    "sony-linkbuds-open-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242928695",
+          "MPN": "WFL910/B"
+        }
+      }
+    ],
+    "logitech-pro-x-tkl-lightspeed-tactile-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-q1-knob-navy-blue-red": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-macbook-pro-14-proled-xdr": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-wf-c510-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      },
+      {
+        "date": "2026-11-07",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242930339",
+          "MPN": "WFC510/B"
+        }
+      }
+    ],
+    "sony-inzone-h5-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      },
+      {
+        "date": "2026-11-07",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242927919",
+          "MPN": "WHG500/B"
+        }
+      }
+    ],
+    "logitech-pro-x2-superstrike-lunar-eclipse": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-b40-deep-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-mdr-7506": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-pulse-headset-white": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-linkbuds-clip-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-n64-controller": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-studio-display-xdr-standard-tilt-height": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-mdr-m1": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-mdr-mv1": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-b39-deep-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-maggo-2-pro-phantom-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-prime-power-bank-26k-300w-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-desktop-usb-c-hub-10-in-1": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-prime-wireless-car-charger": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-nano-charger-70w-3-ports-black-stone": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-flip-7-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036407342",
+          "MPN": "JBLFLIP7BLKAM"
+        }
+      }
+    ],
+    "jbl-tour-one-m3-smart-tx-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-tour-pro-3-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-bar-1300xmk2-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-partybox-stage-320-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-viper-v4-pro-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-blackwidow-v4-pro-green-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-blackshark-v3-pro-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-wolverine-v3-pro-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-kraken-v4-pro-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-m65-rgb-ultra-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-k65-plus-wireless-midnight-grey": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-virtuoso-max-wireless-carbon": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-frame-4000d-rs-argb-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-titan-ii-360-rx-rgb-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-32-plus-4k-monitor-s3225qs": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116485131",
+          "MPN": "F06FR"
+        }
+      }
+    ],
+    "alienware-27-qd-oled-aw2726dm": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-pro-wireless-gaming-mouse-dark-side-of-the-moon": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116464914",
+          "MPN": "PRO-MS-G-DEAM"
+        }
+      }
+    ],
+    "alienware-pro-wireless-gaming-keyboard-dark-side-of-the-moon": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-pro-wireless-gaming-headset-dark-side-of-the-moon": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-omen-27s-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-iii-black-red": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-920-ergonomic-vertical-mouse-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197029640277",
+          "MPN": "6H1A4AA#ABA"
+        }
+      }
+    ],
+    "hp-omen-27q-g2-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-alloy-rise-75-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-omen-27k-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-omen-oled-27q-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-iii-s-wireless-black-red": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198415435569",
+          "MPN": "A59Z0AA"
+        }
+      }
+    ],
+    "hyperx-pulsefire-haste-2-pro-slate-grey": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-quadcast-2-s-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-swift-oled-pg27ucwm-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-delta-ii-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-gladius-iv-ace-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-azoth-96-he-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-cetra-open-wireless-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-27-plus-4k-monitor-s2725qs": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-ultrasharp-32-4k-thunderbolt-hub-monitor-u3225qe": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116484561",
+          "MPN": "3PVPJ"
+        }
+      }
+    ],
+    "alienware-32-curved-gaming-monitor-aw3225dm": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-tri-mode-wireless-gaming-keyboard-aw920k-dark-side-of-the-moon": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-pro-7-webcam-4k-wb726": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-swift-oled-pg32ucwm-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-swift-oled-pg27aqdpr-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-delta-usb-c-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-harpe-mini-core-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-pelta-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-legion-tab-gen-3-eclipse-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-tab-plus-gen-2-celestial-white": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-idea-tab-pro-gen-2-cloud-grey": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-tab-one-luna-grey": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-yoga-tab-plus-gen-2-cosmic-blue": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "xbox-series-x-1tb-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "889842640724",
+          "MPN": "RRT-00001"
+        }
+      }
+    ],
+    "xbox-series-s-512gb-robot-white": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "xbox-wireless-headset-2024-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "xbox-stereo-headset-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "889842748031",
+          "MPN": "8LI-00001"
+        }
+      }
+    ],
+    "microsoft-surface-laptop-13-8-8th-edition-platinum": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-vivoactive-6-slate-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759342807",
+          "MPN": "010-02985-00"
+        }
+      }
+    ],
+    "garmin-venu-4-45mm-silver-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759342883",
+          "MPN": "010-03014-01"
+        }
+      }
+    ],
+    "garmin-forerunner-570-42mm-raspberry": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759349820",
+          "MPN": "010-02970-02"
+        }
+      }
+    ],
+    "garmin-edge-1050": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759336288",
+          "MPN": "010-02890-00"
+        }
+      }
+    ],
+    "garmin-fenix-9-47mm-titanium-pebble-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-legion-tab-gen-5-eclipse-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "199275342448",
+          "MPN": "ZAH20126US"
+        }
+      }
+    ],
+    "lenovo-yoga-tab-gen-2-cosmic-blue": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-idea-tab-luna-grey": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-idea-tab-plus-cloud-grey": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-swift-oled-pg27ucdm-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-watch9-40mm-graphite": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-watch8-classic-46mm-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957093562",
+          "MPN": "SM-L500NZKAXAA"
+        }
+      }
+    ],
+    "samsung-galaxy-watch-ultra2-47mm-titanium-silver": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957393730",
+          "MPN": "SM-L715UZSAXAA"
+        }
+      }
+    ],
+    "samsung-galaxy-tab-s11-128gb-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-tab-s10-fe-128gb-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276992266",
+          "MPN": "SM-X520NZAAXAR"
+        }
+      }
+    ],
+    "samsung-galaxy-tab-s11-ultra-256gb-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-tab-a11-plus-128gb-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957270390",
+          "MPN": "SM-X230NZAIXAR"
+        }
+      }
+    ],
+    "samsung-galaxy-tab-s10-fe-plus-128gb-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276992563",
+          "MPN": "SM-X620NZAAXAR"
+        }
+      }
+    ],
+    "garmin-forerunner-165-black-slate-gray": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759326593",
+          "MPN": "010-02863-20"
+        }
+      }
+    ],
+    "garmin-edge-850": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759356644",
+          "MPN": "010-03023-00"
+        }
+      }
+    ],
+    "garmin-instinct-3-amoled-45mm-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759339487",
+          "MPN": "010-02936-00"
+        }
+      }
+    ],
+    "bose-soundlink-flex-2nd-gen-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817852470",
+          "MPN": "887612-0100"
+        }
+      }
+    ],
+    "bose-soundlink-plus-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817857932",
+          "MPN": "894040-0100"
+        }
+      }
+    ],
+    "keychron-k2-he-special-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-soundlink-max-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817848817",
+          "MPN": "883848-0100"
+        }
+      }
+    ],
+    "bose-quietcomfort-headphones-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817848961",
+          "MPN": "884367-0100"
+        }
+      }
+    ],
+    "keychron-k2-max-black-rgb-aluminum-banana": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-proart-display-pa279crv": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195553951531",
+          "MPN": "PA279CRV"
+        }
+      }
+    ],
+    "hyperx-cloud-iii-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-charge-6-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-deathadder-v4-pro-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840272920718",
+          "MPN": "RZ01-05330100-R3U1"
+        }
+      }
+    ],
+    "anker-soundcore-boom-2-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644188276"
+        }
+      }
+    ],
+    "garmin-venu-3-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759314743",
+          "MPN": "010-02784-01"
+        }
+      }
+    ],
+    "keychron-q1-max-carbon-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-xtreme-4-black": [
+      {
+        "date": "2026-11-06",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036398190",
+          "MPN": "JBLXTREME4BLKAM"
+        }
+      }
+    ],
+    "razer-basilisk-v3-pro-35k-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-forerunner-265-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-k70-core-rgb-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-keris-ii-ace-black": [
+      {
+        "date": "2026-11-06",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-wh-ch520-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242925205",
+          "MPN": "WHCH520/B"
+        }
+      }
+    ],
+    "sony-ult-field-1-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242928923"
+        }
+      }
+    ],
+    "sony-inzone-h9-white": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      },
+      {
+        "date": "2026-11-12",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242923522"
+        }
+      }
+    ],
+    "bose-smart-soundbar-600-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-go-4-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036399289"
+        }
+      }
+    ],
+    "jbl-clip-5-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036400077"
+        }
+      }
+    ],
+    "jbl-tune-770nc-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-g502-x-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-k380-dark-grey": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-mx-brio-graphite": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-signature-m650-graphite": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-blackwidow-v4-x-green": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-huntsman-v3-pro-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-cobra-pro-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-seiren-v3-chroma-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-alpha-black-red": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-alloy-origins-65-aqua": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-pulsefire-haste-2-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-magic-keyboard-usb-c-white": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951258386",
+          "MPN": "MJLX4LL/A"
+        }
+      }
+    ],
+    "samsung-galaxy-watch8-40mm-graphite": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957101786",
+          "MPN": "SM-L320NDAAXAA"
+        }
+      }
+    ],
+    "samsung-galaxy-tab-s10-lite-128gb-gray": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957219764",
+          "MPN": "SM-X400NZAAXAR"
+        }
+      }
+    ],
+    "nintendo-switch-2-gamecube-controller": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496884796",
+          "MPN": "BEE-021"
+        }
+      }
+    ],
+    "garmin-forerunner-965-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759313838",
+          "MPN": "010-02809-00"
+        }
+      }
+    ],
+    "garmin-lily-2-cream-gold": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759324711",
+          "MPN": "010-02839-00"
+        }
+      }
+    ],
+    "garmin-vivosmart-5-black-sm": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759279776",
+          "MPN": "010-02645-00"
+        }
+      }
+    ],
+    "garmin-edge-540": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759299804",
+          "MPN": "010-02694-00"
+        }
+      }
+    ],
+    "keychron-q3-max": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-v1-max": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-k3-max": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "microsoft-surface-pro-12-2025-platinum": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "196388550555",
+          "MPN": "EP2-33670"
+        }
+      }
+    ],
+    "lenovo-legion-go-s-steamos": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198157044982",
+          "MPN": "83L30030US"
+        }
+      }
+    ],
+    "anker-liberty-4-pro-glossy-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644297237",
+          "MPN": "A3954ZF1"
+        }
+      }
+    ],
+    "alienware-aw3425dw": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116493655",
+          "MPN": "63HN0"
+        }
+      }
+    ],
+    "hp-omen-32x-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "google-pixel-watch-4-41mm-matte-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840353931503",
+          "MPN": "GA09958-US"
+        }
+      }
+    ],
+    "amazon-kindle-scribe-16gb-tungsten": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840414615816",
+          "MPN": "B0CZ9VFQ2P"
+        }
+      }
+    ],
+    "amazon-kindle-colorsoft-16gb-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-prime-charger-140w": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-soundlink-micro-2nd-gen-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-aw2524hf": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116451860",
+          "MPN": "XM0CN"
+        }
+      }
+    ],
+    "dell-s3425dw-ash-white": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-solocast-2-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-m75-air-wireless-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-liberty-5-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-watch8-44mm-graphite": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957098482",
+          "MPN": "SM-L330NDAAXAA"
+        }
+      }
+    ],
+    "jbl-live-beam-3-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036401210",
+          "MPN": "JBLLIVEBEAM3BLKAM"
+        }
+      }
+    ],
+    "anker-space-one-pro-black": [
+      {
+        "date": "2026-11-09",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644042479",
+          "MPN": "A3062Z11"
+        }
+      }
+    ],
+    "google-pixel-watch-4-45mm-matte-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-live-680nc-black": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-soundlink-home-cool-gray": [
+      {
+        "date": "2026-11-09",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ult-field-7-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242928961",
+          "MPN": "SRSULT70"
+        }
+      }
+    ],
+    "sony-ult-field-3-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242931886",
+          "MPN": "SRSULT30/B"
+        }
+      }
+    ],
+    "sony-ult-field-5-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242931947",
+          "MPN": "SRSULT50/B"
+        }
+      }
+    ],
+    "sony-inzone-buds-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-bravia-theatre-bar-6-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-qc-ultra-earbuds-2nd-gen-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-smart-ultra-soundbar-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817848244",
+          "MPN": "882963-1100"
+        }
+      }
+    ],
+    "jbl-live-buds-3-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036401661",
+          "MPN": "JBLLIVEBUDS3BLKAM"
+        }
+      }
+    ],
+    "jbl-boombox-4-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036413220",
+          "MPN": "JBLBOOMBOX4BLKAM"
+        }
+      }
+    ],
+    "jbl-partybox-330-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036422154",
+          "MPN": "JBLPB330BLKAM"
+        }
+      }
+    ],
+    "jbl-partybox-130-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-tune-beam-2-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-g915-x-tkl-tactile-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855194794",
+          "MPN": "920-012715"
+        }
+      }
+    ],
+    "logitech-g-pro-x-superlight-2c-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-mx-master-3s-bluetooth-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-deathadder-v3-hyperspeed-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-kraken-v4-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-seiren-v3-mini-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-viper-v3-hyperspeed-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-stinger-2-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-pulsefire-haste-2-wireless-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-quadcast-2-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-scimitar-elite-wireless-se-gun-metal": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-pencil-pro-white": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-pencil-usb-c-white": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949133626",
+          "MPN": "MUWA3AM/A"
+        }
+      }
+    ],
+    "apple-magic-keyboard-touch-id-usb-c-white": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-watch-se3-44mm-gps-starlight": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-watch-series-12-46mm-gps-dark-bronze": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-buds3-pro-silver": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-switch-2-camera": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-switch-2-dock-set": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-joy-con-2-charging-grip": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-forerunner-970-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-forerunner-570-47mm-slate-gray": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-fenix-8-47mm-carbon-gray": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-q1-he-carbon-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-q6-max-carbon-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-q5-max-carbon-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-liberty-5-pro-black": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644311063",
+          "MPN": "D1203Z11"
+        }
+      }
+    ],
+    "anker-prime-power-bank-20k-220w-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-aw2725q": [
+      {
+        "date": "2026-11-15",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116493297",
+          "MPN": "2MHGG"
+        }
+      }
+    ],
+    "alienware-aw2725dm": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-aw2725d": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-u4025qw": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-omen-27qs-g2-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-omen-transcend-32-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "amazon-kindle-16gb-2024-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-strix-scope-ii-96-wireless-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-azoth-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-xbox-ally-x-black": [
+      {
+        "date": "2026-11-15",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-bravia-theatre-bar-9-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242929555",
+          "MPN": "HTA9000"
+        }
+      }
+    ],
+    "sony-bravia-theatre-bar-8-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242929548",
+          "MPN": "HTA8000"
+        }
+      }
+    ],
+    "sony-ult-tower-9-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ult-tower-5-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ult-tower-max-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-playstation-gaming-monitor-27-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-lifestyle-ultra-soundbar-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817858915",
+          "MPN": "892930-1100"
+        }
+      }
+    ],
+    "bose-qc-headphones-2nd-gen-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "017817859684",
+          "MPN": "895491-0100"
+        }
+      }
+    ],
+    "bose-tv-speaker-2nd-gen-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-vibe-beam-2-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036405041",
+          "MPN": "JBLVBEAM2BLKAM"
+        }
+      }
+    ],
+    "jbl-tune-flex-2-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036405614",
+          "MPN": "JBLTFLEX2BLKAM"
+        }
+      }
+    ],
+    "jbl-tune-buds-2-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036405737",
+          "MPN": "JBLTBUDS2BLKAM"
+        }
+      }
+    ],
+    "jbl-partybox-520-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036408615",
+          "MPN": "JBLPARTYBOX520AM"
+        }
+      }
+    ],
+    "logitech-g502-x-lightspeed-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855167057",
+          "MPN": "910-006178"
+        }
+      }
+    ],
+    "logitech-pro-x3-lightspeed-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-g309-lightspeed-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-huntsman-v3-pro-tkl-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-kraken-v4-x-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-basilisk-v3-x-hyperspeed-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-barracuda-x-chroma-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-hammerhead-v3-x-hyperspeed-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-alpha-2-wireless-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-ii-black-red": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-hs80-v2-max-steel-gray": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-hs80-max-steel-gray": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-k70-pro-tkl-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840006683650",
+          "MPN": "CH-911911G-NA"
+        }
+      }
+    ],
+    "corsair-k70-core-tkl-rgb-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840006678786",
+          "MPN": "CH-911911E-NA"
+        }
+      }
+    ],
+    "apple-tv-4k-4th-gen-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951453064",
+          "MPN": "MLFF4LL/A"
+        }
+      }
+    ],
+    "apple-homepod-mini-2nd-gen-midnight": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-homepod-2nd-gen-midnight": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-airtag-2nd-gen-white": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950667295",
+          "MPN": "MFE94LL/A"
+        }
+      }
+    ],
+    "samsung-hw-q990f-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-odyssey-g70f-27-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-alarmo-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-switch-2-carrying-case-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496886073"
+        }
+      }
+    ],
+    "garmin-venu-4-41mm-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-hrm-fit-black": [
+      {
+        "date": "2026-11-17",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759326524",
+          "MPN": "010-13314-00"
+        }
+      }
+    ],
+    "garmin-approach-s72-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-q6-he-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-soundcore-sleep-a30-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-soundcore-liberty-5-pro-max-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-aw3225qf-lunar-light": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-960-ergonomic-wireless-keyboard-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "ray-ban-meta-gen-2-wayfarer-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-live-flex-3-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-azoth-x-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-harpe-ace-extreme-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-falchion-rx-low-profile-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-cetra-speednova-white": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-proart-pa32ucdm-black": [
+      {
+        "date": "2026-11-17",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-partybox-720-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036414289",
+          "MPN": "JBLPARTYBOX720AM"
+        }
+      }
+    ],
+    "jbl-bar-1000-mk2-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036407861",
+          "MPN": "JBLBAR1000M2BLKAM"
+        }
+      }
+    ],
+    "sony-bravia-theatre-rear-8-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242931749",
+          "MPN": "SA-RS8"
+        }
+      }
+    ],
+    "sony-inzone-h9-ii-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-endurance-race-2-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ult-tower-7-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-bravia-theatre-bar-7-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-g502-hero-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855141996",
+          "MPN": "910-005469"
+        }
+      }
+    ],
+    "keychron-k8-max-brown": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "EAN": "4895248881278",
+          "SKU": "K8M-J3"
+        }
+      }
+    ],
+    "logitech-astro-a50-x-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855190826",
+          "MPN": "939-002126"
+        }
+      }
+    ],
+    "razer-blackwidow-v4-low-profile-tkl-green-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-deathadder-v3-pro-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840272903001",
+          "MPN": "RZ01-04630100-R3U1"
+        }
+      }
+    ],
+    "corsair-m65-rgb-ultra-wireless-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840006657651",
+          "MPN": "CH-9319411-NA2"
+        }
+      }
+    ],
+    "logitech-g515-lightspeed-tkl-tactile-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855193612",
+          "MPN": "920-012423"
+        }
+      }
+    ],
+    "logitech-pro-x-2-lightspeed-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855183767",
+          "MPN": "981-001262"
+        }
+      }
+    ],
+    "garmin-descent-x10-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-descent-g2-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-music-frame-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276824321",
+          "MPN": "HW-LS60D/ZA"
+        }
+      }
+    ],
+    "samsung-odyssey-g9-g91f-49-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-joy-con-2-wheel-set": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "045496884802",
+          "MPN": "BEEABU2AA"
+        }
+      }
+    ],
+    "keychron-v6-max-carbon-black-brown": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-ring-size-9-titanium-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-enduro-3-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759339296",
+          "MPN": "010-02751-00"
+        }
+      }
+    ],
+    "google-fitbit-charge-6-obsidian-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "amazon-fire-tv-stick-4k-max-2nd-gen-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-strix-scope-ii-96-rx-wireless-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-tuf-gaming-k3-gen-ii-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-e27-g5-fhd-monitor-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-555-usb-c-hub-8-in-1-gray": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-prime-docking-station-14-in-1-displaylink-gray": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-maggo-power-bank-10k-qi2-black-stone": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-soundcore-v30i-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-soundcore-aerofit-pro-midnight-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644153014",
+          "MPN": "A3871Z11"
+        }
+      }
+    ],
+    "asus-zenscreen-mb16acv-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "192876978498",
+          "MPN": "MB16ACV"
+        }
+      }
+    ],
+    "asus-rog-harpe-ii-ace-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-27-plus-4k-monitor-s2725qc": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116485124",
+          "MPN": "S2725QC"
+        }
+      }
+    ],
+    "google-fitbit-inspire-3-midnight-zen-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810073611573",
+          "MPN": "FB424BKBK-US"
+        }
+      }
+    ],
+    "sony-inzone-mouse-a-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-inzone-kbd-h75-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-g733-lightspeed-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855155580",
+          "MPN": "981-000863"
+        }
+      }
+    ],
+    "logitech-g335-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-zone-vibe-100-graphite": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855177957",
+          "MPN": "981-001256"
+        }
+      }
+    ],
+    "razer-leviathan-v2-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-nommo-v2-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-pulsefire-haste-2-core-wireless-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197498115382",
+          "MPN": "8R2E6AA"
+        }
+      }
+    ],
+    "logitech-astro-a50-gen-5-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855199621",
+          "MPN": "939-002217"
+        }
+      }
+    ],
+    "garmin-tactix-8-47mm-amoled-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759344030",
+          "MPN": "010-03405-00"
+        }
+      }
+    ],
+    "asus-tuf-gaming-vg27aq3a-black": [
+      {
+        "date": "2026-11-18",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105079663",
+          "MPN": "VG27AQ3A"
+        }
+      }
+    ],
+    "anker-soundcore-space-a40-black": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-ipad-mini-a17-pro-128gb-wifi-space-gray": [
+      {
+        "date": "2026-11-18",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-bravia-theatre-rear-9-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242934221",
+          "MPN": "SA-RS9"
+        }
+      }
+    ],
+    "jbl-authentics-500-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036396264",
+          "MPN": "JBLAUTH500BLKAM"
+        }
+      }
+    ],
+    "jbl-vibe-flex-2-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036404921",
+          "MPN": "JBLVFLEX2BLKAM"
+        }
+      }
+    ],
+    "razer-leviathan-v2-x-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810056146771",
+          "MPN": "RZ05-04280100-R3U1"
+        }
+      }
+    ],
+    "razer-nommo-v2-pro-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-nommo-v2-x-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-stinger-2-core-pc-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "196548418183",
+          "MPN": "683L9AA"
+        }
+      }
+    ],
+    "sony-inzone-e9-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242933187",
+          "MPN": "IER-G900B"
+        }
+      }
+    ],
+    "jbl-charge-5-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rt-be58u-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105452916",
+          "MPN": "RT-BE58U"
+        }
+      }
+    ],
+    "asus-rog-strix-oled-xg27acdms-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105871380",
+          "MPN": "XG27ACDMS"
+        }
+      }
+    ],
+    "dell-ultrasharp-34-curved-u3425we-silver": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-pro-32-plus-4k-p3225qe-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-975-dual-mode-wireless-keyboard-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195908664512",
+          "MPN": "3Z726AA#ABA"
+        }
+      }
+    ],
+    "hp-710-rechargeable-silent-mouse-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-alpha-wireless-black-red": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-alloy-rise-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-void-wireless-v2-carbon": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-darkstar-wireless-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "corsair-sabre-v2-pro-wireless-white": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "keychron-k10-max-black-red": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "EAN": "4895248884569",
+          "SKU": "K10M-H1"
+        }
+      }
+    ],
+    "keychron-q2-max-carbon-black-brown": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "bose-bass-module-700-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "microsoft-surface-slim-pen-2-matte-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "microsoft-surface-laptop-15-8th-edition-platinum": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-legion-go-2-32gb-1tb-eclipse-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-16-area-51-rtx-5070-ti-2tb-liquid-teal": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "alienware-aw2725qf-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "meta-oakley-meta-hstn-clear-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "meta-quest-3s-256gb": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-watch9-44mm-bt-graphite": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957312281",
+          "MPN": "SM-L350NZKAXAA"
+        }
+      }
+    ],
+    "google-tv-streamer-4k-porcelain": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-airpods-4-anc-white": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nintendo-switch-2-all-in-one-carrying-case-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-srs-xb100-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "027242926059",
+          "MPN": "SRSXB100/B"
+        }
+      }
+    ],
+    "sony-inzone-m10s-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-brio-500-graphite": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855180452",
+          "MPN": "960-001493"
+        }
+      }
+    ],
+    "logitech-g305-lightspeed-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855137692",
+          "MPN": "910-005280"
+        }
+      }
+    ],
+    "jbl-partybox-club-120-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036399517",
+          "MPN": "JBLPBCLUB120AM"
+        }
+      }
+    ],
+    "jbl-live-670nc-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036397599",
+          "MPN": "JBLLIVE670NCBLKAM"
+        }
+      }
+    ],
+    "jbl-vibe-buds-2-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036405164",
+          "MPN": "JBLVBUDS2BLKAM"
+        }
+      }
+    ],
+    "razer-viper-v3-pro-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-blackwidow-v4-75-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-wolverine-v3-tournament-edition-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-soundcore-space-q45-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-soundcore-liberty-4-nc-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "194644126124",
+          "MPN": "A3947Z11"
+        }
+      }
+    ],
+    "garmin-edge-840-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759299927",
+          "MPN": "010-02695-00"
+        }
+      }
+    ],
+    "garmin-approach-s70-47mm-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759323622",
+          "MPN": "010-02746-02"
+        }
+      }
+    ],
+    "garmin-descent-mk3-43mm-steel-fog-gray": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759333027",
+          "MPN": "010-02753-03"
+        }
+      }
+    ],
+    "jbl-authentics-300-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-hw-q600f-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276936895",
+          "MPN": "HW-Q600F/ZA"
+        }
+      }
+    ],
+    "lenovo-thinkpad-t14-gen-5-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-thinkpad-x1-carbon-gen-13-aura-edition": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-wf-c700n-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-inzone-h3-white": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ht-a5000-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ht-s400-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-g435-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855165763",
+          "MPN": "981-001049"
+        }
+      }
+    ],
+    "logitech-brio-100-graphite": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855188588",
+          "MPN": "960-001580"
+        }
+      }
+    ],
+    "logitech-signature-m650-l-graphite": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "logitech-zone-vibe-125-graphite": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-authentics-200-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-partybox-encore-essential-2-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-bar-500-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "jbl-tune-520bt-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-legion-pro-5-gen-10-eclipse-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-blackshark-v3-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-cobra-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "razer-huntsman-v3-pro-mini-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-thinkpad-t16-gen-4-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-soundcore-aerofit-2-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "anker-prime-67w-gan-charger": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-venu-3s-pebble-gray": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-approach-s44-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-edge-1040-solar-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-smarttag-2-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-hw-q800f-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276934242",
+          "MPN": "HW-Q800F/ZA"
+        }
+      }
+    ],
+    "samsung-hw-qs700f-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276934273",
+          "MPN": "HW-QS700F/ZA"
+        }
+      }
+    ],
+    "microsoft-surface-laptop-13-2025-ocean-512gb": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "196388548231",
+          "MPN": "EP2-33432"
+        }
+      }
+    ],
+    "apple-140w-usb-c-power-adapter-white": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-35w-dual-usb-c-compact-power-adapter-white": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "garmin-fenix-8-solar-sapphire-47mm-carbon-gray": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759339326",
+          "MPN": "010-02906-10"
+        }
+      }
+    ],
+    "logitech-signature-slim-k950-graphite": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855192974",
+          "MPN": "920-012424"
+        }
+      }
+    ],
+    "asus-zenwifi-axe7800-3-pack-white": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-hw-s60d-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276823935",
+          "MPN": "HW-S60D/ZA"
+        }
+      }
+    ],
+    "dell-g16-7630-gray": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-victus-15-fb3093dx-mica-silver": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-buds3-silver": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "887276868059",
+          "MPN": "SM-R530NZAAXAR"
+        }
+      }
+    ],
+    "asus-rog-swift-oled-pg32ucdm-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105413726",
+          "MPN": "PG32UCDM"
+        }
+      }
+    ],
+    "asus-rt-be86u-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105581432",
+          "MPN": "RT-BE86U"
+        }
+      }
+    ],
+    "microsoft-surface-thunderbolt-4-dock-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "196388142200",
+          "MPN": "T8I-00001"
+        }
+      }
+    ],
+    "asus-rt-be92u-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105580633",
+          "MPN": "RT-BE92U"
+        }
+      }
+    ],
+    "meta-ray-ban-skyler-gen-2-green-shiny-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "google-nest-hub-2nd-gen-charcoal": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "193575009223",
+          "MPN": "GA01892-US"
+        }
+      }
+    ],
+    "asus-zenwifi-bt8-2-pack-white": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105532045",
+          "MPN": "BT8(W-2-PK)"
+        }
+      }
+    ],
+    "asus-zenwifi-bt10-2-pack-white": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-cloud-iii-wireless-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hyperx-alloy-origins-60-black": [
+      {
+        "date": "2026-11-20",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "196188048948",
+          "MPN": "4P5N4AA#ABA"
+        }
+      }
+    ],
+    "corsair-k65-pro-mini-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-tuf-gaming-m4-air-black": [
+      {
+        "date": "2026-11-20",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "shokz-openfit-2-se-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "shokz-openrun-air-2-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "shokz-opendots-air-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810202687417",
+          "MPN": "E210-ST-BK-US"
+        }
+      }
+    ],
+    "shokz-openrun-gray-standard": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "850033806229",
+          "MPN": "S803-ST-GY-US"
+        }
+      }
+    ],
+    "sonos-era-100-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840136805830",
+          "MPN": "E10G1US1BLK"
+        }
+      }
+    ],
+    "sonos-arc-ultra-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840136811336",
+          "MPN": "ARCG2US1BLK"
+        }
+      }
+    ],
+    "marshall-monitor-iii-anc-cream": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "EAN": "7340055411479",
+          "MPN": "1009077"
+        }
+      }
+    ],
+    "skullcandy-crusher-evo-matte-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "turtle-beach-stealth-pro-ii-xbox-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "840454400755",
+          "MPN": "TBS-2104-05"
+        }
+      }
+    ],
+    "technics-eah-az100-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sennheiser-momentum-true-wireless-4-black-graphite": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810091272466",
+          "MPN": "700365"
+        }
+      }
+    ],
+    "anker-soundcore-space-2-pro-jet-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "beats-solo-buds-orange": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "beats-studio-buds-plus-ivory": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "google-pixel-10a-128gb-obsidian": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "motorola-moto-g-stylus-2025-256gb-gibraltar-sea": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "motorola-moto-g-power-2025-128gb-leaf-green": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "motorola-edge-2026-128gb-martini-olive": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-iphone-17-pro-256gb-silver": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-airtag-2nd-gen-4-pack-white": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950667455",
+          "MPN": "MFEA4LL/A"
+        }
+      }
+    ],
+    "hisense-m7sr-75": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-u7900h-75": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-s84h-65": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "tcl-q6ch-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-hw-b650f-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-music-studio-5-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957266393",
+          "MPN": "HW-LS50H/ZA"
+        }
+      }
+    ],
+    "harman-kardon-onyx-studio-8-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dji-osmo-action-4-essential-combo-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "gopro-lit-hero-4k60-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810116384129",
+          "MPN": "CHDHF-132-AT"
+        }
+      }
+    ],
+    "dji-osmo-action-6-essential-combo-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dji-osmo-pocket-3-creator-combo-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "190021095007",
+          "MPN": "CP.OS.00000302.01"
+        }
+      }
+    ],
+    "insta360-ace-pro-2-xplorer-bundle-costco-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-yoga-7i-2-in-1-16-gen-10-luna-grey": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-legion-5a-15-3-eclipse-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "199276132093",
+          "MPN": "83Q70068US"
+        }
+      }
+    ],
+    "asus-zenbook-a14-ux3407qa-ps76-iceland-gray": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-omnibook-3-14-hz0788dx-nouvelle-silver": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "msi-mag-321up-qd-oled-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "824142363720",
+          "MPN": "MAG321UPQDOLED"
+        }
+      }
+    ],
+    "logitech-g-yeti-gx-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "097855190994",
+          "MPN": "988-000567"
+        }
+      }
+    ],
+    "amazon-echo-show-8-2025-glacier-white": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "amazon-echo-hub-white": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "sony-ult-tower-10-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-strix-g16-g614pr-rtx-5070-ti-eclipse-gray": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-watch7-40mm-green": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-thinkpad-e16-gen-3-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198157339941",
+          "MPN": "21ST0008US"
+        }
+      }
+    ],
+    "asus-rog-strix-xg27ucg-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-yoga-slim-7x-14-cosmic-blue": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-thinkpad-t14-gen-6-black": [
+      {
+        "date": "2026-11-21",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dji-osmo-360-standard-combo-black": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "190021135994",
+          "MPN": "CP.OS.00000441.02"
+        }
+      }
+    ],
+    "samsung-smart-monitor-m70f-32-white": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957027796",
+          "MPN": "LS32FM703UNXZA"
+        }
+      }
+    ],
+    "lenovo-ideapad-5-2-in-1-14-luna-grey": [
+      {
+        "date": "2026-11-21",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198154657529",
+          "MPN": "83GH000AUS"
+        }
+      }
+    ],
+    "shokz-opendots-2-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810202687523",
+          "MPN": "E320-ST-BK-US"
+        }
+      }
+    ],
+    "beats-solo-4-matte-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195949121708",
+          "MPN": "MUW23LL/A"
+        }
+      }
+    ],
+    "skullcandy-crusher-anc-2-black-tan": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "nothing-headphone-1-pro-black": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "amazon-echo-dot-max-graphite": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "harman-kardon-soundsticks-5-white": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036422468",
+          "MPN": "HKSOUNDSTK5WAM2"
+        }
+      }
+    ],
+    "harman-kardon-onyx-studio-9-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "028292291104",
+          "MPN": "HKOS9BLKAM"
+        }
+      }
+    ],
+    "garmin-venu-x1-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "753759342746",
+          "MPN": "010-02980-00"
+        }
+      }
+    ],
+    "oura-ring-5-size-8-silver": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "whoop-5-0-peak-obsidian": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810114363317",
+          "MPN": "973-004-000"
+        }
+      }
+    ],
+    "amazon-echo-time-graphite": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-watch-ultra-3-49mm-black-ocean-band": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950484311",
+          "MPN": "MF0J4LW/A"
+        }
+      }
+    ],
+    "apple-iphone-17-pro-max-256gb-cosmic-orange": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950638004",
+          "MPN": "MFXH4LL/A"
+        }
+      }
+    ],
+    "samsung-galaxy-z-flip8-256gb-graphite": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "0198957311260",
+          "MPN": "SM-F776UZKAXAA"
+        }
+      }
+    ],
+    "samsung-galaxy-tab-s10-fe-256gb-gray": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "apple-iphone-air-256gb-space-black": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "google-pixel-10-pro-128gb-obsidian": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "oneplus-15-12gb-256gb-infinite-black": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-s90h-65": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957270574",
+          "MPN": "QN65S90HAEXZA"
+        }
+      }
+    ],
+    "lg-oled-evo-c6-65": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195174137666",
+          "MPN": "OLED65C6PUA"
+        }
+      }
+    ],
+    "samsung-hw-q990h-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957269394",
+          "MPN": "HW-Q990H/ZA"
+        }
+      }
+    ],
+    "jbl-cinema-sb580-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "050036408530",
+          "MPN": "JBLSB580BLKAM"
+        }
+      }
+    ],
+    "samsung-smart-monitor-m70f-43-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957005435",
+          "MPN": "LS43FM702UNXZA"
+        }
+      }
+    ],
+    "samsung-odyssey-g73sh-32-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "198957301674",
+          "MPN": "LS32HG732SNXZA"
+        }
+      }
+    ],
+    "hisense-qd7-55": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-strix-xg27ucgr-black": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-legion-pro-7-gen-10-83ru0006us": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "199271660232",
+          "MPN": "83RU0006US"
+        }
+      }
+    ],
+    "alienware-16-aurora-lac16250-7469blu-blue": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "884116430469",
+          "MPN": "LAC16250-7469BLU-PUS"
+        }
+      }
+    ],
+    "lenovo-loq-essential-15arp11-83va001pus": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-zephyrus-g14-ga403um-r9hx4-white": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "hp-omen-transcend-14-14-fb1043dx-black": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "samsung-galaxy-book5-360-15-np750qha-ka1us-gray": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "lenovo-yoga-7i-2-in-1-14-83tc003xus-luna-grey": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dell-xps-13-ldx13260-5960sky-sky": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "dji-osmo-action-5-pro-standard-combo-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "190021114616",
+          "MPN": "CP.OS.00000377.01"
+        }
+      }
+    ],
+    "dji-osmo-pocket-3-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "190021094970",
+          "MPN": "CP.OS.00000301.01"
+        }
+      }
+    ],
+    "dji-mini-5-pro-rc-n3-gray": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "190021121126",
+          "MPN": "CP.MA.00000838.03"
+        }
+      }
+    ],
+    "dji-neo-2-drone-only-gray": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "190021157224",
+          "MPN": "CP.FP.00000270.01"
+        }
+      }
+    ],
+    "insta360-x5-standard-bundle-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "842126110955",
+          "MPN": "CINSAAHA_X501"
+        }
+      }
+    ],
+    "insta360-x6-standard-bundle-midnight-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "842126120213",
+          "MPN": "CINSABXA-X601"
+        }
+      }
+    ],
+    "gopro-hero13-black-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "810116381821",
+          "MPN": "CHDHX-131-TH"
+        }
+      }
+    ],
+    "insta360-go-3s-standard-bundle-128gb-midnight-black": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "842126106989",
+          "MPN": "CINSAATA_GO3S13"
+        }
+      }
+    ],
+    "asus-rog-delta-ii-white": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-keris-ii-ace-white": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-rog-strix-scope-ii-96-wireless-white-nx-storm": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "asus-zenwifi-bt8-3-pack-white": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105532090",
+          "MPN": "BT8(W-3-PK)"
+        }
+      }
+    ],
+    "asus-zenwifi-bt10-1-pack-white": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "197105429833",
+          "MPN": "BT10(W-1-PK)"
+        }
+      }
+    ],
+    "asus-tuf-gaming-m3-gen-ii-black": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "8bitdo-sn30-pro-hall-effect-g-classic": [
+      {
+        "date": "2026-11-22",
+        "status": "pending",
+        "identifiers": {}
+      }
+    ],
+    "microsoft-xbox-wireless-controller-forza-horizon-6-limited-edition": [
+      {
+        "date": "2026-11-22",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "196388601059",
+          "MPN": "EP2-42276"
+        }
+      }
+    ]
+  }
+}
