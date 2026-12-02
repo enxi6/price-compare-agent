@@ -10113,3 +10113,148 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
   added, no Amazon touch, no spending. Not pushed, not
   deployed — local commit only, for user review.
 
+## 162 — 2026-12-02: Daily refresh — 120 moves, Cyber Monday tail, ranking unchanged (194)
+
+- Meta sweep: 600/600 calls OK, 0 failed (11,993 raw listings).
+  Interrupted by a runtime restart at 467/600 (2 CLI timeouts,
+  180 s each: razer-blackshark-v3-black, razer-cobra-black);
+  the resume pass fetched the remaining 133, 0 failed. One raw
+  file (razer-huntsman-v3-pro-mini-black) was empty — the
+  restart killed its CLI call mid-write while the file already
+  existed, so the resume skipped it; deleted and re-fetched by
+  the resume pass. Identified stream: 70 models, 81 offers,
+  4 skipped (same 4 as 12-01: Beach Camera Kraken V4 Pro
+  product JSON 404s; Silarius Buds3 FE title is a "Pack of
+  10" bundle; Heart Rate Monitors USA Vivoactive 6 404;
+  Datavision Tab S10 FE+ 404).
+- Snapshot: 2,462 offers, 513 models with quotes (prev 2,469 /
+  512). 120 price moves: 43 cuts, 77 rises; 428 new quotes,
+  435 disappeared; quote pairs 2,295 -> 2,288. Exclusions:
+  title-mismatch 6,388, known-bad 160 (+15 today), non-us/
+  blocked 2,405, marketplace 262, prev-median-sanity 63
+  (after rebuild). The rises are the Cyber Monday promo wave
+  ending (biggest confirmed: NFM ULT Tower Max $998 ->
+  $1,499.99, Sonos Arc Ultra $849 -> $1,099, Samsung S90H
+  $1,399.99 -> $1,599.99, HyperX OMEN 27Q $299.99 -> $499.99
+  while out of stock).
+- Page-confirmed cuts: Focus Camera WH-1000XM5 $398.00 ->
+  $248.00 (identified stream, in stock), Skullcandy Crusher
+  ANC 2 $259.99 -> $149.99 (Skullcandy direct, pinned True
+  Black variant in stock; the $259.99 was a limited-edition
+  colorway price), Logitech G Pro X Superlight 2 DEX $159.99
+  -> $149.99 (Logitech direct, in stock), Logitech G Pro X3
+  $249.99 -> $209.99 (Best Buy, sold by Best Buy), Razer
+  BlackWidow V4 75% $199.99 -> $129.99 (Abt, manufacturer
+  rebate ends 12/05/2026), LG C6 65 $1,699.99 -> $1,399.99
+  (RC Willey, in stock), NFM Surface Laptop 13 $1,579.00 ->
+  $1,198.99 (comp $1,699.99, save $501). Page-confirmed
+  rises: HyperX OMEN OLED 27Q $299.99 -> $499.99 (HyperX
+  direct; out of stock both days — the $299.99 was a sale
+  price on an OOS unit), Sonos Arc Ultra $849 -> $1,099
+  (Sonos direct), NFM ULT Tower Max $998 -> $1,499.99,
+  Samsung S90H 65 $1,399.99 -> $1,599.99 (Samsung direct, in
+  stock), Best Buy WHOOP 5.0 Peak $199 -> $239 (sold by Best
+  Buy), Target Turtle Beach Stealth Pro II $249.99 -> $349.99,
+  Home Depot Echo Time $99.99 -> $199.99 (list price; the
+  $99.99 was the Black Friday deal, comp $199.99).
+- Falsified by page checks (+15 KNOWN_BAD, one rebuild):
+  Dell XPS 13 $2,199.99 is the configurator's top config
+  (Sky, Ultra 7 355/32GB/1TB); the pinned 5960 config is in
+  the ~$999-1,249 range — the feed's default config switched,
+  not a price move (page header says Sold Out for that
+  config, JSON-LD says InStock — availability ambiguous);
+  Sonos Era 100 $189 sits on the Era 100 SL page (no-mic
+  variant); the real Era 100 is $219, so the "$149 -> $189"
+  move is a wrong-variant URL and the real $149 -> $219 move
+  never reached the snapshot (feed never returned the real
+  page); Best Buy ThinkPad E16 $1,199.99 and $1,299.99 are
+  IST Computers marketplace rows (professionally upgraded,
+  resealed, seller warranty, not Lenovo's); $1,299.99 is also
+  the 1TB config, not the pinned 512GB (catalog pins Ryzen 7
+  250 / 512GB / Multi-Touch only); Best Buy Quest 3S $549 is
+  EZ Tech marketplace; Best Buy Ray-Ban Skyler $349.99 is
+  Fulfillio marketplace; Macy's Music Frame $297.99 is Walts
+  TV marketplace ("will not ship in Macy's packaging");
+  Macy's PS5 Pro page says $1,820.99, not $1,912.99 (feed
+  stale or intraday move — page is authoritative); Fleetfeet
+  Garmin rows are wrong across the board (Venu 3S page
+  $299.99, Forerunner 965 page $449.99, Venu 4 page shows
+  $549.99 struck through with a $449.99 sale price — the feed
+  took the list price); Abt S90H $1,397.99 is the 55" price
+  on the 65" page (65" is $1,597.99); B&H G515 $79.99 is the
+  White GL Linear variant (MPN 920-012537), not the pinned
+  Tactile Black (feed title carries no color/switch words —
+  builder gap); Fleetfeet Fenix 9 $1,049.99 URL is the Fenix
+  13 product; CSO Descent Mk3 $1,299.99 is the 51mm variant
+  (per the .js payload: 53758882087222 is 51mm Carbon Gray;
+  the pinned 43mm Steel/Fog Gray, 53758882054454, is $899.99
+  — builder gap: the feed title carries no size word).
+  Voltivaa Xbox Series X $799.99 and Cartsnap04 M70F 43"
+  $1,453.64 show their prices on the page but are unverified
+  Shopify storefronts (Voltivaa's own listing says "confirm
+  disc or all-digital before ordering"; Cartsnap04 says
+  "Sale Sold out" while JSON-LD says InStock) — left in the
+  snapshot as suspected-only, not counted as confirmed moves,
+  per the Ballersclubkickz/Mikestechshop precedent.
+- Unverified (page blocked or no price): three Walmart rows
+  hit the "Robot or human?" bot check (ROG Strix G16 $2,297,
+  Oura Ring 5 $299, Quest 3 512GB $749.99) — left
+  feed-reported, no workaround attempted; CDW ThinkPad E16
+  $1,153.99 (pinned Ryzen 7/512GB config, but the CDW page
+  text carries no price) and NFM HW-Q600F $397.99 (no price
+  on the NFM page) are feed-reported only; Fleetfeet Fenix 9
+  $999.99 could not be verified — the only page copy is 24
+  days stale (crawled 2026-11-08). The long tail of smaller
+  >$5 moves (ASUS direct, Anker at Target, Garmin at other
+  merchants) was not page-checked and stays feed-reported.
+- Rotation: Sony patrol (live browser, 10:54–10:59 PT) — all
+  55 Sony catalog models checked at electronics.sony.com /
+  PlayStation Direct; no page blocked. Changes vs the
+  2026-11-24 patrol: ULT FIELD 7 $349.99 -> $449.99 sale
+  (list $499.99), in stock; ULT FIELD 5 $179.99 -> $189.99
+  sale (list $349.99), matching the 11-30 hand row;
+  WF-C700N $119.99 -> $78.00 sale, still Out Of Stock;
+  DualSense White back in stock at $54.00 sale (list $74.00,
+  deal 11/15–12/07/2026) on a second PlayStation Direct
+  listing — the older plain listing still shows $74.00
+  Currently Unavailable; no UPC on the product page, so
+  still no new UPC evidence. WH-CH720N $179.99 in stock in
+  Black (White out of stock). Unchanged: WH-1000XM5 $198,
+  WH-1000XM6 $348, WF-1000XM6 $248, BRAVIA Theatre Bar 9
+  $1,399.99 sale, ULT FIELD 3 $129.99 sale, PULSE Elite $109
+  sale but Currently Unavailable, PS5 Pro $899 / PS5 Slim
+  Digital $599 / PS5 Slim 1TB $649 all Currently
+  Unavailable. PlayStation Portal stock not verifiable
+  without sign-in ("Sign In to Buy", no stock label). PS
+  Direct deal end dates confirmed as before (DualSense
+  12/07, Edge 12/14, PULSE/Access 12/21, 27" monitor
+  12/31/2026). Next patrol: Nintendo. MX Master 4 retailer
+  hunt stays PAUSED (user-nodded 2026-11-18). MacBook Pro 14
+  M6 UPC resolved (2026-11-07) — not pending.
+- Price history: rebuild added Dec 2 (26 days, 3,850
+  points). The Dec 2 reconstruction equals the merged
+  snapshot exactly (194 models, 215 offers, 0 diffs). The
+  three history tests pinned Dec 1 counts, so they were
+  re-pinned to Dec 2 (coverage_end, days 25 -> 26, xm5
+  days_with_data 22 -> 23, history_points 3,656 -> 3,850);
+  the pinned-day design means each refresh advances them.
+  Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires 12/09/2026 —
+  the $373 carry and the $439 KNOWN_BAD entry stay, removal
+  moves to 2026-12-10. Macy's PS5 Pro page still lists UPC
+  711719024538 in its features text (second source
+  re-confirmed today); the PS5 Pro UPC decision still awaits
+  the user nod. Macy's has a second PS5 Pro listing at
+  $1,969.99 (ID 29725551), unchecked. NFM Studio Display
+  two-SKU confusion stands; Bose Lifestyle Ultra $899 /
+  $1,099 rows standing (config unresolved); Switch 2
+  carrying cases no rows (sold out / delisted); MacBook Neo
+  zero offers. Builder gaps noted: (1) feed titles often
+  carry no size/switch/color words, so wrong-variant rows
+  slip past the title check (G515 Linear, Descent Mk3 51mm);
+  (2) the (merchant, price) dedupe still collapses
+  colorways at equal price (pre-existing); (3) the config
+  check does not parse hz-numbers (pre-existing).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.

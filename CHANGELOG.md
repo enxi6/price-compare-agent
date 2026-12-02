@@ -34,6 +34,64 @@ releases; breaking changes are called out in the release notes.
 
 ### Fixed
 
+- Daily refresh 2026-12-02: 120 price moves (43 cuts, 77 rises),
+  428 new quotes, 435 disappeared; snapshot 2,462 offers, 513
+  models with quotes (prev 2,469 / 512). The Meta sweep was
+  interrupted by a runtime restart at 467/600 (2 CLI timeouts);
+  the resume pass fetched the remaining 133, then one empty raw
+  file (Huntsman V3 Pro Mini, killed mid-write) was re-fetched
+  — 600/600 OK, 11,993 raw listings. Identified stream: 70
+  models, 81 offers, 4 skipped (same 4 as 12-01: Beach Camera
+  Kraken V4 Pro 404, Silarius Buds3 FE bundle title, Heart Rate
+  Monitors USA Vivoactive 6 404, Datavision Tab S10 FE+ 404).
+  Page-confirmed cuts: Focus Camera WH-1000XM5 $398.00 →
+  $248.00 (identified stream, in stock), Skullcandy Crusher
+  ANC 2 $259.99 → $149.99 (Skullcandy direct, True Black in
+  stock), Logitech G Pro X Superlight 2 DEX $159.99 → $149.99
+  (Logitech direct, in stock), Logitech G Pro X3 $249.99 →
+  $209.99 (Best Buy, sold by Best Buy), Razer BlackWidow V4
+  75% $199.99 → $129.99 (Abt, rebate ends 12/05), LG C6 65
+  $1,699.99 → $1,399.99 (RC Willey, in stock), NFM Surface
+  Laptop 13 $1,579.00 → $1,198.99 (comp $1,699.99). Page-
+  confirmed rises (Cyber Monday promos ending): HyperX OMEN
+  OLED 27Q $299.99 → $499.99 (HyperX direct, out of stock
+  both days), Sonos Arc Ultra $849.00 → $1,099.00 (Sonos
+  direct), NFM ULT Tower Max $998.00 → $1,499.99, Samsung S90H
+  65 $1,399.99 → $1,599.99 (Samsung direct, in stock), Best
+  Buy WHOOP 5.0 Peak $199.00 → $239.00, Target Turtle Beach
+  Stealth Pro II $249.99 → $349.99, Home Depot Echo Time
+  $99.99 → $199.99 (list price, Black Friday deal ended).
+  Falsified by page checks (+15 KNOWN_BAD, one rebuild): Dell
+  XPS 13 $2,199.99 is the configurator's top config, not the
+  pinned 5960; Sonos Era 100 $189 sits on the Era 100 SL page
+  (real Era 100 is $219); Best Buy ThinkPad E16 $1,199.99 /
+  $1,299.99 are IST Computers marketplace rows (resealed,
+  upgraded); Best Buy Quest 3S $549 is EZ Tech marketplace;
+  Best Buy Ray-Ban Skyler $349.99 is Fulfillio marketplace;
+  Macy's Music Frame $297.99 is Walts TV marketplace; Macy's
+  PS5 Pro page says $1,820.99, not $1,912.99; Fleetfeet Garmin
+  rows are wrong (Venu 3S page $299.99, Forerunner 965 page
+  $449.99, Venu 4 sale $449.99 — feed took the list price);
+  Abt S90H $1,397.99 is the 55" price on the 65" page; B&H
+  G515 $79.99 is the White GL Linear variant, not pinned
+  Tactile Black; Fleetfeet Fenix 9 $1,049.99 URL is the Fenix
+  13 product; CSO Descent Mk3 $1,299.99 is the 51mm variant
+  (pinned 43mm Steel/Fog Gray is $899.99). Unverified: three
+  Walmart rows (bot check — ROG Strix G16 $2,297, Oura Ring 5
+  $299, Quest 3 512GB $749.99), CDW ThinkPad E16 $1,153.99
+  and NFM Q600F $397.99 (no price on the page), Fleetfeet
+  Fenix 9 $999.99 (24-day-stale page copy). Sony patrol (live
+  browser, all 55 models): ULT FIELD 7 $349.99 → $449.99
+  (sale, list $499.99), ULT FIELD 5 $179.99 → $189.99,
+  WF-C700N $119.99 → $78.00 sale but still out of stock,
+  DualSense White back in stock at $54.00 sale (list $74.00,
+  deal ends 12/07; no UPC on the page), WH-CH720N Black in
+  stock $179.99; PS5 Pro / Slim Digital / Slim 1TB still
+  Currently Unavailable; PlayStation Portal stock not
+  verifiable without sign-in. Ranking unchanged: 194 models,
+  215 matched. Price history extended to 26 days (3,850
+  points); history tests re-pinned Dec 1 → Dec 2. Tests 66
+  passed.
 - Daily refresh 2026-12-01: 192 price moves (29 cuts, 163 rises —
   Cyber Monday promos ending), 358 new quotes, 338 disappeared;
   snapshot 2,469 offers, 512 models with quotes (prev 2,441 /
