@@ -34,6 +34,49 @@ releases; breaking changes are called out in the release notes.
 
 ### Fixed
 
+- Daily refresh 2026-12-03: 90 price moves (40 cuts, 50 rises),
+  241 new quotes, 207 disappeared; snapshot 2,485 offers, 517
+  models with quotes (prev 2,462 / 513). The Meta sweep was
+  interrupted by a runtime restart at 495/600 (5 CLI timeouts);
+  the resume pass fetched the remaining 105, 0 failed — 600/600
+  OK, 11,990 raw listings. One raw file (ASUS TUF Gaming M4
+  Air) was empty and re-fetched by hand (20 products). Identified
+  stream: 70 models, 81 offers, 4 skipped (same 4 as 12-02:
+  Beach Camera Kraken V4 Pro 404, Silarius Buds3 FE bundle
+  title, Heart Rate Monitors USA Vivoactive 6 404, Datavision
+  Tab S10 FE+ 404); one move, page-confirmed: Bose Ultra Open
+  Earbuds 2nd Gen $279.00 → $269.00 (Beach Camera, in stock).
+  Page-confirmed cuts: QVC Bose Lifestyle Ultra $1,099.00 →
+  $899.98, B&H Mac Studio M5 Max $2,399.00 → $2,299.00
+  (MHL64LL/A, in stock), B&H Beats Solo 4 $199.95 → $130.00
+  (Holiday Savings $70), Best Buy PS5 Slim 1TB $1,349.00 →
+  $1,199.00 (standalone console, Model 1000049888, Best Buy
+  itself). Page-confirmed rises: ASUS Zenbook A14 $1,199.99 →
+  $1,599.99 (ASUS direct, pinned UX3407QA-PS76), NFM Mac Studio
+  M5 Max $2,298.00 → $2,498.00 (pre-order, est. 12/11), NFM
+  Mac mini M6 $778.00 → $898.00 (pre-order), Merlin's TV
+  Samsung S90H 65 $1,399.99 → $1,599.99, NFM Galaxy Z Flip8
+  $969.99 → $1,129.99, Corsair VIRTUOSO MAX $189.99 → $299.99
+  (Corsair direct), NFM Studio Display $1,385.01 → $1,484.01
+  (MFEX4LL/A, Only 3 Left). Falsified by page checks (+6
+  KNOWN_BAD): Walmart IdeaPad 5 2-in-1 $1,089.99 (marketplace
+  Hubitx, Cosmic Blue 14AGP11 bundle, not Luna Grey 83GH000AUS),
+  Scheels tactix 8 $1,599.99 (AB Elite 51mm page, not standard
+  47mm), Athletic Annex Fenix 9 $999.99 (URL variant is 43mm Fog
+  Gray, not 47mm Pebble Gray), Macy's PS5 $1,240.99 (marketplace
+  Velztorm 3-controller bundle, page $1,221.99), Best Buy
+  ThinkPad E16 $1,631.75 (marketplace Merchant Expo LLC),
+  Corsair K70 PRO TKL $169.99 (page sells CH-911951G-NA, not
+  pinned CH-911911G-NA). Almacenesjapon is Almacenes Japón,
+  ECUADOR — host blocked, its ULT Tower Max rows removed.
+  Unverified: ShopMyExchange PULSE Explore $299.00 (price
+  behind sign-in), Target MX Brio $175.99 (bot check; page
+  showed marketplace antonline first). Ranking unchanged (194
+  models, 215 matched offers). Nintendo patrol: no price
+  changes; Switch Lite Turquoise went out of stock at Nintendo
+  ($229.99). Price history extended to 27 days, 4,044 points;
+  the three history tests re-pinned to Dec 3.
+
 - Daily refresh 2026-12-02: 120 price moves (43 cuts, 77 rises),
   428 new quotes, 435 disappeared; snapshot 2,462 offers, 513
   models with quotes (prev 2,469 / 512). The Meta sweep was

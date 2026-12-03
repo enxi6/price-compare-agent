@@ -10258,3 +10258,93 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 163 — 2026-12-03: Daily refresh — 90 moves, 12 page-confirmed, 6 falsified + 1 non-US host blocked, ranking unchanged (194)
+
+- Meta sweep: 600/600 calls OK, 0 failed (11,990 raw listings).
+  Interrupted by a runtime restart at 495/600 (5 CLI timeouts,
+  180 s each: asus-zenwifi-bt8-2-pack-white,
+  asus-zenwifi-bt10-2-pack-white, hyperx-cloud-iii-wireless-black,
+  hyperx-alloy-origins-60-black, corsair-k65-pro-mini-black);
+  the resume pass fetched the remaining 105, 0 failed. One raw
+  file (asus-tuf-gaming-m4-air-black) was empty — deleted and
+  re-fetched by hand (20 products). Identified stream: 70 models,
+  81 offers, 4 skipped (same 4 as 12-02: Beach Camera Kraken V4
+  Pro product JSON 404s; Silarius Buds3 FE title is a "Pack of
+  10" bundle; Heart Rate Monitors USA Vivoactive 6 404;
+  Datavision Tab S10 FE+ 404).
+- Snapshot: 2,485 offers, 517 models with quotes (prev 2,462 /
+  513). 90 price moves: 40 cuts, 50 rises; 241 new quotes, 207
+  disappeared; quote pairs 2,288 -> 2,322. Exclusions:
+  title-mismatch 6,379, known-bad 155 (+6 today), non-us/
+  blocked 2,403, marketplace 253, prev-median-sanity 62
+  (after rebuild).
+- Page-confirmed cuts: QVC Bose Lifestyle Ultra $1,099.00 ->
+  $899.98, B&H Mac Studio M5 Max $2,399.00 -> $2,299.00
+  (MHL64LL/A, in stock), B&H Beats Solo 4 $199.95 -> $130.00
+  (Holiday Savings $70), Best Buy PS5 Slim 1TB $1,349.00 ->
+  $1,199.00 (standalone console, Model 1000049888, Best Buy
+  itself). Page-confirmed rises: ASUS Zenbook A14 $1,199.99 ->
+  $1,599.99 (ASUS direct, pinned UX3407QA-PS76), NFM Mac Studio
+  M5 Max $2,298.00 -> $2,498.00 (pre-order, est. arrival Fri
+  12/11/26), NFM Mac mini M6 $778.00 -> $898.00 (pre-order),
+  Merlin's TV Samsung S90H 65 $1,399.99 -> $1,599.99, NFM Galaxy
+  Z Flip8 $969.99 -> $1,129.99, Corsair VIRTUOSO MAX $189.99 ->
+  $299.99 (Corsair direct), NFM Studio Display $1,385.01 ->
+  $1,484.01 (MFEX4LL/A, Only 3 Left). Identified stream move:
+  Bose Ultra Open Earbuds 2nd Gen $279.00 -> $269.00 (Beach
+  Camera, page-confirmed: $269.00, in stock, ships & sold by
+  Beach Camera).
+- Falsified by page checks (+6 KNOWN_BAD, one rebuild):
+  Walmart IdeaPad 5 2-in-1 $1,089.99 (marketplace Hubitx, Cosmic
+  Blue 14AGP11 bundle, not Luna Grey 83GH000AUS); Scheels
+  tactix 8 $1,599.99 (AB Elite 51mm page, sale $1,349.99, not
+  standard 47mm 010-03405-00); Athletic Annex Fenix 9 $999.99
+  (URL variant is 43mm Fog Gray; the 47mm Pebble Gray exists at
+  $999.99 under a different variant id — feed may return it
+  correctly later, not hand-added); Macy's PS5 $1,240.99
+  (marketplace Velztorm, 3-controller bundle, page $1,221.99);
+  Best Buy ThinkPad E16 $1,631.75 (marketplace Merchant Expo
+  LLC, seller changed from IST Computers); Corsair K70 PRO TKL
+  $169.99 (page sells CH-911951G-NA, not pinned CH-911911G-NA).
+  Almacenesjapon is Almacenes Japón, ECUADOR — host added to
+  BLOCKED_HOSTS, its ULT Tower Max rows removed from both days'
+  scope. Unverified: ShopMyExchange PULSE Explore $299.00
+  (price behind sign-in); Target MX Brio $175.99 (bot check;
+  page showed marketplace antonline first). Long tail of
+  smaller >$5 moves stays feed-reported.
+- Rotation: Nintendo patrol (live browser, 10:54-10:59 PT), all
+  18 models, no blocks. NO price changes on any of the 16
+  priced items. Only change: Switch Lite (Turquoise) In Stock
+  -> OUT OF STOCK at Nintendo ($229.99). Switch 2 + Mario Kart
+  World Bundle still $499.99 (regular $549.99), offer ends
+  12/5/26; "Adventure Awaits" sale is gone. N64 / GameCube
+  controllers still NSO sign-in gated (stock unverifiable).
+  Alarmo Black still does not exist (only red $109.99); both
+  Switch 2 carrying cases still have no live listing. Next
+  patrol: Logitech. MX Master 4 retailer hunt stays PAUSED
+  (user-nodded 2026-11-18). M6 UPC resolved 2026-11-07.
+- Price history: rebuild added Dec 3 (27 days, 4,044 points).
+  The Dec 3 reconstruction equals the merged snapshot exactly
+  (194 models, 215 offers, 0 diffs). The three history tests
+  pinned Dec 2 counts, so they were re-pinned to Dec 3
+  (coverage_end, days 26 -> 27, xm5 days_with_data 23 -> 24,
+  history_points 3,850 -> 4,044); the pinned-day design means
+  each refresh advances them. Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires 12/09/2026 —
+  the $373 carry and the $439 KNOWN_BAD entry stay, removal
+  moves to 2026-12-10. Macy's PS5 Pro page still lists UPC
+  711719024538 (second source re-confirmed); UPC decision
+  still awaits user nod. Second Macy's PS5 Pro listing
+  $1,969.99 (ID 29725551) unchecked. NFM Studio Display
+  two-SKU confusion; Bose Lifestyle Ultra $899 / $1,099
+  standing; Switch 2 carrying cases no rows; MacBook Neo zero
+  offers. Walmart IdeaPad 5 2-in-1: neither Walmart row was
+  page-checked against pinned 83GH000AUS ($1,779.99 64GB/2TB
+  row unchecked). Builder gaps: feed titles often carry no
+  size / switch / color words (G515 Linear, Descent Mk3 51mm
+  slip past the title check); (merchant, price) dedupe
+  collapses colorways; config check does not parse hz-numbers.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
