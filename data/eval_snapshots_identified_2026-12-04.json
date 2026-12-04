@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "collected_at": "2026-12-04T18:54:29.358160Z",
+    "source": "shopify public product JSON sweep",
+    "source_tier": 1,
+    "identified": true,
+    "generated_by": "price_agent/collect_identified.py"
+  },
+  "models": {
+    "apple-airpods-max-2": {
+      "offers": [
+        {
+          "merchant": "Expercom",
+          "price": 549.0,
+          "title": "AirPods Max 2 - Midnight",
+          "url": "https://expercom.com/products/airpods-max-2?variant=45071980429346",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "195951039060",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:expercom.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "apple-ipad-pro-m5-11": {
+      "offers": [
+        {
+          "merchant": "Expercom",
+          "price": 1139.0,
+          "title": "iPad Pro 11-inch (M5) - Space Black / Standard glass / 256GB / Wi-Fi",
+          "url": "https://expercom.com/products/ipad-pro-11-inch-with-apple-m5?variant=44398521483298",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "195950395419",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:expercom.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "apple-mac-studio-m5-max-36gb-512gb-silver": {
+      "offers": [
+        {
+          "merchant": "Expercom",
+          "price": 2299.0,
+          "title": "Mac Studio - M5 Max 18-core CPU 32-core GPU - 36GB Memory - 512GB Storage",
+          "url": "https://expercom.com/products/mac-studio-m5-max-18-core-cpu-32-core-gpu-36gb-memory-512gb-storage?variant=46551229497378",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "195951078564",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:expercom.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "apple-studio-display-xdr-standard-tilt-height": {
+      "offers": [
+        {
+          "merchant": "MelroseMac",
+          "price": 2899.0,
+          "title": "Apple 27\" Studio Display - XDR / Standard glass / VESA mount adapter",
+          "url": "https://melrosemac.com/products/apple-studio-display-27-inch-5k-retina-standard-glass-standard-glass-tilt-adjustable-stand2026?variant=47681759379668",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "MFEN4LL\u0001A",
+          "identifier_kind": "SKU",
+          "source_tier": 1,
+          "source": "shopify:melrosemac.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "garmin-edge-1050": {
+      "offers": [
+        {
+          "merchant": "Focus Camera",
+          "price": 599.99,
+          "title": "Garmin Edge 1050 Premium Cycling Computer with Incident Detection and Bike Alarm (Black)",
+          "url": "https://focuscamera.com/products/garmin-010-02890-00-automotive-electronics-gps-navigation-systems?variant=42151029932080",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "753759336288",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:focuscamera.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "garmin-edge-850": {
+      "offers": [
+        {
+          "merchant": "Contender Bicycles",
+          "price": 499.99,
+          "title": "Garmin Edge 850 Cycling Computer - With Touchscreen",
+          "url": "https://contenderbicycles.com/products/garmin-edge-850-cycling-computer?variant=47036609265909",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "753759356644",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:contenderbicycles.com",
+          "in_stock": false
+        }
+      ]
+    },
+    "hyperx-omen-oled-27q-black": {
+      "offers": [
+        {
+          "merchant": "HyperX",
+          "price": 499.99,
+          "title": "HyperX OMEN OLED 27 inch QHD 240Hz Gaming Monitor - OMEN OLED 27q - Black",
+          "url": "https://hyperx.com/products/hyperx-omen-oled-27-inch-qhd-240hz-gaming-monitor-omen-oled-27q?variant=47766607659165",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "199642944428",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:hyperx.com",
+          "in_stock": false
+        }
+      ]
+    },
+    "hyperx-pulsefire-haste-2-pro-slate-grey": {
+      "offers": [
+        {
+          "merchant": "HyperX",
+          "price": 59.99,
+          "title": "HyperX Pulsefire Haste 2 Pro – 4K Wireless Gaming Mouse - Slate Gray",
+          "url": "https://hyperx.com/products/hyperx-pulsefire-haste-2-pro-4k-wireless-gaming-mouse?variant=46359079026845",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "198122802432",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:hyperx.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "keychron-k2-max-black-rgb-aluminum-banana": {
+      "offers": [
+        {
+          "merchant": "Keychron",
+          "price": 114.99,
+          "title": "Keychron K2 Max QMK Wireless Mechanical Keyboard - Black / RGB Backlight Aluminum Frame / Keychron Super Banana",
+          "url": "https://www.keychron.com/products/keychron-k2-max-qmk-wireless-mechanical-keyboard?variant=41767535870041",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "4895248880271",
+          "identifier_kind": "EAN",
+          "source_tier": 1,
+          "source": "shopify:www.keychron.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "keychron-q1-knob-navy-blue-red": {
+      "offers": [
+        {
+          "merchant": "Keychron",
+          "price": 69.99,
+          "title": "Keychron Q1 QMK Custom Mechanical Keyboard - Version 2 - Barebone Knob / Navy Blue / Barebone",
+          "url": "https://www.keychron.com/products/keychron-q1?variant=39898879197273",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "4897115553332",
+          "identifier_kind": "EAN",
+          "source_tier": 1,
+          "source": "shopify:www.keychron.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "sony-linkbuds-clip-black": {
+      "offers": [
+        {
+          "merchant": "Datavision",
+          "price": 198.0,
+          "title": "Sony LinkBuds Clip Open-Ear Truly Wireless Earbuds, Black - WFLC900/B w 27-Month Axiom Device Care Program",
+          "url": "https://datavision.com/products/sony-linkbuds-clip-open-ear-truly-wireless-earbuds-black-wflc900-b-w-27-month-axiom-device-care-program?variant=42559711608919",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "810141665729",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:datavision.com",
+          "in_stock": true
+        }
+      ]
+    },
+    "sony-linkbuds-open-black": {
+      "offers": [
+        {
+          "merchant": "Beach Camera",
+          "price": 239.99,
+          "title": "Sony LinkBuds Open Truly Wireless Earbud Headphones Black with 1 Year Warranty",
+          "url": "https://www.beachcamera.com/products/sony-linkbuds-open-truly-wireless-earbud-headphones-black-with-1-year-warranty?variant=62178228011379",
+          "collected_at": "2026-12-04T18:54:29.358160+00:00",
+          "identifier": "196641194861",
+          "identifier_kind": "UPC",
+          "source_tier": 1,
+          "source": "shopify:www.beachcamera.com",
+          "in_stock": true
+        }
+      ]
+    }
+  }
+}

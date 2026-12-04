@@ -34,6 +34,78 @@ releases; breaking changes are called out in the release notes.
 
 ### Fixed
 
+- Daily refresh 2026-12-04: 52 price moves (20 cuts, 32 rises),
+  421 new quotes, 395 disappeared; snapshot 2,493 offers, 517
+  models with quotes (prev 2,485 / 517). The Meta sweep was
+  interrupted by a runtime restart at 517/600 (29 CLI timeouts,
+  180 s each); one raw file (Lenovo Yoga Slim 7x) was empty and
+  deleted; the resume pass fetched the remaining 83, 0 failed —
+  600/600 OK, 11,991 raw listings. Identified stream DEGRADED:
+  12 models, 12 offers, 73 skipped — a near-total HTTP 429 wave
+  from Shopify storefronts (Expercom, Datavision, Beach Camera
+  10 each, plus Keychron, JustPressPlay and others), likely
+  tripped by the concurrent Meta sweep sharing the egress IP.
+  Logged, not retried, no workaround; the site snapshot unions
+  identified rows with no expiry, so the 12-03 offers persist
+  and the ranking is unaffected. The 12 collected rows are
+  byte-identical to 12-03 (0 identified-stream moves).
+  Page-confirmed cuts: Garmin Forerunner 970 $749.99 → $649.99
+  (Portland Running, Carbon Gray DLC Titanium, 1 in stock),
+  Logitech Astro A50 Gen 5 $299.99 → $229.99 (B&H Photo,
+  939-002217, in stock), Keychron K8 HE Special $199.99 →
+  $139.99 (Keychron direct, Lime switch in stock; Gateron
+  version sold out), Sonos Era 100 $189.00 → $179.00 (Best Buy,
+  E10G1US1BLK — not the mic-less SL). Page-confirmed rises:
+  Sony WF-1000XM5 $178.99 → $329.95 (P.C. Richard, WF1000XM5/B,
+  in stock), Xbox Elite Series 2 $159.99 → $199.99 (Best Buy,
+  FST-00001, Best Buy itself), Google TV Streamer 4K $140.00 →
+  $149.99 (Walmart itself, Porcelain). Falsified by title/URL
+  and page checks (+26 KNOWN_BAD, two rebuilds): JBL Bar 1300X
+  MK2 Walmart $1,299.90 (Amber warranty bundles), Adorama
+  Soundbar 600 $948.00 and $1,197.00 (bundles), B&H 140W $54.95
+  (Rocstor, wrong brand), Best Buy Pixel Buds 2a $110.99 (Berry,
+  Hazel is $129.00), Bose Flex 2nd Gen $89.00 (Twilight Blue
+  URL, Black is $99.00), HyperX Cloud III Wireless $57.99
+  (Black-Red variant) and $109.99 (Cloud III S, a different
+  model), Walmart Switch Lite $229.99 (Japan Version import),
+  Walmart Series X $1,058.00 (Digital Edition), Target MX Brio
+  $249.00 (MPN 960-001558, sold by Beach Camera), ASUS ROG Pelta
+  $104.99 (rog.asus.com/ca-en Canada pages), B&H Mac Studio
+  $2,499.00 (36GB/1TB, not pinned MHL64LL/A) and $3,099.00
+  (48GB/40-core GPU, page-verified), Logitech MX Anywhere 3S
+  $69.99 at Logitech and B&H (910-006928 is BLACK — Graphite is
+  910-006925 at $89.99; see below), Apple AirPods 5 $100.00
+  (page shows $129.00), Dell Alienware 16 $4,649.99 (290HX Plus
+  / RTX 5080 / 1TB config, not pinned 5070 Ti / 2TB), Macy's
+  ThinkPad T16 $2,179.00 (marketplace PCOnline US), Roadrunner
+  Forerunner 965 $449.99 (Amp Yellow/Black, not Black), Walmart
+  Surface Laptop 13 $1,049.99 (Platinum, marketplace antonline),
+  Macy's Technics AZ100 $149.99 (marketplace Panasonic), CDW
+  Watch Ultra 4 $899.00 (Milanese Loop S, not Sand Trail Loop
+  M/L), Best Buy G309 $59.99 (live price $49.99, not hand-added),
+  Walmart Lift $52.20 (marketplace Incodes Distributor; Walmart
+  itself $59.99, not hand-added), Walmart QuadCast 2 $118.87
+  (marketplace IOT Warehouse; Walmart itself $150.00). Three
+  myshopify hosts blocked (flowcartplugin, voltivaastore,
+  sendoso-marketplace) and the "ca-en" locale segment added.
+  Unverified: NFM Tab S10 Lite $294.99 (blank page), ASUS ROG
+  Delta II $185.99 (no price on page, spec says Black),
+  ShopMyExchange PULSE Explore $199.00 and Switch 2 Pro
+  Controller $69.95 (prices behind sign-in, not attempted).
+  Ranking unchanged (194 models, 215 matched offers). Logitech
+  patrol: MX Master 4 Graphite $109.99 → $119.99 and Lift
+  Graphite $52.24 → $59.99 at logitech.com (sales ended); 4 out
+  of stock (G502 X wired, G515 TKL Tactile Black, G733, G435);
+  K380 Dark Grey has no live listing on logitech.com US
+  (possible retirement — watch item). Price history extended to
+  28 days, 4,238 points; the three history tests re-pinned to
+  Dec 4. CATALOG FLAG (not changed — user decision needed):
+  the MX Anywhere 3S Graphite pinned MPN 910-006928 is the
+  Black variant on both Logitech and B&H; Graphite is
+  910-006925 ($89.99 at logitech.com, patrol-verified).
+  G502 X PLUS page now describes a HERO 44K sensor (pinned
+  variant says HERO 25K) — possible silent revision, watch item.
+
 - Daily refresh 2026-12-03: 90 price moves (40 cuts, 50 rises),
   241 new quotes, 207 disappeared; snapshot 2,485 offers, 517
   models with quotes (prev 2,462 / 513). The Meta sweep was

@@ -10348,3 +10348,157 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 164 — 2026-12-04: Daily refresh — 52 moves, 7 page-confirmed, 26 falsified + identified stream 429-hit, ranking unchanged (194)
+
+- Meta sweep: 600/600 calls OK, 11,991 raw listings. Interrupted
+  by a runtime restart at 517 OK + 29 CLI timeouts (180 s each:
+  motorola-edge-2026, iphone-17-pro, airtag-2nd-gen-4-pack,
+  hisense-m7sr-75, samsung-u7900h-75, samsung-s84h-65, tcl-q6ch,
+  samsung-hw-b650f, samsung-music-studio-5, harman-kardon-onyx-
+  studio-8, dji-osmo-action-4, gopro-lit-hero-4k60, dji-osmo-
+  action-6, dji-osmo-pocket-3-creator-combo, insta360-ace-pro-2,
+  lenovo-yoga-7i-2-in-1-16, lenovo-legion-5a-15-3, asus-zenbook-
+  a14, hp-omnibook-3-14, msi-mag-321up, logitech-g-yeti-gx,
+  amazon-echo-show-8-2025, amazon-echo-hub, sony-ult-tower-10,
+  asus-rog-strix-g16, samsung-galaxy-watch7-40mm, lenovo-
+  thinkpad-e16, asus-rog-strix-xg27ucg); one raw file
+  (lenovo-yoga-slim-7x-14-cosmic-blue) was empty — deleted; the
+  resume pass fetched the remaining 83, 0 failed. Identified
+  stream DEGRADED: 12 models, 12 offers, 73 skipped — near-total
+  HTTP 429 wave from Shopify storefronts (Expercom 10, Datavision
+  10, Beach Camera 10, Keychron 6, JustPressPlay 5, Heart Rate
+  Monitors USA 5, Focus Camera 4, HyperX 3, others 1-2 each),
+  interleaved with the 12 OKs. First 429 day (12-03: only 4
+  skips, all 404/bundle). Likely cause: the concurrent Meta sweep
+  (600 CLI calls) sharing the same egress IP tripped Shopify edge
+  rate-limiting. Per task rule: logged, NOT retried, no
+  workaround. The site snapshot unions identified rows with no
+  expiry, so yesterday's 81 offers persist — ranking impact nil,
+  only today's identified prices stale for the 73 skipped rows.
+  The 12 collected rows are byte-identical to 12-03 (0
+  identified-stream moves). The MelroseMac XDR $2,899 row carries
+  identifier 'MFEN4LL\x01A' (control char in the SKU as stored) —
+  pre-existing, identical to 12-03; that catalog model has no
+  pinned identifiers, so the row cannot match into the ranking.
+- Snapshot (after two rebuilds): 2,493 offers, 517 models with
+  quotes (prev 2,485 / 517). 52 price moves: 20 cuts, 32 rises;
+  421 new quotes, 395 disappeared; quote pairs 2,322 -> 2,347.
+  Exclusions: title-mismatch 6,369, known-bad 166 (+27 vs the
+  pre-verification build), non-us/blocked 2,363, marketplace 265,
+  prev-median-sanity 56.
+- Page-confirmed cuts: Garmin Forerunner 970 $749.99 -> $649.99
+  (Portland Running, Carbon Gray DLC Titanium, SKU 010-02969-00,
+  1 available), Logitech Astro A50 Gen 5 $299.99 -> $229.99 (B&H
+  Photo, 939-002217, in stock), Keychron K8 HE Special $199.99
+  -> $139.99 (Keychron direct, Lime switch in stock; Gateron
+  version sold out), Sonos Era 100 $189.00 -> $179.00 (Best Buy,
+  E10G1US1BLK — not the mic-less SL). Page-confirmed rises:
+  Sony WF-1000XM5 $178.99 -> $329.95 (P.C. Richard, WF1000XM5/B,
+  in stock), Xbox Elite Series 2 $159.99 -> $199.99 (Best Buy,
+  FST-00001, Best Buy itself), Google TV Streamer 4K $140.00 ->
+  $149.99 (Walmart itself, Porcelain).
+- Falsified by title/URL evidence (+10 KNOWN_BAD, +3 BLOCKED_
+  HOSTS, +1 locale segment): JBL Bar 1300X MK2 Walmart
+  $1,299.90 (Amber warranty bundles); Adorama Soundbar 600
+  $948.00 (surround/bass bundles); B&H 140W $54.95 (Rocstor,
+  wrong brand); Best Buy Pixel Buds 2a $110.99 (Berry, Hazel is
+  $129.00); Bose Flex 2nd Gen $89.00 (Twilight Blue URL TWBL-WW,
+  Black is $99.00); HyperX Cloud III Wireless $57.99 (Black-Red
+  variant); Walmart Switch Lite $229.99 (Japan Version import);
+  Walmart Series X $1,058.00 (Digital Edition); Target MX Brio
+  $249.00 (MPN 960-001558, the Black variant; pinned Graphite is
+  960-001545); ASUS ROG Pelta $104.99 (rog.asus.com/ca-en Canada
+  pages). Blocked hosts: flowcartplugin.myshopify.com,
+  voltivaastore.myshopify.com (Series X $499 rows),
+  sendoso-marketplace.myshopify.com (AirPods 4 $200, corporate-
+  gifting marketplace). "ca-en" added to NON_US_LOCALE_SEGMENTS
+  (ROG uses ca-en; the builder only had en-ca).
+- Falsified by page checks (+13 KNOWN_BAD, one rebuild): B&H Mac
+  Studio $2,499.00 is the 36GB/1TB model (MFR Z1U4000E5), not
+  the pinned MHL64LL/A 36GB/512GB; Logitech + B&H MX Anywhere 3S
+  $69.99 rows are the BLACK variant (910-006928) — Graphite is
+  910-006925 at $89.99 (patrol-verified today); Apple AirPods 5
+  page shows $129.00, not $100.00; Dell Alienware $4,649.99 is
+  the 290HX Plus / RTX 5080 / 1TB config, not the pinned 275HX /
+  5070 Ti / 2TB; Macy's ThinkPad T16 $2,179.00 is marketplace
+  PCOnline US; Roadrunner Forerunner 965 $449.99 is Amp
+  Yellow/Black, not Black; Walmart Surface Laptop 13 $1,049.99
+  is Platinum (not Ocean) sold by antonline; Macy's Technics
+  AZ100 $149.99 is sold by Panasonic; CDW Watch Ultra 4 $899.00
+  is the Milanese Loop – S (MJA84LS/A), not the pinned Sand Trail
+  Loop M/L (MJAQ4LS/A); Best Buy G309 live price is $49.99, not
+  $59.99 (the $49.99 row is NOT hand-added — feed may return it
+  later, 2026-12-03 Fenix 9 precedent); Walmart Lift $52.20 is
+  marketplace Incodes Distributor (Walmart's own offer is
+  $59.99, not hand-added); Walmart QuadCast 2 $118.87 is
+  marketplace IOT Warehouse (Walmart's own $150.00).
+- Second pass, after rebuild (+3 KNOWN_BAD, second rebuild):
+  the rebuild surfaced three new >$5 moves that were also wrong:
+  B&H Mac Studio $3,099.00 (ms_m5m_05, Z1U400050) is the 48GB /
+  40-core GPU config (page-verified via text fetch, Temporarily
+  Out of Stock), not the pinned 36GB/512GB; Adorama Soundbar 600
+  $1,197.00 title is the Bass Module 500 + Surround Pair + TV
+  Mount bundle; HyperX Cloud III Wireless $109.99 title is the
+  Cloud III S Wireless, a different model. After the second
+  rebuild the B&H Mac Studio pair has no rows left (the pinned
+  512GB $2,299 sale row dropped from the feed; only higher
+  configs remain: 1TB $2,499, 48GB $3,099, 64GB $3,499).
+- Unverified: NFM Tab S10 Lite $294.99 (page loaded blank white
+  on two observations; stopped, not worked around); ASUS ROG
+  Delta II $185.99 (eShop page shows no price, Add to Cart
+  disabled; spec lists Color: Black, not pinned White).
+  ShopMyExchange PULSE Explore $199.00 and Switch 2 Pro
+  Controller $69.95 (prices behind sign-in, not attempted).
+  Long tail of smaller >$5 moves stays feed-reported.
+- CATALOG FLAG (user decision needed — NOT changed): the MX
+  Anywhere 3S Graphite pinned MPN 910-006928 is the BLACK
+  variant on both Logitech and B&H; Graphite is 910-006925
+  ($89.99 at logitech.com, patrol-verified today). The feed will
+  keep returning $69.99 Black rows for this model; they are
+  blocked per-price in KNOWN_BAD. Correcting the catalog
+  identifier needs the user's approval (hard limit: no
+  catalog.py identifier changes in this run).
+- Rotation: Logitech patrol (live browser, 10:58–11:19 AM PST),
+  all 42 models, no blocks. MX Master 4 Graphite $109.99 ->
+  $119.99 (sale ended), Lift Graphite $52.24 -> $59.99 (25% off
+  $79.99), both in stock. 4 out of stock at logitech.com: G502 X
+  wired, G515 LIGHTSPEED TKL Tactile Black, G733, G435. K380
+  Dark Grey: NO live listing on logitech.com US (only Pebble
+  Keys 2 K380s) — possible retirement, watch item, no catalog
+  change. MX Anywhere 3S: site shows Graphite as 910-006925
+  (see catalog flag above). G502 X PLUS page now describes a
+  HERO 44K sensor (pinned variant says HERO 25K) — possible
+  silent revision, watch item. Zone Vibe 125 stock not stated
+  (business-series page, no Add to Cart). POP Keys Cosmos and
+  G Yeti GX low stock. 36 in stock. Next patrol: Apple. MX
+  Master 4 retailer hunt stays PAUSED (user-nodded 2026-11-18).
+  M6 UPC resolved 2026-11-07.
+- Price history: rebuild added Dec 4 (28 days, 4,238 points).
+  The Dec 4 reconstruction equals the merged snapshot exactly
+  (194 models, 215 offers, 0 diffs). The three history tests
+  re-pinned to Dec 4 (coverage_end, days 27 -> 28, xm5
+  days_with_data 24 -> 25, history_points 4,044 -> 4,238);
+  the pinned-day design means each refresh advances them.
+  Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires 12/09/2026 —
+  the $373 carry and the $439 KNOWN_BAD entry stay, removal
+  moves to 2026-12-10. Macy's PS5 Pro page still lists UPC
+  711719024538 (second source re-confirmed); UPC decision
+  still awaits user nod. Second Macy's PS5 Pro listing
+  $1,969.99 (ID 29725551) unchecked. NFM Studio Display
+  two-SKU confusion; Bose Lifestyle Ultra $899 / $1,099
+  standing; Switch 2 carrying cases no rows; MacBook Neo zero
+  offers. Walmart IdeaPad 5 2-in-1: $1,779.99 64GB/2TB row
+  unchecked vs pinned 83GH000AUS. B&H Mac Studio pinned 512GB
+  row dropped from the feed (sale ended); only higher configs
+  remain. Logitech K380 Dark Grey possibly retired from the US
+  consumer catalog. Builder gaps: feed titles often carry no
+  size / switch / color words (G515 Linear, Descent Mk3 51mm
+  slip past the title check); (merchant, price) dedupe
+  collapses colorways (Buds 2a Berry/Hazel, Bose TWBL/Black);
+  color check misses URL-only color (Bose TWBL-WW); config
+  check does not parse hz-numbers.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
