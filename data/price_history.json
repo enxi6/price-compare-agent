@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T21:16:47.014293+00:00",
+    "generated_at": "2026-12-04T21:52:44.487655+00:00",
     "coverage_start": "2026-11-07",
     "coverage_end": "2026-12-04",
     "days": 28,
@@ -9,7 +9,7 @@
       "2026-12-01"
     ],
     "models_with_history": 194,
-    "total_points": 4238,
+    "total_points": 4237,
     "note": "Verified-ranking rows only (identifier-matched offers). One point per model per day it actually had a matched offer; days with no matched offer are gaps, never zero. A model appears only from the day its identifier was verified in the catalog and its first matched row was read — earlier quotes are not backfilled. The Meta Catalog stream carries no identifiers and contributes no points. Sale-window labels appear only where a dip inside the Black Friday / Cyber Monday window later returned to its pre-window low."
   },
   "models": [
@@ -9635,14 +9635,11 @@
       "key": "logitech-mx-anywhere-3s-graphite",
       "brand": "Logitech",
       "model": "MX Anywhere 3S",
-      "variant": "Graphite, standard edition (910-006928)",
+      "variant": "Graphite, standard edition (910-006925)",
       "category": "mice",
-      "identifiers": {
-        "UPC": "097855184030",
-        "MPN": "910-006928"
-      },
+      "identifiers": {},
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 28,
+      "days_with_data": 27,
       "low_ever": 89.99,
       "high_ever": 89.99,
       "points": [
@@ -9986,19 +9983,6 @@
         },
         {
           "date": "2026-12-03",
-          "low": 89.99,
-          "merchants": 1,
-          "in_stock_merchants": 1,
-          "offers": [
-            {
-              "merchant": "B&H Photo",
-              "price": 89.99,
-              "in_stock": true
-            }
-          ]
-        },
-        {
-          "date": "2026-12-04",
           "low": 89.99,
           "merchants": 1,
           "in_stock_merchants": 1,

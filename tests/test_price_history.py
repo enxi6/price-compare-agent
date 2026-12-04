@@ -165,8 +165,8 @@ def test_real_history_matches_merged_snapshot_on_dec_4():
                 for o in points[0]["offers"]
             )
     assert hist_dec4 == snap_matched
-    assert len(hist_dec4) == 194
-    assert sum(len(v) for v in hist_dec4.values()) == 215
+    assert len(hist_dec4) == 193
+    assert sum(len(v) for v in hist_dec4.values()) == 214
     assert result["meta"]["coverage_start"] == "2026-11-07"
     assert result["meta"]["coverage_end"] == "2026-12-04"
     assert result["meta"]["days"] == 28
@@ -225,7 +225,7 @@ def test_site_build_renders_history_pages(tmp_path):
         str(tmp_path / "site_snapshot.json"), str(tmp_path / "site")
     )
     assert result["history_models"] == 194
-    assert result["history_points"] == 4238  # 28 days; advance on refresh
+    assert result["history_points"] == 4237  # 28 days; advance on refresh
     assert result["pages"] == 603 + 1 + 194  # + index + models
     history_index = (tmp_path / "site" / "history.html").read_text(
         encoding="utf-8"

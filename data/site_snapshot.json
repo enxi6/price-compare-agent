@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T21:16:45.918199+00:00",
+    "generated_at": "2026-12-04T21:52:44.172225+00:00",
     "snapshot_date": "2026-12-04",
     "source_files": 74,
     "identified_source_files": 32,
     "models": 600,
-    "verified_identifiers": 257,
-    "pending_identifiers": 343,
+    "verified_identifiers": 256,
+    "pending_identifiers": 344,
     "total_offers": 2697,
-    "matched_offers": 215,
-    "suspected_offers": 2482,
-    "verified_ranking_models": 194,
+    "matched_offers": 214,
+    "suspected_offers": 2483,
+    "verified_ranking_models": 193,
     "models_with_offers": 538,
     "note": "Latest snapshot per model (by collected_at) from the Meta Catalog stream, unioned with identifier-bearing quotes (Shopify public product JSON and browser-verified retailer spec pages). An offer enters the verified ranking only when its identifier matches the catalog's verified identifier for that exact variant; everything else is title-matched (suspected). Prices are as of their snapshot date; anything older than 24h needs re-check."
   },
@@ -2753,27 +2753,11 @@
       "key": "logitech-mx-anywhere-3s-graphite",
       "brand": "Logitech",
       "model": "MX Anywhere 3S",
-      "variant": "Graphite, standard edition (910-006928)",
+      "variant": "Graphite, standard edition (910-006925)",
       "category": "mice",
-      "status": "verified",
-      "identifiers": {
-        "UPC": "097855184030",
-        "MPN": "910-006928"
-      },
+      "status": "pending",
+      "identifiers": {},
       "offers": [
-        {
-          "merchant": "B&H Photo",
-          "price": 89.99,
-          "title": "Logitech MX Anywhere 3S Wireless Mouse (Black)",
-          "url": "https://www.bhphotovideo.com/c/product/1760693-REG/logitech_910_006928_mx_anywhere_3s_wireless.html",
-          "collected_at": "2026-11-07T22:25:00Z",
-          "identifier": "097855184030",
-          "identifier_kind": "UPC",
-          "source_tier": 4,
-          "source": "bhphotovideo.com spec page (browser-verified 2026-11-07)",
-          "in_stock": true,
-          "suspected": false
-        },
         {
           "merchant": "Walmart",
           "price": 69.0,
@@ -2797,6 +2781,19 @@
           "identifier_kind": null,
           "source_tier": null,
           "source": "meta-catalog",
+          "in_stock": true,
+          "suspected": true
+        },
+        {
+          "merchant": "B&H Photo",
+          "price": 89.99,
+          "title": "Logitech MX Anywhere 3S Wireless Mouse (Black)",
+          "url": "https://www.bhphotovideo.com/c/product/1760693-REG/logitech_910_006928_mx_anywhere_3s_wireless.html",
+          "collected_at": "2026-11-07T22:25:00Z",
+          "identifier": "097855184030",
+          "identifier_kind": "UPC",
+          "source_tier": 4,
+          "source": "bhphotovideo.com spec page (browser-verified 2026-11-07)",
           "in_stock": true,
           "suspected": true
         },

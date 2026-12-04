@@ -34,6 +34,17 @@ releases; breaking changes are called out in the release notes.
 
 ### Fixed
 
+- MX Anywhere 3S Graphite identifier correction (DECISIONS 095,
+  2026-12-04, user-approved): the pinned MPN 910-006928 + UPC
+  097855184030 were the Black variant, not Graphite. MPN corrected
+  to 910-006925 (Logitech's own specs page + mizex + Amazon
+  B0BPY4ZQXG); the wrong UPC was removed — it belongs to Black
+  (Micro Center + Ridibi) — and no UPC for 910-006925 could be
+  found (Logitech page shows none, B&H has no such listing), so
+  the model is retracted to pending until a UPC source appears.
+  Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
+  (the B&H $89.99 row that had matched under the wrong UPC
+  dropped out — the false match being removed, not a regression).
 - Daily refresh 2026-12-04: 52 price moves (20 cuts, 32 rises),
   421 new quotes, 395 disappeared; snapshot 2,493 offers, 517
   models with quotes (prev 2,485 / 517). The Meta sweep was

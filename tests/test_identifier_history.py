@@ -53,7 +53,7 @@ def test_timeline_last_entry_matches_current_catalog():
     timeline = load_timeline(str(REPO_ROOT / "data" / "identifier_history.json"))
     for product in EVAL_SET:
         status, identifiers = identifiers_as_of(
-            timeline, product.key, "2026-12-01"
+            timeline, product.key, "2026-12-04"
         )
         assert status == product.status
         assert identifiers == dict(product.identifiers)

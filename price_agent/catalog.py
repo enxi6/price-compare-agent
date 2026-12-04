@@ -506,24 +506,29 @@ EVAL_SET: list[EvalProduct] = [
         key="logitech-mx-anywhere-3s-graphite",
         brand="Logitech",
         model="MX Anywhere 3S",
-        variant="Graphite, standard edition (910-006928)",
+        variant="Graphite, standard edition (910-006925)",
         category="mice",
-        identifiers={"UPC": "097855184030", "MPN": "910-006928"},
+        identifiers={},
         identifier_sources={
-            "UPC": "Logitech's own spec sheet (Part # 910-006928, Bar "
-            "code 097855184030) + B&H Photo spec table (UPC "
-            "097855184030) agree. MPN confirmed by B&H + Staples "
-            "(Model # 910-006928, Color Graphite) + Woot (Graphite "
-            "(910-006928)). PBTech NZ graphite 910-006932 / UPC "
-            "097855184047 is a different regional SKU and was "
-            "excluded, as was Logitech US direct pale grey 910-006926."
+            "MPN": "Logitech's own US specs page "
+            "(mx-anywhere-3s.910-006925): Graphite: 910-006925, Black: "
+            "910-006928, Rose: 910-006927, Pale Grey: 910-006926; "
+            "$89.99 in stock (2026-12-04). Confirmed by mizex "
+            "part-number table and Amazon listing B0BPY4ZQXG (Graphite, "
+            "910-006925). UPC: the old UPC 097855184030 belongs to the "
+            "Black variant (Micro Center + Ridibi list it under "
+            "910-006928 Black) and was removed; no UPC found for "
+            "910-006925 (Logitech page shows none, B&H has no 910-006925 "
+            "listing, web search 2026-12-04). Status retracted to "
+            "pending until a UPC source is found."
         },
-        notes="Graphite is sold as 'Black' by B&H / Staples / Lenovo / "
-        "Sweetwater; Logitech calls the color Graphite. The $69.99 "
-        "candidate price in BUILD_LOG 024 was the pale grey sale "
-        "price (Newegg), not graphite: graphite street price is "
-        "$89.99 (B&H, Sweetwater, Lenovo, 2026-11-06).",
-        status="verified",
+        notes="Corrected 2026-12-04 (DECISIONS 095): the pinned MPN "
+        "910-006928 + UPC 097855184030 were the Black variant, not "
+        "Graphite — Logitech's own specs page lists Graphite as "
+        "910-006925 ($89.99, in stock), Black as 910-006928. The $69.99 "
+        "rows were Black, falsified 2026-12-04. Graphite street price "
+        "$89.99 (Logitech direct).",
+        status="pending",
     ),
     EvalProduct(
         key="samsung-buds4-black",

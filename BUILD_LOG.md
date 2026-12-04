@@ -10502,3 +10502,9 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 165 — 2026-12-04: MX Anywhere 3S Graphite identifier correction (DECISIONS 095)
+
+- User approved "改 MPN 为 910-006925，UPC 一起补核" (2026-12-04 13:47 PT). Logitech's own specs page confirms Graphite = 910-006925, Black = 910-006928, $89.99 in stock; mizex + Amazon B0BPY4ZQXG agree. UPC check failed cleanly: old UPC 097855184030 is Black's (Micro Center + Ridibi list it under 910-006928 Black); Logitech page shows no UPC, B&H has no 910-006925 listing, two web searches found none — so the UPC was removed, not guessed, and status retracted to pending (PS5 Digital Slim precedent).
+- Catalog edit only: variant + MPN + identifier_sources + notes + status for `logitech-mx-anywhere-3s-graphite`. Identifier timeline regenerated. Snapshot + site rebuilt, pytest 66 passed.
+- Result (re-pulled from rebuilt data/site_snapshot.json): 600 models, 256 verified / 344 pending, ranking 194 → 193, matched 215 → 214 — the B&H $89.99 row that had matched under the wrong UPC (Black's) dropped out with the correction; total offers 2,697 (unchanged). Model still 0 rows — stays unranked until a UPC source appears. Correction note: the 12-04 refresh log said "421 new quotes" — the rebuilt final diff has 420 new-quote lines (one was a falsified row removed in rebuild).

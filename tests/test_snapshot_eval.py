@@ -42,7 +42,7 @@ def test_snapshot_staleness(tmp_path):
 def test_eval_set_shape():
     assert len(EVAL_SET) == 600
     verified = [p for p in EVAL_SET if p.status == "verified"]
-    assert len(verified) == 257
+    assert len(verified) == 256
     assert all(p.identifiers for p in verified)
     pending = [p for p in EVAL_SET if p.status == "pending"]
     assert all(not p.identifiers for p in pending)
@@ -53,6 +53,7 @@ def test_eval_set_shape():
         "sony-inzone-h3-white",
         "sony-ht-a5000-black",
         "sony-ht-s400-black",
+        "logitech-mx-anywhere-3s-graphite",
         "logitech-signature-m650-l-graphite",
         "logitech-zone-vibe-125-graphite",
         "jbl-authentics-200-black",
