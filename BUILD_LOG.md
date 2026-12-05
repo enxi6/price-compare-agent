@@ -10508,3 +10508,98 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - User approved "改 MPN 为 910-006925，UPC 一起补核" (2026-12-04 13:47 PT). Logitech's own specs page confirms Graphite = 910-006925, Black = 910-006928, $89.99 in stock; mizex + Amazon B0BPY4ZQXG agree. UPC check failed cleanly: old UPC 097855184030 is Black's (Micro Center + Ridibi list it under 910-006928 Black); Logitech page shows no UPC, B&H has no 910-006925 listing, two web searches found none — so the UPC was removed, not guessed, and status retracted to pending (PS5 Digital Slim precedent).
 - Catalog edit only: variant + MPN + identifier_sources + notes + status for `logitech-mx-anywhere-3s-graphite`. Identifier timeline regenerated. Snapshot + site rebuilt, pytest 66 passed.
 - Result (re-pulled from rebuilt data/site_snapshot.json): 600 models, 256 verified / 344 pending, ranking 194 → 193, matched 215 → 214 — the B&H $89.99 row that had matched under the wrong UPC (Black's) dropped out with the correction; total offers 2,697 (unchanged). Model still 0 rows — stays unranked until a UPC source appears. Correction note: the 12-04 refresh log said "421 new quotes" — the rebuilt final diff has 420 new-quote lines (one was a falsified row removed in rebuild).
+
+## 166 — 2026-12-05: Daily refresh — 20 moves, 14 page-confirmed, 11 falsified, ranking unchanged (193)
+
+- Meta sweep 600/600 OK (11,991 raw listings); interrupted by a
+  runtime restart at 513/600 (3 CLI timeouts, 180 s each); resume
+  fetched the remaining 87, 0 failed. Empty raw file
+  motorola-moto-g-stylus-2025-256gb-gibraltar-sea re-fetched by
+  hand (20 products). Snapshot 2,450 offers / 515 models (prev
+  2,493 / 517); 20 moves (13 cuts, 7 rises), 449 new / 492
+  disappeared quotes; pairs 2,493 -> 2,461. Exclusions (final
+  rebuild): title-mismatch 6,397, known-bad 175, non-us/blocked
+  2,378, marketplace 257, prev-median-sanity 51.
+- Identified stream ran BEFORE the Meta sweep (sequencing change
+  after 12-04's 429 wave): 56 models, 58 offers, 27 skipped
+  (429s at Audio46 WH-1000XM6, Keychron K8 HE, others; Datavision
+  Tab S10 FE+ 404). 14 models missing vs the 12-03 full file
+  (iPad mini A20, Magic Trackpad, both Dell monitors, Forerunner
+  570, Keychron B39, K8 HE, Quest 3 512GB, Joy-Con 2, Switch 2,
+  Inzone H5, LinkBuds Fit, WH-1000XM6, Series X); the site
+  snapshot unions identified rows with no expiry, so all persist.
+  2 moves, both page-confirmed: Bose QC Ultra 2 Beach Camera
+  $369 -> $349, Sony LinkBuds Clip Datavision $198 -> $228.
+  LinkBuds Open showed no move — the two Beach Camera rows carry
+  different UPCs ($239.99 / $228.00), both unchanged.
+- Browser verification batch (27 rows, live browser 12:02–12:06
+  PM PST): 14 CONFIRMED, 11 FALSIFIED (+11 KNOWN_BAD, one
+  rebuild), 2 UNVERIFIED. Confirmed cuts: Mac mini M6 NFM $898
+  -> $778 (pre-order), Venu 3 Vital Outdoors $449.99 -> $359.99,
+  Pro X2 Superstrike $179.99 -> $149.99 (Abt) and $159.99 ->
+  $149.99 (NFM + Electronic Express), MX Keys S Staples $129.99
+  -> $109.99, DeathAdder V4 Pro $149.99 -> $129.99, RT-BE86U
+  B&H $248.99 -> $233.99. Confirmed rises: Motorola Edge 2026
+  $399.99 -> $599.99 (sale ended), ULT Field 7 RC Willey $348
+  -> $499.99, Astro A50 X Abt $299.99 -> $399.99, Viper V3 Pro
+  $119.99 -> $159.99. Falsified: Macy's S90H $1,709.95
+  (marketplace Walts TV, live $1,397.99); Walmart Series X
+  $1,328 (Ozeal, live $1,119.99) and $1,299 (25 Trading, live
+  $1,249.99); Walmart Beats Studio Buds+ $89.95 (Clear variant,
+  Ivory $149); Macy's Series S $796.99 + PS5 $1,506.99
+  (marketplace Velztorm, live $795.99 / $1,506.99); Walmart G733
+  $79.96 (marketplace Cowboy Joe's); Walmart Buds3 FE $149.99
+  (marketplace DealClock, live main $140.16); Walmart TV Streamer
+  $141.99 (live $149.99 direct); Macy's Viper V3 HyperSpeed
+  $42.99 (marketplace Offer Express); Walmart QuadCast 2 $129
+  (marketplace Twine). Unverified: Target Pulse Explore $119.99
+  (human-verification block), Bose Sport Open Earbuds $159
+  (CloudFront 403) — blocks not worked around, rows stay
+  feed-reported. Pro X2 Superstrike note: Abt page shows a
+  manufacturer rebate ending 12/06/2026.
+- Rotation: Apple patrol (live browser, 10:57–11:07 AM PST), all
+  44 models, no blocks. NO price changes. Stock changes: Watch
+  SE 3 40mm Midnight exact SKU unavailable; iPhone 17 Pro Silver
+  and 17 Pro Max Cosmic Orange unavailable (17 Pro replaced by
+  iPhone 18 Pro on the shop page). MacBook Neo newly listed at
+  apple.com $699 (was zero offers anywhere). 21 new apple.com
+  rows at list price (Series 12 46mm $449, Magic Mouse $79,
+  Trackpad $129, Keyboard $99, Touch ID + Numpad $179, Air 13
+  $1,299, Air 15 $1,499, Pro 14 PROLED XDR $2,899, Mac mini
+  $899, Mac Studio $2,499, iMac $1,499, iPad A16 $449, iPad Air
+  13 $949, iPad Pro 11 $1,199, 13 $1,499, iPad mini A20 $699,
+  AirTag $29 / 4-pack $99, 140W $99, 35W $59). Unavailable:
+  AirPods 4 ANC, Watch Ultra 3, Magic Keyboard Touch ID (no
+  numpad), iPad mini A17 Pro. HomePod 2nd gen: direct product
+  URL redirects to "no longer available" but the Buy page sells
+  Midnight at $349 — counted in stock. Next patrol: Sony. MX
+  Master 4 retailer hunt stays PAUSED (user-nodded 2026-11-18).
+  M6 UPC resolved 2026-11-07. DualSense White UPC: no new
+  evidence, not re-searched.
+- Price history: rebuild added Dec 5 (29 days, 4,430 points).
+  The Dec 5 reconstruction equals the merged snapshot exactly
+  (193 models, 214 offers). The three history tests re-pinned to
+  Dec 5 (coverage_end, days 28 -> 29, xm5 days_with_data 25 ->
+  26, history_points 4,238 -> 4,430); the pinned-day design means
+  each refresh advances them. Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires 12/09/2026 — the
+  $373 carry and the $439 KNOWN_BAD entry stay, removal moves to
+  2026-12-10. Macy's PS5 Pro page still lists UPC 711719024538
+  (second source re-confirmed); UPC decision still awaits user
+  nod. Second Macy's PS5 Pro listing $1,969.99 (ID 29725551)
+  unchecked. NFM Studio Display two-SKU confusion; Bose
+  Lifestyle Ultra $899 / $1,099 standing; Switch 2 carrying
+  cases no rows; MacBook Neo now has an apple.com row ($699) —
+  still zero Meta-feed rows. Walmart IdeaPad 5 2-in-1: $1,779.99
+  64GB/2TB row unchecked vs pinned 83GH000AUS. B&H Mac Studio
+  pinned 512GB row dropped from the feed (sale ended); only
+  higher configs remain. Logitech K380 Dark Grey possibly retired
+  from the US consumer catalog. G502 X PLUS page now describes a
+  HERO 44K sensor (pinned variant says HERO 25K) — possible
+  silent revision, watch item. Builder gaps: feed titles often
+  carry no size / switch / color words; (merchant, price) dedupe
+  collapses colorways; color check misses URL-only color; config
+  check does not parse hz-numbers.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.

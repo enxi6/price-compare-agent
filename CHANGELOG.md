@@ -45,6 +45,70 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-05: 20 price moves (13 cuts, 7 rises),
+  449 new quotes, 492 disappeared; snapshot 2,450 offers, 515
+  models with quotes (prev 2,493 / 517). The Meta sweep was
+  interrupted by a runtime restart at 513/600 (3 CLI timeouts,
+  180 s each); one raw file (Motorola Moto G Stylus 2025) was
+  empty and re-fetched by hand (20 products); the resume pass
+  fetched the remaining 87, 0 failed — 600/600 OK, 11,991 raw
+  listings. Identified stream ran BEFORE the sweep this time:
+  56 models, 58 offers, 27 skipped (429s at Audio46, Keychron
+  and others; Datavision Tab S10 FE+ 404) — much better than
+  12-04's 12, and the site snapshot unions identified rows with
+  no expiry, so skipped rows persist from earlier files. Two
+  identified-stream moves, both page-confirmed: Bose QC Ultra
+  Headphones (2nd Gen) Beach Camera $369.00 → $349.00 and Sony
+  LinkBuds Clip Datavision $198.00 → $228.00.
+  Page-confirmed cuts: Apple Mac mini M6 NFM $898.00 → $778.00
+  (pre-order, in stock in Omaha), Garmin Venu 3 Vital Outdoors
+  $449.99 → $359.99, Logitech PRO X2 SuperStrike Lunar Eclipse
+  $179.99 → $149.99 (Abt) and $159.99 → $149.99 (NFM, Electronic
+  Express — all three merchants at $149.99), Logitech MX Keys S
+  Staples $129.99 → $109.99, Razer DeathAdder V4 Pro Electronic
+  Express $149.99 → $129.99, ASUS RT-BE86U B&H $248.99 →
+  $233.99. Page-confirmed rises: Motorola Edge 2026 Motorola
+  direct $399.99 → $599.99 (sale ended), Sony ULT FIELD 7 RC
+  Willey $348.00 → $499.99, Logitech ASTRO A50 X Abt $299.99 →
+  $399.99, Razer Viper V3 Pro Electronic Express $119.99 →
+  $159.99. Falsified by merchant-page checks (+11 KNOWN_BAD,
+  one rebuild): Macy's S90H 65 $1,709.95 (marketplace Walts TV,
+  live $1,397.99), both Walmart Xbox Series X rows $1,328.00
+  (marketplace Ozeal Electronics, live $1,119.99) and $1,299.00
+  (marketplace 25 Trading LLC, live $1,249.99), Walmart Beats
+  Studio Buds+ $89.95 (Clear/Transparent colorway; Ivory is
+  $149.00), Macy's Xbox Series S $796.99 and PS5 1TB $1,506.99
+  (marketplace Velztorm), Walmart G733 $79.96 (marketplace
+  Cowboy Joe's Discount City), Walmart Buds3 FE $149.99
+  (marketplace DealClock; live main $140.16), Walmart Google TV
+  Streamer $141.99 (live $149.99, Walmart direct), Macy's Viper
+  V3 HyperSpeed $42.99 (marketplace Offer Express), Walmart
+  HyperX QuadCast 2 $129.00 (marketplace Twine, Fulfilled by
+  Walmart). Unverified (blocks not worked around): Target Pulse
+  Explore $119.99 (human-verification block), Bose Sport Open
+  Earbuds $159.00 (CloudFront 403) — both stay feed-reported,
+  not confirmed. Ranking unchanged (193 models, 214 matched
+  offers). Price history extended to 29 days, 4,430 points; the
+  three history tests re-pinned to Dec 5. Apple patrol (live
+  browser, 10:57–11:07 AM PST), all 44 models, no blocks: NO
+  price changes. Stock changes: Watch SE 3 40mm Midnight exact
+  SKU unavailable; iPhone 17 Pro Silver and iPhone 17 Pro Max
+  Cosmic Orange unavailable (17 Pro line replaced by iPhone 18
+  Pro on the shop page). MacBook Neo newly listed at apple.com
+  $699 (was zero offers anywhere). New apple.com rows at list
+  price: Watch Series 12 46mm Dark Bronze $449, Magic Mouse
+  $79, Magic Trackpad $129, Magic Keyboard $99, Touch ID +
+  Numeric Keypad $179, MacBook Air 13 M5 $1,299, 15 M5 $1,499,
+  MacBook Pro 14 PROLED XDR $2,899, Mac mini M6 $899, Mac Studio
+  $2,499, iMac M6 $1,499, iPad A16 $449, iPad Air 13 $949, iPad
+  Pro 11 $1,199, 13 $1,499, iPad mini A20 $699, AirTag $29 /
+  4-pack $99, 140W adapter $99, 35W adapter $59. Unavailable at
+  apple.com: AirPods 4 ANC, Watch Ultra 3, Magic Keyboard with
+  Touch ID (no numpad), iPad mini A17 Pro. Pending-item rotation:
+  MX Master 4 retailer hunt stays PAUSED (user-nodded
+  2026-11-18); M6 UPC resolved 2026-11-07; DualSense White UPC —
+  no new evidence, not re-searched. Next patrol: Sony.
+
 - Daily refresh 2026-12-04: 52 price moves (20 cuts, 32 rises),
   421 new quotes, 395 disappeared; snapshot 2,493 offers, 517
   models with quotes (prev 2,485 / 517). The Meta sweep was
