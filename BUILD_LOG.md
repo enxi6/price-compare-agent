@@ -10603,3 +10603,93 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 167 — 2026-12-06: Daily refresh — 106 moves, 20 page-confirmed, 8 falsified, ranking unchanged (193)
+
+- Meta sweep 600/600 OK (11,993 raw listings); interrupted by a
+  runtime restart at 544/600 (8 CLI timeouts, 180 s each); resume
+  fetched the remaining 56, 0 failed. Empty raw file
+  skullcandy-crusher-anc-2-black-tan deleted before the resume so
+  the driver would re-fetch it (the driver skips any existing
+  file, even an empty one). Snapshot 2,521 offers / 519 models
+  (prev 2,450 / 515); 106 moves (33 cuts, 73 rises), 343 new /
+  275 disappeared quotes; pairs 2,307 -> 2,375. Exclusions (final
+  rebuild): title-mismatch 6,185, known-bad 156, non-us/blocked
+  2,514, marketplace 268, prev-median-sanity 62.
+- Identified stream ran BEFORE the Meta sweep (sequencing change
+  after 12-04's 429 wave): 70 models, 81 offers, 4 skipped (same
+  404/bundle set as 12-03: Beach Camera Kraken V4 Pro, Silarius
+  Buds3 FE pack-of-10, Heart Rate Monitors USA Vivoactive 6,
+  Datavision Tab S10 FE+). Full recovery from 12-05's
+  429-degraded 56/58; the 23 "new" identified quotes are the
+  12-05-skipped rows returning, not new offers. 5 moves, all
+  page-confirmed: HyperX OMEN OLED 27Q $499.99 -> $399.99, HyperX
+  Cloud III S Wireless $109.99 -> $179.99, JBL Flip 7 Datavision
+  $99.95 -> $149.95, JBL Xtreme 4 Rock & Soul $269.95 -> $289.95,
+  HyperX QuadCast 2 S $139.99 -> $149.99.
+- Browser verification batch (29 rows, live browser 12:14–12:20
+  PM PST): 20 CONFIRMED, 8 FALSIFIED (+8 KNOWN_BAD, one rebuild),
+  1 UNVERIFIED. Confirmed cuts: Ray-Ban Meta Gen 2 Wayfarer
+  Lensabl $459 -> $379 (Shiny Black), Echo Time Graphite $199.99
+  -> $99.99 (NFM, Lowes), Echo Dot Max Graphite $119.99 -> $49.99
+  (NFM). Confirmed rises: JBL Bar 1300XMK2 $1,199.95 -> $1,349.95
+  (RC Willey, Crutchfield), JBL PartyBox 330 $499.95 -> $549.95
+  (Sweetwater, B&H, Abt) and $629.99 (Downeycamera, 330 variant),
+  JBL PartyBox 130 $319.99 -> $449.99 (Target, only 4 left) and
+  $449.95 (Abt), Razer Kraken V4 Pro Best Buy $299.99 -> $399.99,
+  Oakley Meta HSTN Clear Lensabl $399 -> $479, JBL Tour Pro 3 B&H
+  $169.95 -> $229.95. Falsified: Dell AW2725D $549.99 (page Dell
+  Price $349.99; $549.99 is the "Estimated Value"); Walt's S90H
+  65 $1,689.99 (TV + HDMI cable bundle); Walmart Bar 1300XMK2
+  $1,719.90 (Amber plan bundle, marketplace Walts TV); Best Buy
+  Echo Time $99.99 (Cosmic Lime variant, not pinned Graphite);
+  Ulta Oura Ring 5 $399.00 (Stealth, not pinned Silver size 8);
+  BrandsMart HT-A5000 $348.00 (SA-RS3S rear speakers, not the
+  soundbar); Oakleysi HSTN $479.00 (Transitions Amethyst variant,
+  members-only pricing, sign-in gate); Walmart Wolverine V3 Pro
+  $197.99 (marketplace Schwarz Partners Packaging). Unverified:
+  Nintendo Switch 2 Boolchand $788.00 (Cloudflare block) — block
+  not worked around, row stays feed-reported. The remaining 68
+  moves over $5 (of 97 pre-rebuild) were not page-checked; they
+  stay feed-reported. Pattern note: most of today's rises are
+  Cyber Monday sale prices ending (JBL, HyperX, Razer lines all
+  returning to list across many merchants at once).
+- Rotation: Sony patrol (live browser, 10:56–11:02 AM PST), all
+  55 models, no blocks. One change: DualSense White $54.00 sale
+  ended a day early — back to $74.00 and Currently Unavailable
+  (deal baseline end was 12/07/2026). All other 54 Sony models
+  unchanged (WF-C700N still Out Of Stock at $78.00 sale).
+  PlayStation Portal still unverifiable without sign-in ("Sign In
+  to Buy"). Side observation: INZONE Mouse-A Orange is $99.99 /
+  $149.99 while Black stays $79.99 / $149.99 — color-variant
+  pricing. Next patrol: small brands. MX Master 4 retailer hunt
+  stays PAUSED (user-nodded 2026-11-18). M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence, not
+  re-searched.
+- Price history: rebuild added Dec 6 (30 days, 4,623 points).
+  The Dec 6 reconstruction equals the merged snapshot exactly
+  (193 models, 214 offers). The three history tests re-pinned to
+  Dec 6 (coverage_end, days 29 -> 30, xm5 days_with_data 26 ->
+  27, history_points 4,430 -> 4,623); the pinned-day design means
+  each refresh advances them. Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires 12/09/2026 — the
+  $373 carry and the $439 KNOWN_BAD entry stay, removal moves to
+  2026-12-10. Macy's PS5 Pro page still lists UPC 711719024538
+  (second source re-confirmed); UPC decision still awaits user
+  nod. Second Macy's PS5 Pro listing $1,969.99 (ID 29725551)
+  unchecked. NFM Studio Display two-SKU confusion; Bose
+  Lifestyle Ultra $899 / $1,099 standing; Switch 2 carrying
+  cases no rows; MacBook Neo now has an apple.com row ($699) —
+  still zero Meta-feed rows. Walmart IdeaPad 5 2-in-1: $1,779.99
+  64GB/2TB row unchecked vs pinned 83GH000AUS. B&H Mac Studio
+  pinned 512GB row dropped from the feed (sale ended); only
+  higher configs remain. Logitech K380 Dark Grey possibly retired
+  from the US consumer catalog. G502 X PLUS page now describes a
+  HERO 44K sensor (pinned variant says HERO 25K) — possible
+  silent revision, watch item. Builder gaps: feed titles often
+  carry no size / switch / color words; (merchant, price) dedupe
+  collapses colorways; color check misses URL-only color; config
+  check does not parse hz-numbers.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
