@@ -45,6 +45,71 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-07: 165 price moves (56 cuts, 109 rises),
+  354 new quotes, 417 disappeared; snapshot 2,468 offers, 516
+  models with quotes (prev 2,521 / 519). The Meta sweep stalled at
+  530/600 (2 CLI timeouts, 180 s each: DJI Osmo Pocket 3 Creator
+  Combo, Insta360 Ace Pro 2 Xplorer Bundle Costco); one raw file
+  (Lenovo Yoga 7i) was empty and was deleted before the resume
+  pass so it would be re-fetched; the resume fetched the
+  remaining 70, 0 failed — 600/600 OK, 11,989 raw listings.
+  Identified stream: 70 models, 81 offers, 4 skipped (same
+  404/bundle set as 12-03: Beach Camera Kraken V4 Pro, Silarius
+  Buds3 FE pack, Heart Rate Monitors USA Vivoactive 6, Datavision
+  Tab S10 FE+). Two identified-stream moves: JBL Flip 7 Datavision
+  $149.95 → $99.95 (page-confirmed) and Sony LinkBuds Clip
+  Datavision $228.00 → $198.00 (FALSIFIED — the $198.00 is the
+  WFLC900/B-CPS27 bundle with a 27-month Axiom Device Care
+  Program, not the standalone earbuds; added to
+  EXCLUDED_IDENTIFIED). Page-confirmed cuts: Sony ULT FIELD 7
+  Best Buy $448.00 → $348.00, Sony ULT TOWER 9 Abt $648.00 →
+  $548.00, Google Pixel Buds Pro 2 B&H $229.99 → $179.99, Sony
+  ULT TOWER 7 Sony $499.99 → $449.99, JBL Flip 7 Datavision
+  $149.95 → $99.95. Page-confirmed rises (mostly Cyber Monday
+  sales ending): JBL Bar 1300XMK2 JBL $1,199.95 → $1,349.95,
+  Razer Kraken V4 Pro Razer $299.99 → $399.99, Samsung Odyssey G9
+  G91F B&H $649.99 → $999.99, Samsung HW-Q600F Lowes $399.99 →
+  $699.99, Logitech G502 X Best Buy $99.99 → $159.99, Samsung M70F
+  B&H $399.99 → $499.99, Shokz OpenRun Air 2 Thefeed $99.95 →
+  $129.95, Razer BlackShark V3 Pro Razer $199.99 → $249.99.
+  Falsified by merchant-page checks (+7 KNOWN_BAD, +1
+  EXCLUDED_IDENTIFIED, one rebuild): Dell AW2725D $269.99 (page
+  is the AW2725DM variant), Handandhide Kindle Scribe $284.00
+  (leather tablet case, not the e-reader), Macy's PS5 1TB
+  $1,504.99 (marketplace Velztorm + extra-controller bundle),
+  Grays WH-1000XM5 $130.00 (auction, no fixed price), Walmart
+  Xbox Wireless Headset $60.19 (Blast Off HC-S2036, marketplace
+  UnbeatableSale Local), Nemixram Legion Pro 5 $1,218.99 (64GB
+  RAM kit, not the laptop), Walmart DualSense White $84.00
+  (live White $67.61/$84.88; $84.00 is Icon Blue, out of stock),
+  Fleetfeet Forerunner 965 $449.99 (pinned variant is Amp Yellow,
+  not Black), Dell Switch 2 $449.99 (live $499.99), Walmart Quest
+  3 512GB $599.00 (GOLF+ bundle) and $749.99 (marketplace
+  SquarElectronix), NFM Superlight 2 $119.99 (page is the
+  Superlight 2c), Datavision LinkBuds Clip $198.00 (care-plan
+  bundle, see above). Unverified (block not worked around):
+  Corsair VOID Wireless v2 "Revival Series" $59.99 (staging
+  checkout page loads blank) — stays feed-reported. Ranking
+  unchanged (193 models, 214 matched offers). Price history
+  extended to 31 days, 4,816 points; the Dec 7 reconstruction
+  equals the merged snapshot exactly (193 models, 214 offers);
+  the three history tests re-pinned to Dec 7. Small-brands patrol
+  (38 models, 21 brands, via page fetches, no blocks): 13 changes
+  — Shokz OpenRun Gray Standard $77.95 → $129.95 (sale ended),
+  Shokz OpenFit 2 SE Costco $149.99 now OutOfStock, Marshall
+  Monitor III ANC Cream $199.99 → $379.99, OnePlus 15 12GB/256GB
+  Infinite Black DELISTED from the US store, TCL Q6CH Costco
+  $199.99 → $299.99, Harman Kardon Onyx Studio 9 $299.95 but
+  OutOfStock, Harman Kardon Onyx Studio 8 $99.99 (new verified
+  official price), Beats Solo Buds Orange $69.99 (Best Buy), Beats
+  Studio Buds+ Ivory $169.99 (Apple.com), GoPro HERO13 Black
+  $429.99 (gopro.com), Hisense M7 75" $499.99 (Best Buy), Oura
+  Ring 5 Silver size 8 official $399 confirmed (ouraring.com),
+  Insta360 Ace Pro 2 Xplorer Bundle Costco $309.99. Pending-item
+  rotation: MX Master 4 retailer hunt stays PAUSED (user-nodded
+  2026-11-18); M6 UPC resolved 2026-11-07; DualSense White UPC —
+  no new evidence, not re-searched. Next patrol: Apple.
+
 - Daily refresh 2026-12-06: 106 price moves (33 cuts, 73 rises),
   343 new quotes, 275 disappeared; snapshot 2,521 offers, 519
   models with quotes (prev 2,450 / 515). The Meta sweep was

@@ -66,6 +66,10 @@ DEFAULT_OUT = "data/site_snapshot.json"
 # single-unit Silarius row exists (DECISIONS 080).
 EXCLUDED_IDENTIFIED = {
     ("samsung-buds3-fe-black", "silarius", "SMR420NZKAXAR"),
+    # 2026-12-07: Datavision LinkBuds Clip $198.00 is the WFLC900/B-CPS27
+    # bundle with a 27-month Axiom Device Care Program, not the standalone
+    # earbuds (daily-refresh log).
+    ("sony-linkbuds-clip-black", "datavision", "810141665729"),
 }
 
 

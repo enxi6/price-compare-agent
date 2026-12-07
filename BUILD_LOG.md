@@ -10693,3 +10693,146 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 168 — 2026-12-07: Daily refresh — 165 moves, 18 page-confirmed, 13 falsified, ranking unchanged (193)
+
+- Meta sweep 600/600 OK (11,989 raw listings); the first run
+  stalled at 530/600 (process showed pending_user_confirmation,
+  log frozen ~8 min) with 2 CLI timeouts, 180 s each
+  (dji-osmo-pocket-3-creator-combo-black,
+  insta360-ace-pro-2-xplorer-bundle-costco-black). Killed the
+  stalled process; one empty raw file
+  (lenovo-yoga-7i-2-in-1-16-gen-10-luna-grey) deleted before the
+  resume so the driver would re-fetch it (same pattern as
+  2026-12-06). Resume fetched the remaining 70, 0 failed.
+  Snapshot 2,468 offers / 516 models (prev 2,521 / 519); 165
+  moves (56 cuts, 109 rises), 354 new / 417 disappeared quotes;
+  pairs 2,375 -> 2,312. Exclusions (final rebuild):
+  title-mismatch 6,333, known-bad 180, non-us/blocked 2,384,
+  marketplace 281, prev-median-sanity 61.
+- Identified stream: 70 models, 81 offers, 4 skipped (same
+  404/bundle set as 12-03: Beach Camera Kraken V4 Pro, Silarius
+  Buds3 FE pack-of-10, Heart Rate Monitors USA Vivoactive 6,
+  Datavision Tab S10 FE+). No 429s. 2 moves: JBL Flip 7
+  Datavision $149.95 -> $99.95 (page-confirmed) and Sony
+  LinkBuds Clip Datavision $228 -> $198 (FALSIFIED — the $198
+  row is the WFLC900/B-CPS27 bundle with a 27-month Axiom Device
+  Care Program, not the standalone earbuds; added to
+  EXCLUDED_IDENTIFIED in build_site_snapshot.py, keyed on the
+  UPC 810141665729, so the exclusion also covers the unioned
+  older identified files).
+- Browser verification batch (30 rows, live browser 11:36–11:46
+  AM PST): 18 CONFIRMED, 13 FALSIFIED (+7 KNOWN_BAD, +1
+  EXCLUDED_IDENTIFIED, one rebuild), 1 UNVERIFIED. Confirmed
+  cuts: Sony ULT FIELD 7 Best Buy $448 -> $348, Sony ULT TOWER 9
+  Abt $648 -> $548, Google Pixel Buds Pro 2 B&H $229.99 ->
+  $179.99, Sony ULT TOWER 7 Sony $499.99 -> $449.99, JBL Flip 7
+  Datavision $149.95 -> $99.95. Confirmed rises: JBL Bar
+  1300XMK2 JBL $1,199.95 -> $1,349.95, Razer Kraken V4 Pro Razer
+  $299.99 -> $399.99, Samsung Odyssey G9 G91F B&H $649.99 ->
+  $999.99, Samsung HW-Q600F Lowes $399.99 -> $699.99, Logitech
+  G502 X Best Buy $99.99 -> $159.99, Samsung M70F B&H $399.99 ->
+  $499.99, Shokz OpenRun Air 2 Thefeed $99.95 -> $129.95, Razer
+  BlackShark V3 Pro Razer $199.99 -> $249.99. Confirmed flat:
+  JBL PartyBox 330 Wandertrinket $420.00, Meta Quest 3S Myshopify
+  $699.99, Oura Ring 5 Silver size 8 Walmart $399.00, Anker
+  soundcore Liberty 5 $129.99, Corsair VOID v2 $129.99.
+  Falsified: Dell AW2725D $269.99 (page is the AW2725DM
+  variant); Handandhide Kindle Scribe $284.00 (leather tablet
+  CASE, not the e-reader); Macy's PS5 1TB $1,504.99 (marketplace
+  Velztorm + extra-controller bundle); Grays WH-1000XM5 $130.00
+  (auction listing, no fixed price); Walmart Xbox Wireless
+  Headset $60.19 (Blast Off HC-S2036, marketplace UnbeatableSale
+  Local); Nemixram Legion Pro 5 $1,218.99 (64GB RAM kit, not the
+  laptop; $618.99 is the different 32GB kit); Walmart DualSense
+  White $84.00 (live White $67.61/$84.88; $84.00 is Icon Blue,
+  out of stock); Fleetfeet Forerunner 965 $449.99 (pinned variant
+  is Amp Yellow, not Black); Dell Switch 2 $449.99 (live
+  $499.99); Walmart Quest 3 512GB $599.00 (GOLF+ bundle) and
+  $749.99 (marketplace SquarElectronix); NFM Superlight 2
+  $119.99 (page is the Superlight 2c); Datavision LinkBuds Clip
+  $198.00 (care-plan bundle, see above). Unverified: Corsair
+  VOID v2 "Revival Series" $59.99 (stage-checkout.corsair.com
+  redirects to a staging page that loads blank) — block not
+  worked around, row stays feed-reported. Lesson: a mid-batch
+  status-check message to the browser task caused it to stop
+  after row 5 and report early; the continuation was sent with
+  instructions to report only when all rows had verdicts. Do not
+  send progress-check messages mid-batch again. The other 124
+  moves over $5 in the final diff were not page-checked; they
+  stay feed-reported. Pattern note: most rises are still Cyber
+  Monday sale prices ending (JBL, HyperX, Razer lines returning
+  to list across many merchants at once).
+- Lowest-price analysis (final snapshot): 124 models changed
+  lowest price. 9 models lost all Meta quotes: apple-macbook-pro-14-proled-xdr
+  (was NFM $2,754), apple-watch-se3-40mm (was Apple $249),
+  apple-watch-series-12-46mm-gps-dark-bronze (was CDW rows),
+  dell-g16-7630-gray (was Walmart $31.99, plainly bogus),
+  logitech-g915-x-lightspeed-tactile-black (was B&H $129.99),
+  samsung-galaxy-tab-s10-fe-128gb-gray (survives via identified
+  Datavision $429), plus three whose only row was falsified in
+  this batch: alienware-aw2725d (Dell $269.99 was the DM variant),
+  lenovo-legion-pro-5-gen-10-eclipse-black (Nemixram $1,218.99
+  was a RAM kit), sony-ps5-1tb (Macy's $1,504.99 was marketplace
+  + bundle). 6 models gained quotes: alienware-aw2524hf,
+  apple-ipad-air-m4-11, apple-ipad-pro-m5-13,
+  hp-960-ergonomic-wireless-keyboard-black,
+  hyperx-alloy-origins-60-black,
+  samsung-galaxy-ring-size-9-titanium-black.
+- Rotation: small-brands patrol (subagent, page fetches, no
+  blocks, no live browser needed), 38 models across 21 brands,
+  13 changes: Shokz OpenRun Gray Standard $77.95 -> $129.95
+  (sale ended); Shokz OpenFit 2 SE Costco $149.99 now
+  OutOfStock; Marshall Monitor III ANC Cream $199.99 -> $379.99;
+  OnePlus 15 12GB/256GB Infinite Black DELISTED from the US
+  store (oneplus.com/us/15 is support-only per the July 16,
+  2026 announcement); TCL Q6CH Costco $199.99 -> $299.99 (note:
+  Q6CH is a 5.1ch soundbar, not a TV); Harman Kardon Onyx Studio
+  9 $299.95 but OutOfStock; Harman Kardon Onyx Studio 8 $99.99
+  (new verified official price); Beats Solo Buds Orange $69.99
+  (Best Buy); Beats Studio Buds+ Ivory $169.99 (Apple.com);
+  GoPro HERO13 Black $429.99 (gopro.com); Hisense M7 75"
+  $499.99 (Best Buy; Hisense has no direct US store); Oura Ring
+  5 Silver size 8 official $399 confirmed (ouraring.com pricing
+  page: Silver/Black $399; Stealth/Brushed Silver $499 —
+  resolves the earlier Ulta confusion); Insta360 Ace Pro 2
+  Xplorer Bundle (Costco) $309.99 (stock not re-verified).
+  Flags: Skullcandy Crusher ANC 2 pinned variant is "Realtree
+  EDGE COLORS Drab" $161.99 — no variant literally named
+  "Black/Tan" on the page, True Black is $149.99; Crusher Evo
+  catalog "Matte Black" vs page "True Black" (same variant ID);
+  Nothing Headphone (1) Pro page titled "CMF Headphone Pro"
+  though body copy describes ear (1); LG C6 65" LG.com page live
+  but no price/stock in fetch, Best Buy $1,399.99 anchor stands.
+  Next patrol: Apple (rotation Apple / Sony / Nintendo /
+  Logitech / small brands; 2026-12-06 was Sony). MX Master 4
+  retailer hunt stays PAUSED (user-nodded 2026-11-18). M6 UPC
+  resolved 2026-11-07. DualSense White UPC: no new evidence,
+  not re-searched.
+- Price history: rebuild added Dec 7 (31 days, 4,816 points).
+  The Dec 7 reconstruction equals the merged snapshot exactly
+  (193 models, 214 offers). The three history tests re-pinned to
+  Dec 7 (coverage_end, days 30 -> 31, xm5 days_with_data 27 ->
+  28, history_points 4,623 -> 4,816); the pinned-day design means
+  each refresh advances them. Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires 12/09/2026 — the
+  $373 carry and the $439 KNOWN_BAD entry stay, removal moves to
+  2026-12-10. Macy's PS5 Pro page still lists UPC 711719024538
+  (second source re-confirmed); UPC decision still awaits user
+  nod. Second Macy's PS5 Pro listing $1,969.99 (ID 29725551)
+  unchecked. NFM Studio Display two-SKU confusion; Bose
+  Lifestyle Ultra $899 / $1,099 standing; Switch 2 carrying
+  cases no rows; MacBook Neo has an apple.com row ($699) — still
+  zero Meta-feed rows. Walmart IdeaPad 5 2-in-1: $1,779.99
+  64GB/2TB row unchecked vs pinned 83GH000AUS. B&H Mac Studio
+  pinned 512GB row dropped from the feed (sale ended); only
+  higher configs remain. Logitech K380 Dark Grey possibly retired
+  from the US consumer catalog. G502 X PLUS page now describes a
+  HERO 44K sensor (pinned variant says HERO 25K) — possible
+  silent revision, watch item. Builder gaps: feed titles often
+  carry no size / switch / color words; (merchant, price) dedupe
+  collapses colorways; color check misses URL-only color; config
+  check does not parse hz-numbers.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
