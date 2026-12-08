@@ -10694,6 +10694,157 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
 
+## 169 — 2026-12-08: Daily refresh — 77 moves, 19 page-confirmed, 8 falsified, ranking unchanged (193)
+
+- Meta sweep 600/600 OK (11,992 raw listings); the first run
+  stalled at 478/600 (process showed pending_user_confirmation,
+  log frozen ~8 min) on microsoft-surface-laptop-13-2025-ocean-512gb.
+  Killed the stalled process; one empty raw file deleted before the
+  resume so the driver would re-fetch it (same pattern as
+  2026-12-06/07). Resume fetched the remaining 122, 0 failed.
+  Snapshot 2,521 offers / 516 models (prev 2,468 / 516); 77
+  moves (38 cuts, 21 rises over $5; 59 over $5), 416 new / 363
+  disappeared quotes; pairs 2,312 -> 2,365. Exclusions (final
+  rebuild): title-mismatch 6,340, known-bad 166, non-us/blocked
+  2,350, marketplace 287, prev-median-sanity 56.
+- Identified stream: 70 models, 81 offers, 4 skipped (same
+  404/bundle set as 12-03: Beach Camera Kraken V4 Pro, Silarius
+  Buds3 FE pack-of-10, Heart Rate Monitors USA Vivoactive 6,
+  Datavision Tab S10 FE+). No 429s in the completed run. The first
+  two attempts both crashed on http.client.RemoteDisconnected
+  (remote end closed the connection without a response) — an
+  HTTPException/OSError, not a URLError, so it escaped the
+  per-entry catch in _fetch_product_json and killed the whole
+  sweep. Fixed in collect_identified.py: HTTPException and OSError
+  are now caught as per-entry CollectError (a dropped connection is
+  a per-entry failure like any other fetch failure). A third attempt
+  was cut short by a runtime restart at 54/85 entries (no file
+  written; the fix proved itself there — an Expercom connection
+  refusal was logged as a SKIP, not a crash). The fourth attempt
+  completed 81 OK / 4 skipped, 0 failures. 1 move: HyperX QuadCast
+  2 S HyperX $149.99 -> $119.00 (UPC 197961186741) — but the barcode
+  does not match the catalog's verified identifier for that model,
+  so the row stays suspected and out of the verified ranking (the
+  Meta $119.00 rows at HP/HyperX/Walmart are suspected too).
+- Browser verification batch (30 rows: 29 live browser 11:48–11:53
+  AM PST + the Walmart Xbox row via the Walmart connector):
+  19 CONFIRMED, 8 FALSIFIED (+8 KNOWN_BAD, 1 stale KNOWN_BAD
+  removed), 3 UNVERIFIED. The browser task's own summary line said
+  "18 CONFIRMED, 8 FALSIFIED" for its 29 rows, which contradicts
+  its itemized verdicts (19 confirmed, 7 falsified); the itemized
+  list is authoritative. Confirmed cuts: Sony WF-1000XM5 Sony
+  $329.99 -> $198.00, Garmin Forerunner 265 RRS $449.99 -> $299.99,
+  Sony ULT Field 5 ShopMyExchange $299 -> $179.00 (new verified
+  low — the history test's "no $179.99 point" is about $179.99),
+  Garmin Forerunner 570 Scheels $549.99 -> $449.99, Garmin
+  Forerunner 970 RRS $749.99 -> $649.99, Oura Ring 5 Scheels $499
+  -> $399.00, Technics EAH-AZ100 Best Buy $299.99 -> $199.99,
+  Sony INZONE H9 Sweetwater $138.00 (new quote, only 1 left).
+  Confirmed rises: Samsung Odyssey G9 NFM $649.99 -> $999.99,
+  Samsung HW-Q600F NFM $397.99 -> $699.99, Garmin Forerunner 965
+  Huckberry $450 -> $600, Sony Pulse Elite Ar Lb $120 -> $199,
+  Corsair VOID v2 Carbon Corsair $59.99 -> $129.99 (the $59.99
+  "Revival Series" staging row is gone; standard Carbon $129.99).
+  Confirmed new-low quotes: Garmin Forerunner 965 Pollysgallery
+  $114.68 and Nintendo Switch 2 Lumea $376.00 — both real
+  standalone prices at obscure Shopify storefronts, in stock per
+  their own catalogs. Falsified:
+  Nycmbeshop Quest 3S $821.97 (256GB Batman variant; 128GB is
+  $523.50); ShopMyExchange ULT Tower 9 $548.00 (Exchange Plus
+  Partner third-party, not the Exchange); NFM Tab S10 Lite $398.99
+  (live $394.99 — the old $394.99 KNOWN_BAD entry was removed since
+  that is now the live price, and $398.99 added); AcousticSoundDesign
+  Charge 6 $139.95 (Red variant; Black is also $139.95 in stock);
+  Marathon Sports OpenDots 2 $199.95 (Grey variant; a separate Black
+  listing is $199.95); Bluesky Forerunner 165 $299.99 (Turquoise
+  variant); Scheels tactix 8 $1,399.99 (51mm at $1,149.99, not the
+  pinned 47mm); Walmart Xbox Series X $1,119.88 (marketplace
+  Hooray Store, via the Walmart connector — the surviving Walmart
+  low is now $1,162.02, unchecked). Unverified: Urban Outfitters
+  Authentics 200 (DataDome CAPTCHA), QVC Echo Time (URL 404s),
+  Moneysavingpro Pixel 10a (Cloudflare block) — blocks not worked
+  around, rows stay feed-reported. Rebuild after the batch removed
+  the 7 falsified moves from the diff (84 -> 77) and the Xbox move
+  repriced to $1,162.02. The other 41 moves over $5 in the final
+  diff were not page-checked; they stay feed-reported.
+- Lowest-price analysis (final snapshot): 131 models changed
+  lowest price. 9 models lost all Meta quotes:
+  apple-ipad-mini-a20-128gb-wifi-starlight, apple-ipad-pro-m5-13,
+  asus-proart-display-pa279crv, razer-cobra-pro-black,
+  hyperx-cloud-alpha-black-red,
+  google-pixel-watch-4-41mm-matte-black,
+  samsung-galaxy-ring-size-9-titanium-black,
+  apple-ipad-mini-a17-pro-128gb-wifi-space-gray,
+  lenovo-legion-go-2-32gb-1tb-eclipse-black. 9 models gained quotes:
+  sony-ps5-1tb, apple-imac-m6-24-10core-blue,
+  logitech-g915-x-lightspeed-tactile-black,
+  apple-macbook-pro-14-proled-xdr, sony-pulse-headset-white,
+  nintendo-switch-2-gamecube-controller,
+  keychron-v6-max-carbon-black-brown, jbl-vibe-flex-2-black,
+  dell-g16-7630-gray.
+- Rotation: Apple patrol (subagent, page fetches, no blocks, no
+  live browser needed), 44 models, no Apple.com price changed. 10
+  feed-gap models are actually in stock on apple.com: Watch SE 3
+  40mm $249, MacBook Air 13 M5 $1,299, Air 15 M5 $1,499, iPad A16
+  $449, iPad Pro M5 11 $1,199, MacBook Neo $699, iMac M6 $1,499,
+  MBP PROLED XDR $2,899, Watch Series 12 46mm $449, iPad Pro M5 13
+  $1,499. Plus 11 more no-Apple-row models in stock: Magic Mouse
+  $79, Mac mini M6 $899, iPad mini A20 $699, Mac Studio $2,499,
+  Magic Trackpad $129, Magic Keyboard numeric $179, Magic Keyboard
+  USB-C $99, AirTag $29, AirTag 4-pack $99, 140W adapter $99, 35W
+  adapter $59. 3 models no longer sold new on apple.com: iPad mini
+  A17 Pro (Dec 7 Apple row $599 was stale feed data — only
+  Certified Refurbished remains; replaced by A20 mini $699),
+  AirPods 4 ANC (replaced by AirPods 5; buy page redirects),
+  Watch Ultra 3 (replaced by Ultra 4; only refurbished + bands
+  remain). Catalog flag (list-only, no change): Magic Keyboard
+  with Touch ID (USB-C) pinned MXCK3LL/A returns 404, but the
+  matching variant is sold at $149.00 under live part MJLY4LL/A —
+  needs identifier re-check before it can enter the matched
+  ranking. iPhone 17 Pro Max buy page 404s (both URL forms); price
+  $1,199 corroborated via Apple's /buy-iphone configurator data
+  and Best Buy/Abt/T-Mobile $1,199.99 — treat as
+  unverified-on-apple.com, not changed. No out-of-stock state found
+  for any live model. Next patrol: Sony (rotation Apple / Sony /
+  Nintendo / Logitech / small brands; 2026-12-07 was small brands).
+  MX Master 4 retailer hunt stays PAUSED (user-nodded 2026-11-18).
+  M6 UPC resolved 2026-11-07. DualSense White UPC: no new evidence,
+  not re-searched.
+- Price history: rebuild added Dec 8 (32 days, 5,009 points).
+  The Dec 8 reconstruction equals the merged snapshot exactly
+  (193 models, 214 offers). The three history tests re-pinned to
+  Dec 8 (coverage_end, days 31 -> 32, xm5 days_with_data 28 -> 29,
+  history_points 4,816 -> 5,009); the pinned-day design means
+  each refresh advances them. History index copy fixed: the "25
+  days of verified history, just short of the ~30 days this page
+  was held for" launch note was stale at 32 days of coverage
+  (it contradicted the coverage line directly above it) — replaced
+  with "Coverage grows one day at a time." Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires 12/09/2026 — the
+  $373 carry and the $439 KNOWN_BAD entry stay, removal moves to
+  2026-12-10. Macy's PS5 Pro page still lists UPC 711719024538
+  (second source re-confirmed); UPC decision still awaits user
+  nod. Second Macy's PS5 Pro listing $1,969.99 (ID 29725551)
+  unchecked. NFM Studio Display two-SKU confusion; Bose
+  Lifestyle Ultra $899 / $1,099 standing; Switch 2 carrying
+  cases no rows; MacBook Neo has an apple.com row ($699) — still
+  zero Meta-feed rows. Walmart IdeaPad 5 2-in-1: $1,779.99
+  64GB/2TB row unchecked vs pinned 83GH000AUS. B&H Mac Studio
+  pinned 512GB row dropped from the feed (sale ended); only
+  higher configs remain. Logitech K380 Dark Grey possibly retired
+  from the US consumer catalog. G502 X PLUS page now describes a
+  HERO 44K sensor (pinned variant says HERO 25K) — possible
+  silent revision, watch item. Builder gaps: feed titles often
+  carry no size / switch / color words; (merchant, price) dedupe
+  collapses colorways; color check misses URL-only color; config
+  check does not parse hz-numbers. NEW builder gap: same-price
+  variant conflation — Charge 6 and OpenDots 2 Black variants are
+  genuinely in stock at the same price, but the feed row pins the
+  wrong color, so KNOWN_BAD drops the genuine price too.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
+
 ## 168 — 2026-12-07: Daily refresh — 165 moves, 18 page-confirmed, 13 falsified, ranking unchanged (193)
 
 - Meta sweep 600/600 OK (11,989 raw listings); the first run

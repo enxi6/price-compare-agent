@@ -773,10 +773,8 @@ identifier-matched offers count. Coverage:
 <strong>{esc(meta['coverage_start'])}</strong> to
 <strong>{esc(meta['coverage_end'])}</strong>
 ({meta['days']} days, {meta['models_with_history']} models with a
-history, {meta['total_points']} daily points). This is 25 days of
-verified history, just short of the ~30 days this page was held for:
-it is early December, so the page is live now and keeps growing one
-day at a time. Nothing is padded to look longer.</p>
+history, {meta['total_points']} daily points).
+Coverage grows one day at a time. Nothing is padded to look longer.</p>
 <div class="notice"><p><strong>How to read it.</strong> A model
 appears only on days it actually had a matched offer; a missing day
 is a gap in the line and a "No verified row" entry in the table —

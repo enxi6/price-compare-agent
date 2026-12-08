@@ -39,6 +39,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import time
 import urllib.error
@@ -127,7 +128,19 @@ def _fetch_product_json(store: str, handle: str, opener) -> tuple[dict, str]:
             if endpoint == ".js":
                 continue  # try .json before giving up
             raise CollectError(f"{url} returned HTTP {exc.code}") from exc
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+        except (
+            urllib.error.URLError,
+            TimeoutError,
+            json.JSONDecodeError,
+            # 2026-12-08: two daily runs died on http.client.RemoteDisconnected
+            # (remote end closed the connection without a response) — an
+            # HTTPException/OSError, not a URLError, so it escaped the
+            # per-entry catch and killed the whole sweep. A dropped
+            # connection is a per-entry failure like any other fetch
+            # failure: skip the entry, keep the sweep going.
+            http.client.HTTPException,
+            OSError,
+        ) as exc:
             raise CollectError(f"{url} fetch failed: {exc}") from exc
     raise CollectError(f"no usable product JSON for {store}/{handle}")
 

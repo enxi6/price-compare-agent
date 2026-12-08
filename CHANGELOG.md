@@ -45,6 +45,51 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-08: 77 price moves (38 cuts, 21 rises over
+  $5), 416 new quotes, 363 disappeared; snapshot 2,521 offers, 516
+  models with quotes (prev 2,468 / 516). The Meta sweep stalled at
+  478/600 (pending_user_confirmation on the Microsoft Surface
+  Laptop 13 Ocean entry; one empty raw file deleted before the
+  resume, which fetched the remaining 122, 0 failed — 600/600 OK,
+  11,992 raw listings). Identified stream: 70 models, 81 offers,
+  4 skipped (same 404/bundle set as 12-03: Beach Camera Kraken V4
+  Pro, Silarius Buds3 FE pack, Heart Rate Monitors USA Vivoactive 6,
+  Datavision Tab S10 FE+). The collector crashed twice on
+  `http.client.RemoteDisconnected` — an uncaught exception that
+  killed the whole sweep — and a third attempt was cut short by a
+  runtime restart at 54/85 entries; fixed by catching
+  `http.client.HTTPException`/`OSError` as a per-entry skip, and the
+  fourth attempt completed 81 OK / 4 skipped. One identified move:
+  HyperX QuadCast 2 S HyperX $149.99 → $119.00, but its barcode
+  does not match the catalog's verified identifier, so it stays
+  suspected and out of the verified ranking. Page-confirmed cuts:
+  Sony WF-1000XM5 Sony $329.99 → $198.00, Garmin Forerunner 265
+  Road Runner Sports $449.99 → $299.99, Sony ULT Field 5
+  ShopMyExchange $299.00 → $179.00, Garmin Forerunner 570 Scheels
+  $549.99 → $449.99, Garmin Forerunner 970 Road Runner Sports
+  $749.99 → $649.99, Oura Ring 5 Scheels $499.00 → $399.00,
+  Technics EAH-AZ100 Best Buy $299.99 → $199.99. Page-confirmed
+  rises (mostly Cyber Monday sales ending): Samsung Odyssey G9
+  NFM $649.99 → $999.99, Samsung HW-Q600F NFM $397.99 → $699.99,
+  Garmin Forerunner 965 Huckberry $450.00 → $600.00, Sony Pulse
+  Elite Ar Lb $120.00 → $199.00. Two suspicious new-low quotes
+  checked out as real standalone prices: Garmin Forerunner 965
+  Pollysgallery $114.68 and Nintendo Switch 2 Lumea Stores $376.00.
+  Falsified by merchant-page checks (+8 KNOWN_BAD): Meta Quest 3S
+  Nycmbeshop $821.97 (256GB Batman variant), Sony ULT Tower 9
+  ShopMyExchange $548.00 (Exchange Plus Partner third-party),
+  Samsung Tab S10 Lite NFM $398.99 (live $394.99 — the old $394.99
+  block was removed since that is now the live price), JBL Charge 6
+  AcousticSoundDesign $139.95 (Red variant), Shokz OpenDots 2
+  Marathon Sports $199.95 (Grey variant), Garmin Forerunner 165
+  Bluesky Endurance $299.99 (Turquoise variant), Garmin tactix 8
+  Scheels $1,399.99 (51mm at $1,149.99), Xbox Series X Walmart
+  $1,119.88 (marketplace seller Hooray Store). Apple patrol: 44
+  models, no Apple.com price changed; 21 models in stock on
+  apple.com with no Apple.com row in the feed; iPad mini A17 Pro,
+  AirPods 4 ANC and Watch Ultra 3 are no longer sold new on
+  apple.com. Ranking unchanged (193 models, 214 matched offers);
+  price history extended to 32 days, 5,009 points.
 - Daily refresh 2026-12-07: 165 price moves (56 cuts, 109 rises),
   354 new quotes, 417 disappeared; snapshot 2,468 offers, 516
   models with quotes (prev 2,521 / 519). The Meta sweep stalled at
