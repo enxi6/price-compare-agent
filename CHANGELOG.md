@@ -45,6 +45,47 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-09: 77 price moves (36 cuts, 41 rises; 56
+  over $5), 353 new quotes, 331 disappeared; snapshot 2,543 offers,
+  515 models with quotes (prev 2,521 / 516). The Meta sweep ran
+  594/600 on the first pass (6 CLI timeouts: ROG Strix Scope II 96
+  Wireless, ZenWiFi BT8 3-pack, ZenWiFi BT10 1-pack, TUF Gaming M3
+  Gen II, 8BitDo SN30 Pro Hall Effect, Xbox Forza Horizon 6
+  controller); the resume fetched all 6, 0 failed — 600/600 OK,
+  11,990 raw listings. Identified stream ran before the sweep: 70
+  models, 81 offers, 4 skipped (same 404/bundle set as 12-03), 0
+  moves. Page-confirmed cuts: Sony ULT Tower 10 Sony $1,199.99 →
+  $998.00, JBL PartyBox 130 JBL $449.95 → $349.95, Amazon Echo Time
+  Home Depot $199.99 → $99.99, DJI Osmo Pocket 3 Unique Photo
+  $439.00 → $373.00, JBL Bar 1000 MK2 Walt's $979.99 → $899.95,
+  Technics EAH-AZ100 B&H Photo $197.99 → $147.99, HP OmniBook 3 HP
+  $499.99 → $449.99. Page-confirmed rises: Samsung HW-Q800F BuyDig
+  $897.99 → $1,199.99, Samsung HW-Q600F Abt $397.99 → $597.99,
+  Samsung S90H 65 ThinkEdu $1,452.99 → $1,538.99, Oakley Meta HSTN
+  Lensabl $399.00 → $479.00, Corsair K65 Pro Mini Corsair $99.99 →
+  $149.99, Google Pixel 10 Pro Best Buy $699.99 → $749.99, Samsung
+  Odyssey G9 B&H Photo $950.38 → $999.99, Razer DeathAdder V4 Pro
+  NFM $126.99 → $169.00. Falsified by merchant-page checks (+11
+  KNOWN_BAD): Sonos Arc Ultra $1,457.00 (Era 100 pair surround set;
+  standalone is $1,099.00), Best Buy S90H 65 $1,597.99 (TV + 2-Year
+  Amber Protection Plan bundle), Macy's Bose Smart Ultra $599.00
+  (shipped and sold by Beach Camera, marketplace), Pro Bike Supply
+  Venu 3S $549.99 (French Grey, not Pebble Gray), Bass Pro HSTN
+  $399.00 (Prizm Dark Golf Mirror, not Clear/Black), ASUS ROG Harpe
+  Ace Extreme live $229.99 (not $289.99), ASUS ROG Azoth X live
+  $228.99 White (not $213.99 Black), and four Walmart rows via the
+  Walmart connector (all marketplace sellers): JBL PartyBox 130
+  $280.32 (Cowboy Joe's), JBL Bar 1300X MK2 $1,449.90 (Walts TV,
+  Amber plan bundle), Sony ULT Tower 7 $448.00 (Datavision), Xbox
+  Series X $1,119.00 (Hooray Store, Digital Edition). Sony patrol:
+  55 models, 8 changes at Sony Electronics (WF-1000XM5 $198.00
+  sale, ULT Field 7 $349.99, ULT Tower 9 $699.99, ULT Tower 7
+  $449.99, ULT Tower 10 $998.00, INZONE Mouse-A $99.99, INZONE
+  KBD-H75 $219.99, BRAVIA Theatre Bar 9 sale ended at $1,499.99
+  list); PlayStation Direct unchanged, Portal still sign-in-gated.
+  Price history: 33 days, 5,202 points; Dec 9 reconstruction equals
+  the merged snapshot exactly (193 models, 214 offers). Tests 66
+  passed.
 - Daily refresh 2026-12-08: 77 price moves (38 cuts, 21 rises over
   $5), 416 new quotes, 363 disappeared; snapshot 2,521 offers, 516
   models with quotes (prev 2,468 / 516). The Meta sweep stalled at

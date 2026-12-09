@@ -10987,3 +10987,122 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 170 — 2026-12-09: Daily refresh — 77 moves, 15 page-confirmed, 11 falsified, ranking unchanged (193)
+
+- Meta sweep 600/600 OK (11,990 raw listings); the first run
+  fetched 594, with 6 CLI timeouts (180 s each): ROG Strix Scope
+  II 96 Wireless White, ZenWiFi BT8 3-pack White, ZenWiFi BT10
+  1-pack White, TUF Gaming M3 Gen II, 8BitDo SN30 Pro Hall Effect
+  G Classic, Xbox Forza Horizon 6 controller. Resume fetched all
+  6, 0 failed. No empty raw files. Pre-rebuild snapshot 2,554
+  offers / 516 models (prev 2,521 / 516); 84 moves (353 new / 325
+  disappeared quotes); pairs 2,365 -> 2,393. Exclusions:
+  title-mismatch 6,281, known-bad 156, non-us/blocked 2,363,
+  marketplace 293, prev-median-sanity 54.
+- Identified stream ran BEFORE the Meta sweep (sequencing from
+  2026-12-05): 70 models, 81 offers, 4 skipped (same 404/bundle
+  set as 12-03: Beach Camera Kraken V4 Pro, Silarius Buds3 FE
+  pack-of-10, Heart Rate Monitors USA Vivoactive 6, Datavision
+  Tab S10 FE+). 0 moves — all 80 (model, merchant) pairs
+  byte-identical to 12-08.
+- Browser verification batch (30 rows: 26 live browser 12:12–
+  12:19 PM PST + 4 Walmart rows via the Walmart connector,
+  get_product_details, ZIP 95829): 15 CONFIRMED, 11 FALSIFIED
+  (+11 KNOWN_BAD, one rebuild), 5 UNVERIFIED. Confirmed cuts:
+  Sony ULT Tower 10 Sony $1,199.99 -> $998.00 (confirmed by the
+  Sony patrol, not re-checked in the batch), JBL PartyBox 130
+  JBL $449.95 -> $349.95, Amazon Echo Time Home Depot $199.99 ->
+  $99.99, DJI Osmo Pocket 3 Unique Photo $439.00 -> $373.00, JBL
+  Bar 1000 MK2 Walt's $979.99 -> $899.95, Technics EAH-AZ100
+  B&H Photo $197.99 -> $147.99, HP OmniBook 3 HP $499.99 ->
+  $449.99. Confirmed rises: Samsung HW-Q800F BuyDig $897.99 ->
+  $1,199.99, Samsung HW-Q600F Abt $397.99 -> $597.99, Samsung
+  S90H 65 ThinkEdu $1,452.99 -> $1,538.99, Oakley Meta HSTN
+  Lensabl $399.00 -> $479.00 (Clear/Clear variant; Black/Clear
+  is $399.00), Corsair K65 Pro Mini Corsair $99.99 -> $149.99,
+  Google Pixel 10 Pro Best Buy $699.99 -> $749.99, Samsung
+  Odyssey G9 B&H Photo $950.38 -> $999.99, Razer DeathAdder V4
+  Pro NFM $126.99 -> $169.00 (OOS at the shown Omaha store, est.
+  arrival Sun 12/20/26). Falsified: Sonos Arc Ultra $1,457.00
+  (Era 100 pair surround set; standalone is $1,099.00); Best Buy
+  S90H 65 $1,597.99 (TV + 2-Year Amber Protection Plan bundle);
+  Macy's Bose Smart Ultra $599.00 (shipped and sold by Beach
+  Camera, marketplace); Pro Bike Supply Venu 3S $549.99 (French
+  Grey, not Pebble Gray; no Pebble Gray in the store catalog);
+  Bass Pro HSTN $399.00 (Prizm Dark Golf Mirror, not
+  Clear/Black); ASUS Harpe Ace Extreme live $229.99 (not
+  $289.99, Add to Cart disabled); ASUS Azoth X live $228.99
+  White (not $213.99 Black). Walmart connector rows, all
+  marketplace sellers: JBL PartyBox 130 $280.32 (Cowboy Joe's
+  Discount City, "Sold Without Manufacturer Warranty"); JBL Bar
+  1300X MK2 $1,449.90 (Walts TV, 2-Year Amber Protection Plan
+  bundle); Sony ULT Tower 7 $448.00 (Datavision Computer Video);
+  Xbox Series X $1,119.00 (Hooray Store, and the Digital Edition
+  White with no disc drive, not the pinned 1TB disc console).
+  Unverified: Boolchand PartyBox 520 $770.86 (Cloudflare
+  "Attention Required"); Target Echo Time $99.99, PartyBox 130
+  $349.99, Echo Dot Max $49.99, Buds4 Pro White $259.99 (all four
+  hit Target's "Press & hold" bot check; the Echo Time URL also
+  resolves to the Kids' Galactic Grape variant, but price/stock
+  could not be verified) — blocks not worked around, rows stay
+  feed-reported. Rebuild after the batch removed the 11
+  falsified rows from the diff (84 -> 77 moves; 2,554 -> 2,543
+  offers; 516 -> 515 models). The other 41 moves over $5 in the
+  final diff were not page-checked; they stay feed-reported.
+- Lowest-price analysis (final snapshot): 90 models changed
+  lowest price. 8 models lost all Meta quotes:
+  apple-imac-m6-24-10core-blue, apple-macbook-pro-14-proled-xdr,
+  asus-rog-harpe-ace-extreme-black, asus-zenwifi-bt10-1-pack-white,
+  dell-g16-7630-gray, keychron-k10-max-black-red,
+  lenovo-idea-tab-luna-grey,
+  samsung-galaxy-book5-360-15-np750qha-ka1us-gray. 7 models gained
+  quotes: apple-ipad-mini-a20-128gb-wifi-starlight,
+  apple-macbook-air-13-m5, asus-proart-display-pa279crv,
+  google-pixel-watch-4-41mm-matte-black,
+  lenovo-legion-go-2-32gb-1tb-eclipse-black,
+  lenovo-legion-pro-5-gen-10-eclipse-black,
+  microsoft-surface-pro-12-2025-platinum. Harpe Ace Extreme lost
+  its only feed row to falsification; its live ASUS price is
+  $229.99, not hand-added per standing practice.
+- Rotation: Sony patrol (live browser, 10:55–11:00 AM PST), all
+  55 models, no blocks. 8 changes, all Sony Electronics:
+  WF-1000XM5 $329.99 -> $198.00 sale, ULT FIELD 7 $449.99 ->
+  $349.99 sale, ULT TOWER 9 $799.99 -> $699.99 sale, ULT TOWER 7
+  $499.99 -> $449.99 sale, ULT Tower 10 $1,199.99 -> $998.00
+  sale, INZONE Mouse-A $79.99 -> $99.99 (+$20), INZONE KBD-H75
+  $199.99 -> $219.99 (+$20), BRAVIA Theatre Bar 9 $1,399.99
+  sale -> $1,499.99 list (sale ended). All else unchanged,
+  including WF-C700N still Out Of Stock at $78.00 sale. All 11
+  PlayStation Direct items unchanged; PlayStation Portal still
+  not verifiable without sign-in (listed $249.00). Next patrol:
+  Nintendo. MX Master 4 retailer hunt stays PAUSED (user-nodded
+  2026-11-18). M6 UPC resolved 2026-11-07. DualSense White UPC:
+  no new evidence, not re-searched.
+- Price history: rebuild added Dec 9 (33 days, 5,202 points).
+  Dec 9 reconstruction equals merged snapshot exactly (193
+  models, 214 offers). Three history tests re-pinned to Dec 9.
+  Tests 66 passed.
+- Watch items: Samy's Pocket 3 rebate expires TODAY 12/09/2026
+  — $373 carry and $439 KNOWN_BAD stay, removal moves to
+  2026-12-10. (Unique Photo's confirmed $373 Pocket 3 row is a
+  separate offer.) Macy's PS5 Pro page still lists UPC
+  711719024538 (second source re-confirmed); UPC decision still
+  awaits user nod. Second Macy's PS5 Pro listing $1,969.99 (ID
+  29725551) unchecked. NFM Studio Display two-SKU confusion;
+  Bose Lifestyle Ultra $899 / $1,099 standing; Switch 2 carrying
+  cases no rows; MacBook Neo has an apple.com row ($699) — still
+  zero Meta-feed rows. Walmart IdeaPad: $1,779.99 64GB/2TB row
+  unchecked vs pinned 83GH000AUS. B&H Mac Studio pinned 512GB
+  row dropped from feed (sale ended). Logitech K380 Dark Grey
+  possibly retired from US consumer catalog. G502 X PLUS page
+  now says HERO 44K (pinned HERO 25K). Builder gaps: feed titles
+  often carry no size / switch / color words (G515 Linear,
+  Descent Mk3 51mm slip past the title check); (merchant, price)
+  dedupe collapses colorways; color check misses URL-only color;
+  config check does not parse hz-numbers; same-price variant
+  conflation (a genuine price can be dropped when the feed row
+  pins the wrong color).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
