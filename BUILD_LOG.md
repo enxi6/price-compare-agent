@@ -11106,3 +11106,158 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 171 — 2026-12-10: Daily refresh — 94 moves, 19 page-confirmed, 19 falsified, ranking unchanged (193)
+
+- Meta sweep 600/600 OK (11,994 raw listings). The first pass fetched
+  405, with 26 CLI timeouts (180 s each) — far above yesterday's 6 —
+  before a runtime restart interrupted the run at ~1h50m; one partial
+  raw file (google-tv-streamer-4k-porcelain, invalid JSON) was deleted
+  and the resume pass fetched the remaining 195, 0 failed. Pre-rebuild
+  snapshot 2,544 offers / 517 models (prev 2,543 / 515); 121 moves
+  (363 new / 364 disappeared quotes); pairs 2,387 -> 2,386.
+  Exclusions: title-mismatch 6,327, known-bad 162, non-us/blocked
+  2,370, marketplace 278, prev-median-sanity 58.
+- Identified stream ran BEFORE the Meta sweep (sequencing from
+  2026-12-05): 70 models, 81 offers, 4 skipped (same 404/bundle set
+  as 12-03: Beach Camera Kraken V4 Pro, Silarius Buds3 FE pack-of-10,
+  Heart Rate Monitors USA Vivoactive 6, Datavision Tab S10 FE+).
+  2 moves (all other 78 pairs identical): Bose SoundLink Max Beach
+  Camera $309.00 -> $299.00 and Meta Quest 3S 128GB Beach Camera
+  $349.99 -> $314.99 — both page-verified via browser.open (SoundLink
+  Max page shows UPC 017817848817, in stock; Quest 3S page shows
+  "Save $35", in stock). Note: the Quest 3S config merchant label
+  "Meta Store Official" is the label for a Beach Camera store entry;
+  left as-is, consistent across days.
+- Samy's Pocket 3 scheduled removal (due today): the $373 CARRIED
+  entry and the Samys $439.00 KNOWN_BAD entry were removed from the
+  builder before the build — the -$66 rebate expired 12/09/2026, so
+  $439.00 is the true live price again. The feed now shows $439.00
+  at Samy's, Djinyc and Unique Photo; page-confirmed at Samy's and
+  Unique Photo (both In Stock, no rebate shown).
+- Title/URL triage before the browser batch (+12 KNOWN_BAD, one
+  rebuild): Anypromo XB100 $334.24 is titled "4 Custom Sony
+  SRS-XB100 Bluetooth Speaker" (4-unit bulk price); Itsworthmore
+  MacBook Air 13 M5 $1,099.99 titles a 512GB config (catalog pins
+  256GB MDHE4LL/A) on a buyback channel; Highohay Keris II Ace
+  Black $207.99 titles/URLs the White variant; Highohay U2725QE
+  $648.99 titles "REFURB"; all four Walt's Bar 1000 MK2 rows are
+  Amber Protection Plan / HDMI-cable bundles ($924.99 / $979.99 /
+  $1,014.99 / $1,019.99); Best Buy WF-1000XM6 $199.99 is the
+  "with 3-in-1 Portable Accessory" bundle; Walmart Xbox Series X
+  $1,089 is the Digital Edition; Best Buy Pixel 10 Pro carrier rows
+  blocked (Verizon $699.99, AT&T $749.99 — the AT&T page shows MPN
+  GA09885-US, not the pinned unlocked GA09887-US; carrier-variant
+  rule, same as the 11-15 Pixel Watch 4 LTE exclusion). This corrects
+  yesterday's reported Best Buy $749.99, which was the AT&T price;
+  the lowest is now Victra $1,009.99. Host-block gap found: ar-lb.com
+  (Lebanon, 11 rows) and jbl-ca.com (Canada, 2 rows) were missed by
+  the non-US filter and are now in BLOCKED_HOSTS.
+- Browser verification batch (30 rows live browser 1:29–1:36 PM PST
+  + 8 Walmart rows via the Walmart connector, ZIP 95829): 17
+  CONFIRMED, 11 FALSIFIED (+11 KNOWN_BAD, second rebuild), 2
+  UNVERIFIED. Confirmed cuts: Quest 3S 256GB Beach Camera $449.99 ->
+  $404.99, Quest 3S 128GB Abt $349.99 -> $314.99, WH-1000XM4C Sony
+  $198.00 -> $178.00 (sale, orig. $299.99), Oakley Meta HSTN Meta
+  $399.00 -> $299.25, Ray-Ban Skyler Gen 2 Meta $379.00 -> $284.25,
+  Ray-Ban Wayfarer Gen 2 Meta $379.00 -> $306.75, Shokz OpenDots 2
+  Shokz $199.95 -> $139.95, Shokz OpenDots Air Shokz $129.95 ->
+  $89.95, Fitbit Charge 6 BrandsMart USA $159.95 -> $99.95,
+  DualSense Edge RC Willey $199.99 -> $169.00, Echo Show 8 P.C.
+  Richard $199.99 -> $99.99, G733 Best Buy $89.99 -> $79.99,
+  Scimitar Elite SE Best Buy $139.99 -> $124.99, ThinkPad E16 Gen 3
+  B&H Photo $1,249.00 -> $1,152.95 (MFR 21TF001HUS, pinned config),
+  tactix 8 47mm AMOLED Cabela's $1,349.98 -> $1,049.98 (the $1,349.98
+  was the 51mm variant; $1,049.98 is the correct 47mm price — Add to
+  Cart was disabled, so online availability could not be confirmed).
+  Confirmed rise: Boombox 4 Scheels $429.95 -> $549.95. Falsified:
+  Macy's Lifestyle Ultra $1,698.00 (sold/shipped by Adorama,
+  marketplace); Macy's ULT Tower 9 $960.95 (Offer Express,
+  marketplace); Walt's Bar 1300X MK2 $1,399.95 (live $1,349.95
+  standalone, not hand-added); CDW Echo Show 8 $245.99 (Graphite,
+  not Glacier White); Abt Quest 3S 128GB $314.99 ("no longer
+  available"); Shokz OpenRun Air 2 $99.95 (feed URL pins variant
+  45152908312776, Ice Blue/Standard — the Black $99.95 price is real
+  but the row's URL is the wrong color); Bose QC Ultra 2 $349.00
+  (Bose sale URL 404s); Anker MagGo $79.99 (Aurora White variant in
+  the URL; Black Stone is $79.86 live, not hand-added); Macy's Echo
+  Time $169.99 (404); BrandsMart Inspire 3 $69.95 (Morning Glow,
+  not Midnight Zen Black); Kohl's DualSense $54.99 (page $74.99,
+  "Evolved two-tone design"). Walmart connector rows, all
+  marketplace sellers: Xbox Series X $1,099.99 (Ozeal Electronics);
+  Tour One M3 $399.00 (Abe's Electronics Center, Blue variant);
+  Alarmo $84.99 (Gamechest); WH-1000XM4C $178.00 (Video & Audio
+  Center); PartyBox 130 $349.95 (Walts TV); Lift $55.90 (Good Guys
+  Electronics); Haste 2 $69.99 (HP via the marketplace, same as the
+  11-30 HP 920 precedent); Charge 6 $99.95 (Heart Rate Monitors USA;
+  connector price $109.95, not $99.95). Unverified: Target Echo Show
+  8 $199.99 and Target WH-CH520 $113.99 (both hit Target's "Press &
+  hold" bot check; the CH520 title confirms the listing is the
+  headphones + Wood Headphone Display Stand bundle) — blocks not
+  worked around, rows stay feed-reported. Rebuild after the batch
+  removed the 19 falsified rows from the diff (112 -> 94 moves;
+  2,544 -> 2,497 offers; 516 -> 515 models).
+- Lowest-price analysis (final snapshot): 92 models changed lowest
+  price. 6 models lost all Meta quotes: apple-macbook-air-13-m5
+  (its only feed row was the blocked 512GB Itsworthmore row),
+  google-pixel-watch-4-41mm-matte-black (its only row was a Spigen
+  Parallax case, blocked in the third pass), lenovo-thinkpad-t14-gen-6-black
+  (only B&H $1,499 row gone), microsoft-surface-pro-12-2025-platinum
+  (only Microsoft $749.99 row gone), microsoft-xbox-wireless-controller-forza-horizon-6-limited-edition
+  (only Dvgtcg $89.99 row gone), sony-ps5-1tb (only Macy's $1,462.99
+  row gone). 6 models gained quotes: apple-ipad-mini-a17-pro-128gb-wifi-space-gray,
+  apple-macbook-pro-14-proled-xdr, hyperx-cloud-alpha-black-red,
+  jbl-live-beam-3-black, lenovo-idea-tab-luna-grey,
+  samsung-galaxy-ring-size-9-titanium-black. Third-pass fixes: Spigen
+  Pixel Watch 4 case blocked; secure.mdg.com (Canada) and sukasa.com
+  (Ecuador, Spanish-language storefront) host-blocked — the builder's
+  is_non_us matches hosts exactly, so the bare mdg.com entry did not
+  catch secure.mdg.com and the exact host had to be added (builder
+  gap noted). Best Buy Access Controller $59.99 page-verified (sold
+  by Best Buy, "Save $30", comp $89.99, holiday deal ends Dec 10).
+  The other 27 moves over $5 in the final diff were not page-checked;
+  they stay feed-reported.
+- Rotation: Nintendo patrol (live browser, 10:58–11:08 AM PST), all
+  18 models, no blocks. 16 verified; 2 not found. Changes vs the
+  prior Nintendo patrol: Switch Lite Turquoise back In Stock at
+  Nintendo direct ($229.99); Switch Pro Controller now Sold Out at
+  Nintendo direct ($79.99); Switch 2 Dock Set $124.99 in stock;
+  Switch 2 Camera $54.99 in stock. N64 Controller ($54.99) and
+  GameCube Controller ($69.99) still NSO-gated (sign-in required,
+  stock not verifiable). Alarmo $109.99 on the Alarmo page, but the
+  Black variant still cannot be confirmed (no Black selector, main
+  image is the red Alarmo). Both Switch 2 carrying cases still not
+  found on the US site (plain Carrying Case & Screen Protector and
+  All-in-One Carrying Case BEEADECAA). All other 14 priced items
+  unchanged, no sale wording. Next patrol: Logitech. MX Master 4
+  retailer hunt stays PAUSED (user-nodded 2026-11-18). M6 UPC
+  resolved 2026-11-07. DualSense White UPC: no new evidence, not
+  re-searched.
+- Price history: rebuild added Dec 10 (34 days, 5,395 points).
+  Dec 10 reconstruction equals merged snapshot exactly (193 models,
+  214 offers). Three history tests re-pinned to Dec 10. Tests 66
+  passed.
+- Watch items: Macy's Xbox Series X $966.99 unchecked (marketplace-prone
+  merchant, now the model's lowest after the Mdg block); Macy's PS5
+  Pro page still lists UPC 711719024538 (second source re-confirmed);
+  UPC decision still awaits user nod. Second Macy's PS5 Pro listing
+  $1,969.99 (ID 29725551) unchecked. NFM Studio Display two-SKU
+  confusion; Bose Lifestyle Ultra $899 / $1,099 standing; Switch 2
+  carrying cases no rows; MacBook Neo has an apple.com row ($699) —
+  still zero Meta-feed rows. Walmart IdeaPad: $1,779.99 64GB/2TB row
+  unchecked vs pinned 83GH000AUS. B&H Mac Studio pinned 512GB row
+  dropped from feed (sale ended). Logitech K380 Dark Grey possibly
+  retired from US consumer catalog. G502 X PLUS page now says HERO
+  44K (pinned HERO 25K). iPhone 17 Pro entries: the 12-07 Apple
+  patrol noted iPhone 17 Pro Silver / 17 Pro Max Cosmic Orange
+  unavailable at apple.com ("replaced by iPhone 18 Pro") — catalog
+  fate is a user decision, not taken here. Builder gaps: feed titles
+  often carry no size / switch / color words (G515 Linear, Descent
+  Mk3 51mm slip past the title check); (merchant, price) dedupe
+  collapses colorways; color check misses URL-only color; config
+  check does not parse hz-numbers; same-price variant conflation;
+  is_non_us matches BLOCKED_HOSTS exactly, so subdomain hosts need
+  their own entry.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

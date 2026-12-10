@@ -45,6 +45,67 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-10: 94 price moves (59 cuts, 35 rises; 66
+  over $5), 359 new quotes, 396 disappeared; snapshot 2,497 offers,
+  515 models with quotes (prev 2,543 / 515). The Meta sweep ran
+  405/600 on the first pass (26 CLI timeouts at 180 s each) before a
+  runtime restart interrupted it; the resume fetched the remaining
+  195, 0 failed — 600/600 OK, 11,994 raw listings. Identified stream
+  ran before the sweep: 70 models, 81 offers, 4 skipped (same
+  404/bundle set as 12-03), 2 moves — Bose SoundLink Max Beach
+  Camera $309.00 → $299.00 and Meta Quest 3S 128GB Beach Camera
+  $349.99 → $314.99, both page-verified. The Samy's Pocket 3 carry
+  ($373) and $439 KNOWN_BAD entry were removed as scheduled (the
+  -$66 rebate expired 12/09); the feed now shows $439 at Samy's,
+  Djinyc and Unique Photo, page-confirmed at Samy's and Unique
+  Photo. Page-confirmed cuts: Meta Quest 3S 256GB Beach Camera
+  $449.99 → $404.99, Meta Quest 3S 128GB Abt $349.99 → $314.99
+  (Beach Camera row already confirmed via the identified stream),
+  Sony WH-1000XM4C Sony $198.00 → $178.00, Oakley Meta HSTN Meta
+  $399.00 → $299.25, Ray-Ban Meta Skyler Gen 2 Meta $379.00 →
+  $284.25, Ray-Ban Meta Wayfarer Gen 2 Meta $379.00 → $306.75,
+  Shokz OpenDots 2 Shokz $199.95 → $139.95, Shokz OpenDots Air
+  Shokz $129.95 → $89.95, Google Fitbit Charge 6 BrandsMart USA
+  $159.95 → $99.95, Sony DualSense Edge RC Willey $199.99 →
+  $169.00, Amazon Echo Show 8 P.C. Richard $199.99 → $99.99, Logitech
+  G733 Best Buy $89.99 → $79.99, Corsair Scimitar Elite SE Best Buy
+  $139.99 → $124.99, Lenovo ThinkPad E16 Gen 3 B&H Photo $1,249.00
+  → $1,152.95 (MFR 21TF001HUS, the pinned config), Garmin tactix 8
+  47mm AMOLED Cabela's $1,349.98 → $1,049.98 (the $1,349.98 was the
+  51mm variant; $1,049.98 is the correct 47mm price). Page-confirmed
+  rises: JBL Boombox 4 Scheels $429.95 → $549.95. Falsified by merchant-page checks
+  (+19 KNOWN_BAD): Macy's Lifestyle Ultra $1,698.00 (sold/shipped by
+  Adorama, marketplace), Macy's ULT Tower 9 $960.95 (Offer Express,
+  marketplace), Walt's Bar 1300X MK2 $1,399.95 (live $1,349.95),
+  CDW Echo Show 8 $245.99 (Graphite, not Glacier White), Abt Quest
+  3S 128GB $314.99 (no longer available), Shokz OpenRun Air 2
+  $99.95 (feed URL pins the Ice Blue variant), Bose QC Ultra 2
+  $349.00 (Bose sale URL 404s), Anker MagGo $79.99 (Aurora White
+  variant; Black Stone is $79.86), Macy's Echo Time $169.99 (404),
+  BrandsMart Inspire 3 $69.95 (Morning Glow, not Midnight Zen),
+  Kohl's DualSense $54.99 (page $74.99, two-tone design), and eight
+  Walmart rows via the Walmart connector (all marketplace sellers):
+  Xbox Series X $1,099.99 (Ozeal Electronics), Tour One M3 $399.00
+  (Abe's Electronics Center, Blue variant), Alarmo $84.99
+  (Gamechest), WH-1000XM4C $178.00 (Video & Audio Center), PartyBox
+  130 $349.95 (Walts TV), Lift $55.90 (Good Guys Electronics),
+  Haste 2 $69.99 (HP via the marketplace), Charge 6 $99.95 (Heart
+  Rate Monitors USA; live price $109.95). Two Target rows
+  unverified (Echo Show 8 $199.99, WH-CH520 $113.99 — "Press & hold"
+  bot check). Corrections: Best Buy Pixel 10 Pro carrier rows
+  blocked (Verizon $699.99, AT&T $749.99 — the AT&T page shows MPN
+  GA09885-US, not the pinned unlocked GA09887-US), so the lowest is
+  now Victra $1,009.99; ar-lb.com (Lebanon) and jbl-ca.com (Canada)
+  added to the host blocklist (13 rows), plus secure.mdg.com
+  (Canada) and sukasa.com (Ecuador, Spanish-language storefront).
+  Nintendo patrol: 18 models, 16 verified — Switch Lite Turquoise
+  back in stock, Switch Pro Controller now sold out at Nintendo
+  direct, N64/GameCube controllers still NSO-gated, Alarmo Black
+  variant still not confirmable on the page, both Switch 2 carrying
+  cases still not found. Ranking unchanged (193 models, 214 matched
+  offers). Price history: 34 days, 5,395 points; Dec 10
+  reconstruction equals the merged snapshot exactly (193 models,
+  214 offers). Tests 66 passed.
 - Daily refresh 2026-12-09: 77 price moves (36 cuts, 41 rises; 56
   over $5), 353 new quotes, 331 disappeared; snapshot 2,543 offers,
   515 models with quotes (prev 2,521 / 516). The Meta sweep ran
