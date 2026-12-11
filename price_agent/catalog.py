@@ -11731,83 +11731,6 @@ EVAL_SET: list[EvalProduct] = [
         "2026-11-21).",
     ),
     EvalProduct(
-        key="google-pixel-10a-128gb-obsidian",
-        brand="Google",
-        model="Pixel 10a",
-        variant="Obsidian 128GB",
-        category="phones",
-        identifiers={},
-        identifier_sources={
-            "UPC": "UPC pending — lead 840353949768 (Best Buy mirror spec table only, non-qualifying). Do "
-            "not use EAN 840353949737 (UK variant GA09561-GB).",
-        },
-        status="pending",
-        notes="MPN GA09561-US single-source (Best Buy model field, SKU 6668565). Best Buy $549.00 Black "
-        "Friday InStock, Sold by Best Buy. $499.99 SKU 13239207 is marketplace (YY Wireless) — "
-        "excluded. (batch-7 verification 2026-11-21).",
-    ),
-    EvalProduct(
-        key="motorola-moto-g-stylus-2025-256gb-gibraltar-sea",
-        brand="Motorola",
-        model="moto g stylus 2025",
-        variant="PANTONE Gibraltar Sea 256GB",
-        category="phones",
-        identifiers={},
-        identifier_sources={
-            "UPC": "UPC pending — lead 840023282829 (LakeshoreIT distributor spec only; conflicting eBay UPC "
-            "609921770100 for XT2517-1 disregarded).",
-        },
-        status="pending",
-        notes="MPN PB6V0014US confirmed (Best Buy model field + SHI distributor + Newegg). Best Buy "
-        "$199.99 Black Friday InStock (SKU 6617940); motorola.com $199.99. (batch-7 verification "
-        "2026-11-21).",
-    ),
-    EvalProduct(
-        key="motorola-moto-g-power-2025-128gb-leaf-green",
-        brand="Motorola",
-        model="moto g power 2025",
-        variant="Leaf Green 128GB",
-        category="phones",
-        identifiers={},
-        identifier_sources={},
-        status="pending",
-        notes="MPN PB640007US single-source (Best Buy model field only); motorola.com uses PB640006US "
-        "for Slate Gray — not a second source for Leaf Green. UPC conflict: 840023277283 "
-        "(Amazon/Snapklik) ties to PB640003US — do not attach. Best Buy $199.99 Black Friday "
-        "InStock (SKU 6611546). $99.99 is a carrier-activation price — excluded. (batch-7 "
-        "verification 2026-11-21).",
-    ),
-    EvalProduct(
-        key="motorola-edge-2026-128gb-martini-olive",
-        brand="Motorola",
-        model="edge 2026",
-        variant="PANTONE Martini Olive 128GB",
-        category="phones",
-        identifiers={},
-        identifier_sources={},
-        status="pending",
-        notes="MPN PBC70002US confirmed (Best Buy model field + motorola.com + Lenovo.com). UPC no "
-        "lead. Best Buy $399.99 Black Friday InStock (SKU 6677356); motorola.com $399.99. SKU "
-        "12901739 $707.17 is marketplace — excluded. (batch-7 verification 2026-11-21).",
-    ),
-    EvalProduct(
-        key="apple-iphone-17-pro-256gb-silver",
-        brand="Apple",
-        model="iPhone 17 Pro",
-        variant="Silver 256GB",
-        category="phones",
-        identifiers={},
-        identifier_sources={
-            "UPC": "UPC pending — lead 195950626162 (BarcodesInc + shopabunda + Venezuelan retailer lists; "
-            "no core retailer spec page).",
-        },
-        status="pending",
-        notes="MPN MG7K4LL/A confirmed (Best Buy model field + Abt + CDW). Best Buy $999.99 Black "
-        "Friday InStock (SKU 6418044). $30.55/mo installment + $500 gift card and $899.99 "
-        "carrier-activation prices excluded; refurbished excluded. MG7L4LL/A is not Silver. "
-        "(batch-7 verification 2026-11-21).",
-    ),
-    EvalProduct(
         key="apple-airtag-2nd-gen-4-pack-white",
         brand="Apple",
         model="AirTag 2nd Gen 4-Pack",
@@ -12539,48 +12462,6 @@ EVAL_SET: list[EvalProduct] = [
         "(batch-8 verification 2026-11-21).",
     ),
     EvalProduct(
-        key="apple-iphone-17-pro-max-256gb-cosmic-orange",
-        brand="Apple",
-        model="iPhone 17 Pro Max 256GB",
-        variant="Cosmic Orange",
-        category="phones",
-        identifiers={
-            "UPC": "195950638004",
-            "MPN": "MFXH4LL/A",
-        },
-        identifier_sources={
-            "UPC": "Best Buy spec page ('See all specifications' > Other) prints UPC 195950638004, agreeing with"
-            " the draft lead (PayMore scans + BarcodesInc GTIN 0195950638004 + eBay + tekfeed)"
-            " (batch-8 verification 2026-11-21).",
-            "MPN": "Best Buy model field, SKU 6473213 (batch-8 verification 2026-11-21).",
-        },
-        status="verified",
-        notes="MPN MFXH4LL/A confirmed (Best Buy model field, SKU 6473213). Best Buy $1,099.99 (was $1,199.99)"
-        "InStock at add time — connect-later unlocked price; $999.99 is the carrier-activated price, not"
-        "written. Open-box $1,011.99–$1,044.99 and refurb $972.97+ excluded. Cosmic Orange only."
-        "(batch-8 verification 2026-11-21).",
-    ),
-    EvalProduct(
-        key="samsung-galaxy-z-flip8-256gb-graphite",
-        brand="Samsung",
-        model="Galaxy Z Flip8 256GB",
-        variant="Graphite",
-        category="phones",
-        identifiers={
-            "UPC": "0198957311260",
-            "MPN": "SM-F776UZKAXAA",
-        },
-        identifier_sources={
-            "UPC": "shop.databitinc.com + ProvarTech distributor spec pairing (SM-F776UZKAXAA … 0198957311260)"
-            "agree (batch-8 verification 2026-11-21, upgraded at add time).",
-            "MPN": "Best Buy model field (SKU 6681665).",
-        },
-        status="verified",
-        notes="Best Buy $999.99 (was $1,199.99) InStock at add time. Verizon version SM-F776UZKAVZW and Pink"
-        "SM-F776ULIAXAA are different MPNs. Marketplace rows $815.99–$1,239.84 excluded. (batch-8"
-        "verification 2026-11-21).",
-    ),
-    EvalProduct(
         key="samsung-galaxy-tab-s10-fe-256gb-gray",
         brand="Samsung",
         model="Galaxy Tab S10 FE 256GB",
@@ -12597,60 +12478,6 @@ EVAL_SET: list[EvalProduct] = [
         "$874.69 is Merchant Expo marketplace, open-box $392.99–$422.99 excluded). Blue UPC 887276992273"
         "is a different color (SM-X520NLBEXAR). No collision with the 128GB model (SM-X520NZAAXAR)."
         "(batch-8 verification 2026-11-21).",
-    ),
-    EvalProduct(
-        key="apple-iphone-air-256gb-space-black",
-        brand="Apple",
-        model="iPhone Air 256GB",
-        variant="Space Black",
-        category="phones",
-        identifiers={},
-        identifier_sources={
-            "UPC": "UPC pending — lead 195950621303 (BarcodesInc GTIN 0195950621303 + PayMore Thornton scan + eBay"
-            "seller table); reseller/marketplace-grade legs only, no brand/retailer spec page or distributor"
-            "table — same bar as Watch Ultra 3 / iPhone 17 Pro Max, not upgraded at add time (batch-8"
-            "verification 2026-11-21).",
-        },
-        status="pending",
-        notes="MPN MG184LL/A confirmed (Best Buy model field, SKU 6473225; Model A3260). Best Buy $799.99"
-        "(comp $1,099.99) InStock at add time — connect-later unlocked price; $699.99 is"
-        "carrier-activated, not written. Light Gold / Sky Blue $999.99 / $919.99 prices are stale (four"
-        "colors now $799.99). (batch-8 verification 2026-11-21).",
-    ),
-    EvalProduct(
-        key="google-pixel-10-pro-128gb-obsidian",
-        brand="Google",
-        model="Pixel 10 Pro 128GB",
-        variant="Obsidian",
-        category="phones",
-        identifiers={},
-        identifier_sources={},
-        status="pending",
-        notes="MPN GA09887-US confirmed (Best Buy model field, SKU 6637725). No UPC lead found anywhere. Best"
-        "Buy $999.00 InStock at add time. Google Store $749 not verified at add time"
-        "(store.google.com/config/pixel_10_pro renders no price in text fetch; 2025 Black Friday $749"
-        "ended 2025-12-03) — not written. Third-party $869.99 (Platinum Supply Group) and refurb"
-        "$442.68–$559 excluded. (batch-8 verification 2026-11-21).",
-    ),
-    EvalProduct(
-        key="oneplus-15-12gb-256gb-infinite-black",
-        brand="OnePlus",
-        model="OnePlus 15 12GB + 256GB",
-        variant="Infinite Black",
-        category="phones",
-        identifiers={},
-        identifier_sources={
-            "UPC": "UPC pending — lead 6921815630302 (Swiftronics + eBay.ie listing + ImportItAll);"
-            "reseller/marketplace-grade legs only, no brand/retailer spec page or distributor table — not"
-            "upgraded at add time (batch-8 verification 2026-11-21).",
-        },
-        status="pending",
-        notes="MPN CPH2749 (North America) confirmed (Swiftronics/myworldphone + FCC). Price row HELD at add"
-        "time: oneplus.com US store closed per 2026-07-16 announcement (after-sales only, no store, no"
-        "EXTRA100 code) — draft $799.00 code price is dead; Swiftronics $959.99 is a reseller, Amazon"
-        "signals conflict ($833 vs $1,049), Best Buy only has 512GB Sand Storm $999.99. OnePlus has said"
-        "it will not launch new phones in North America; 15 is the last North America flagship. (batch-8"
-        "verification 2026-11-21).",
     ),
     EvalProduct(
         key="samsung-s90h-65",
@@ -13274,6 +13101,345 @@ EVAL_SET: list[EvalProduct] = [
         "Target $74.99 InStock as backup row. GameStop own price $89.99/$69.99 Currently Unavailable,"
         "not a row. Different colorway from the standard Black controller"
         "(xbox-wireless-controller-black). (batch-8 verification 2026-11-21).",
+    ),
+    # --- Mac expansion + phone removal (2026-12-11, user-approved) ---
+    # User nod 2026-12-11: add all 16 Mac candidates from
+    # MAC_EXPANSION_CANDIDATES_2026-12-11.md; remove all 10 phones
+    # (US buyers mostly buy phones on carrier contract, tracking
+    # interest is low). Every row below was re-verified on a live US
+    # merchant page at add time (2026-12-11); UPCs are dual-US-source
+    # verified (second sources found at add time for the 11
+    # single-source and 2 pending candidates).
+    EvalProduct(
+        key="apple-macbook-pro-16-m5-pro-24gb-1tb-space-black",
+        brand="Apple",
+        model="MacBook Pro 16-inch (M5 Pro, 2026)",
+        variant="M5 Pro 18-core CPU/20-core GPU, 24GB/1TB, Space Black, Liquid Retina XDR (MGEA4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950714746", "MPN": "MGEA4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195950714746) + Micro Center "
+            "(Mfr Part# MGEA4LL/A, UPC 195950714746, Space Black, "
+            "24GB/1TB) + Adorama UPC Codes list agree, 2026-12-11."
+        },
+        notes="B&H $2,739.00 In Stock at add time 2026-12-11 "
+        "(Holiday Savings, was $2,999.00 list; candidate price "
+        "unchanged). Base 16-inch M5 Pro; the 14-inch M5 Pro and "
+        "16-inch M5 Max are separate rows. No M6 Pro/Max MacBook "
+        "Pro exists (Apple skipped M6 Pro/Max this cycle).",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-pro-16-m5-max-36gb-2tb-silver",
+        brand="Apple",
+        model="MacBook Pro 16-inch (M5 Max, 2026)",
+        variant="M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Silver, Liquid Retina XDR (MGE74LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950713800", "MPN": "MGE74LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195950713800) + Adorama "
+            "UPC Codes list (Silver M5 Max 18-core/32-core 36GB/2TB "
+            "Standard Display: 195950713800) agree, 2026-12-11. "
+            "MPN corroborated by EveryMac (Mac17,6, A3429)."
+        },
+        notes="B&H $4,399.00 In Stock at add time 2026-12-11 "
+        "(candidate price unchanged; list $4,399 after the June "
+        "2026 +$300 hike, launch $3,899 is stale). Base 16-inch "
+        "M5 Max; 40-core GPU tier is build-to-order, not tracked.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-pro-16-proled-m5-pro-24gb-1tb-silver",
+        brand="Apple",
+        model="MacBook Pro 16-inch with PROLED XDR Display (M5 Pro, 2026)",
+        variant="M5 Pro 18-core CPU/20-core GPU, 24GB/1TB, Silver, Standard display (MJ2W4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195951198217", "MPN": "MJ2W4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195951198217) + Adorama "
+            "UPC Codes list (Silver M5 Pro 18-core/20-core 24GB/1TB "
+            "Standard: 195951198217) + Datavision (MFR MJ2W4LL/A, "
+            "UPC 195951198217, New) agree, 2026-12-11."
+        },
+        notes="B&H $3,099.00 In Stock with Add to Cart at add time "
+        "2026-12-11 (Holiday Savings, was $3,399.00; candidate "
+        "price unchanged). Best Buy $3,249.00 (SKU 6565895) read "
+        "2026-12-10. Base 16-inch PROLED; sibling of the tracked "
+        "14-inch PROLED M5 Pro (apple-macbook-pro-14-proled-xdr, "
+        "pending). Nano-texture variant is a different SKU, excluded.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-pro-16-proled-m5-max-36gb-2tb-space-black",
+        brand="Apple",
+        model="MacBook Pro 16-inch with PROLED XDR Display (M5 Max, 2026)",
+        variant="M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Space Black, Standard display (MJ314LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195951200095", "MPN": "MJ314LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195951200095) + Adorama "
+            "UPC Codes list (Space Black M5 Max 18-core/32-core "
+            "36GB/2TB Standard: 195951200095) + Datavision (MFR "
+            "MJ314LL/A, UPC 195951200095, New) agree, 2026-12-11."
+        },
+        notes="B&H $4,799.00 In Stock with Add to Cart at add time "
+        "2026-12-11 (candidate price unchanged; matches Apple's "
+        "announced $4,799 starting price for 16-inch PROLED M5 "
+        "Max). Base 16-inch PROLED M5 Max; 40-core/48GB tier is "
+        "a step-up, not tracked.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-pro-14-m5-pro-24gb-1tb-space-black",
+        brand="Apple",
+        model="MacBook Pro 14-inch (M5 Pro, 2026)",
+        variant="M5 Pro 15-core CPU/16-core GPU, 24GB/1TB, Space Black, Liquid Retina XDR (MGDR4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950718676", "MPN": "MGDR4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195950718676) + Micro "
+            "Center (Mfr Part# MGDR4LL/A, UPC 195950718676, Space "
+            "Black, 24GB/1TB) agree, 2026-12-11; Adorama UPC Codes "
+            "table lists the same code."
+        },
+        notes="B&H $2,199.00 In Stock at add time 2026-12-11 "
+        "(Holiday Savings, was $2,499.00; candidate price "
+        "unchanged). Base 14-inch M5 Pro — fills the standard-"
+        "display hole between the tracked entry M6 14-inch and "
+        "the PROLED 14-inch.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-pro-14-m5-max-36gb-2tb-space-black",
+        brand="Apple",
+        model="MacBook Pro 14-inch (M5 Max, 2026)",
+        variant="M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Space Black, Liquid Retina XDR (MGDU4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950719611", "MPN": "MGDU4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (bare-unit UPC 195950719611; "
+            "the AppleCare+ kit code 195951183800 was not used) + "
+            "Micro Center (Mfr Part# MGDU4LL/A, UPC 195950719611, "
+            "Space Black, 36GB/2TB) agree, 2026-12-11. Silver "
+            "sibling MGDQ4LL/A is a different SKU."
+        },
+        notes="B&H $3,599.00 In Stock at add time 2026-12-11 "
+        "(Holiday Savings, was $4,099.00; candidate price "
+        "unchanged). Base 14-inch M5 Max; 40-core GPU tier is "
+        "build-to-order, not tracked.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-mac-mini-m5-pro-24gb-512gb-silver",
+        brand="Apple",
+        model="Mac mini (M5 Pro, 2026)",
+        variant="M5 Pro 15-core CPU/16-core GPU, 24GB/512GB, Silver (MHQN4LL/A)",
+        category="desktops",
+        identifiers={"UPC": "195951022253", "MPN": "MHQN4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195951022253) + A5IT "
+            "(MPN MHQN4LL/A, UPC 195951022253, M5 Pro 15-core/"
+            "16-core 24GB/512GB) agree, 2026-12-11. Adorama UPC "
+            "Codes table lists the same code (its label omits "
+            "'Pro', treated as corroboration only). MPN also "
+            "confirmed by Best Buy US (SKU 6566937) + EveryMac "
+            "(Mac17,16, A3535)."
+        },
+        notes="Best Buy $1,599.00 Sold by Best Buy, InStock at add "
+        "time 2026-12-11 (Save $100, comp. value $1,699.00; "
+        "candidate price unchanged). Base M5 Pro mini — the Pro "
+        "mini is M5 Pro, not M6 Pro; 18-core tier is "
+        "build-to-order, not tracked. Sibling of the tracked "
+        "Mac mini M6 base.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-mac-mini-m6-24gb-512gb-silver",
+        brand="Apple",
+        model="Mac mini (M6, 2026)",
+        variant="M6 12-core CPU/12-core GPU, 24GB/512GB, Silver (MHQM4LL/A)",
+        category="desktops",
+        identifiers={"UPC": "195951021867", "MPN": "MHQM4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195951021867) + Adorama "
+            "UPC Codes list (M6 12-core/12-core 24GB/512GB 2.5Gb "
+            "Ethernet: 195951021867) agree, 2026-12-11."
+        },
+        notes="B&H $1,199.00 In Stock at add time 2026-12-11 "
+        "(Holiday Savings, was $1,299.00; candidate price "
+        "unchanged). Step-up M6 mini over the tracked 16GB/256GB "
+        "base (apple-mac-mini-m6).",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-mac-studio-m5-ultra-96gb-1tb-silver",
+        brand="Apple",
+        model="Mac Studio (M5 Ultra, 2026)",
+        variant="M5 Ultra 30-core CPU/64-core GPU, 96GB/1TB, Silver (MHL74LL/A)",
+        category="desktops",
+        identifiers={"UPC": "195951078977", "MPN": "MHL74LL/A"},
+        identifier_sources={
+            "UPC": "Adorama US spec page UPC Codes list (M5 Ultra "
+            "30-core/64-core 96GB/1TB: 195951078977) + dgxtech "
+            "(Model MHL74LL/A, UPC 195951078977) agree. MPN "
+            "corroborated by Best Buy US (SKU 6566930) + EveryMac "
+            "(Mac17,15, A3546) + B&H + Abt."
+        },
+        notes="B&H $5,499.00 PreOrder ('Coming Soon') and Best Buy "
+        "$5,499.00 Sold by Best Buy (JSON-LD InStock; a 'Sold "
+        "Out' string in the extracted text could not be "
+        "attributed to the main product) at add time 2026-12-11; "
+        "candidate price unchanged. Base M5 Ultra Studio, "
+        "sibling of the tracked M5 Max Studio; 36-core/80-core "
+        "tier is build-to-order, not tracked. Mac Pro was "
+        "discontinued 2026-03-26 with no successor.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-imac-m6-24-12core-256gb-blue",
+        brand="Apple",
+        model="iMac 24-inch (M6, 2026)",
+        variant="M6 12-core CPU/12-core GPU, 16GB/256GB, Blue (MH1H4LL/A)",
+        category="desktops",
+        identifiers={"UPC": "195950844160", "MPN": "MH1H4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195950844160, Blue "
+            "12-core 16GB/256GB) + Datavision (MFR MH1H4LL/A, UPC "
+            "195950844160, New) + A5IT (MPN MH1H4LL/A, UPC "
+            "195950844160) agree, 2026-12-11."
+        },
+        notes="B&H $1,699.00 In Stock with Add to Cart at add time "
+        "2026-12-11 (candidate price unchanged). 12-core step-up "
+        "from the tracked 10-core Blue base (MH094LL/A). Other "
+        "colours are different SKUs, not tracked.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-imac-m6-24-12core-512gb-blue",
+        brand="Apple",
+        model="iMac 24-inch (M6, 2026)",
+        variant="M6 12-core CPU/12-core GPU, 16GB/512GB, Blue (MH1J4LL/A)",
+        category="desktops",
+        identifiers={"UPC": "195950844627", "MPN": "MH1J4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (UPC 195950844627) + "
+            "Datavision (MFR MH1J4LL/A, UPC 195950844627, New) + "
+            "A5IT (MPN MH1J4LL/A, UPC 195950844627) agree, "
+            "2026-12-11. MPN also confirmed by Best Buy US "
+            "(SKU 6595396) + Abt."
+        },
+        notes="Best Buy $1,899.00 Sold by Best Buy with Add to "
+        "cart and Abt $1,899.00 InStock at add time 2026-12-11 "
+        "(candidate price unchanged). 12-core/512GB Blue tier.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-air-13-m5-24gb-1tb-sky-blue",
+        brand="Apple",
+        model="MacBook Air 13-inch (M5, 2026)",
+        variant="M5 10-core CPU/10-core GPU, 24GB/1TB, Sky Blue (MDHK4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950692556", "MPN": "MDHK4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo spec page (bare-unit UPC 195950692556; "
+            "AppleCare+ kit code 195951184845 not used) + TNI "
+            "Professionals distributor listing (GTIN "
+            "0195950692556, Model MDHK4LL/A) agree. MPN also "
+            "confirmed by Best Buy US (SKU 6455388)."
+        },
+        notes="Price moved at add time 2026-12-11: Best Buy "
+        "$1,699.00 Sold by Best Buy InStock (candidate $1,499.00 "
+        "holiday price ended, +$200); B&H $1,549.00 In Stock "
+        "(was $1,799.00 list) is the lowest compliant live "
+        "price. Top 13-inch Air over the tracked 16GB/512GB base.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-air-15-m5-24gb-1tb-starlight",
+        brand="Apple",
+        model="MacBook Air 15-inch (M5, 2026)",
+        variant="M5 10-core CPU/10-core GPU, 24GB/1TB, Starlight (MDVF4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950696615", "MPN": "MDVF4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo bare-unit page (UPC 195950696615) + "
+            "Adorama UPC Codes list (Starlight 24GB/1TB: "
+            "195950696615; MFR MDVF4LL/A) agree, 2026-12-11. "
+            "AppleCare+ kit code 195951184760 not used."
+        },
+        notes="Price moved at add time 2026-12-11: Best Buy "
+        "$1,999.00 Sold by Best Buy InStock with Add to cart and "
+        "B&H $1,999.00 In Stock (candidate $1,749.00 Best Buy / "
+        "$1,799.00 B&H holiday prices ended, +$250 vs candidate). "
+        "Top 15-inch Air over the tracked 16GB/512GB base.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-neo-13-256gb-indigo",
+        brand="Apple",
+        model="MacBook Neo 13-inch (A18 Pro, 2026)",
+        variant="A18 Pro 6-core CPU/5-core GPU, 8GB/256GB, Indigo (MHFF4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950852745", "MPN": "MHFF4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo page (UPC 195950852745) + Datavision "
+            "authorized-dealer listing (MFR MHFF4LL/A, UPC "
+            "195950852745; the listing found at add time was its "
+            "open-box row, same bare-unit code) agree, 2026-12-11. "
+            "Must NOT be copied to Blush (MHFH4LL/A, different "
+            "colour, different UPC — see the tracked Blush row)."
+        },
+        notes="Price moved at add time 2026-12-11: Best Buy "
+        "$699.00 Sold by Best Buy InStock and B&H $699.00 In "
+        "Stock with Add to Cart (candidate $649.00 Black Friday "
+        "price ended, +$50; MSRP $699.00). Indigo sibling of the "
+        "tracked Blush 256GB row (pending).",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-neo-13-512gb-silver",
+        brand="Apple",
+        model="MacBook Neo 13-inch (A18 Pro, 2026)",
+        variant="A18 Pro 6-core CPU/5-core GPU, 8GB/512GB, Silver (MHFC4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195950851335", "MPN": "MHFC4LL/A"},
+        identifier_sources={
+            "UPC": "B&H Photo bare-unit page (UPC 195950851335, "
+            "512GB Silver; AppleCare+ kit code 195951182957 not "
+            "used) + Datavision (MFR MHFC4LL/A, UPC 195950851335, "
+            "New) agree, 2026-12-11. Was PENDING in the candidate "
+            "list; both sources found at add time."
+        },
+        notes="Price moved at add time 2026-12-11: Best Buy "
+        "$799.00 Sold by Best Buy InStock with Add to cart "
+        "(candidate $749.00 holiday price ended, +$50; MSRP "
+        "$799.00). B&H $799.00 Temporarily Out of Stock. 512GB "
+        "storage step-up; other 512GB colours are different "
+        "SKUs at the same list, not tracked.",
+        status="verified",
+    ),
+    EvalProduct(
+        key="apple-macbook-pro-14-proled-m5-max-36gb-2tb-silver",
+        brand="Apple",
+        model="MacBook Pro 14-inch with PROLED XDR Display (M5 Max, 2026)",
+        variant="M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Silver, Standard display (MJ2J4LL/A)",
+        category="laptops",
+        identifiers={"UPC": "195951196275", "MPN": "MJ2J4LL/A"},
+        identifier_sources={
+            "UPC": "Adorama UPC Codes list (Silver M5 Max 18-core/"
+            "32-core 36GB/2TB Standard: 195951196275; MFR "
+            "MJ2J4LL/A) + Datavision (MFR MJ2J4LL/A, UPC "
+            "195951196275, New) agree, 2026-12-11. Was PENDING in "
+            "the candidate list; both sources found at add time. "
+            "MPN corroborated by EveryMac (Mac17,11, A3375) + B&H."
+        },
+        notes="B&H $4,499.00 Special Order (expected availability "
+        "2-4 weeks) at add time 2026-12-11 (candidate price "
+        "unchanged; matches Apple's announced $4,499 starting "
+        "price for 14-inch PROLED M5 Max). Completes the PROLED "
+        "line with the tracked 14-inch PROLED M5 Pro (pending) "
+        "and the 16-inch PROLED pair above.",
+        status="verified",
     ),
 ]
 

@@ -40,9 +40,9 @@ def test_snapshot_staleness(tmp_path):
 
 
 def test_eval_set_shape():
-    assert len(EVAL_SET) == 600
+    assert len(EVAL_SET) == 606
     verified = [p for p in EVAL_SET if p.status == "verified"]
-    assert len(verified) == 256
+    assert len(verified) == 270
     assert all(p.identifiers for p in verified)
     pending = [p for p in EVAL_SET if p.status == "pending"]
     assert all(not p.identifiers for p in pending)
@@ -344,11 +344,6 @@ def test_eval_set_shape():
         "anker-soundcore-space-2-pro-jet-black",
         "beats-solo-buds-orange",
         "beats-studio-buds-plus-ivory",
-        "google-pixel-10a-128gb-obsidian",
-        "motorola-moto-g-stylus-2025-256gb-gibraltar-sea",
-        "motorola-moto-g-power-2025-128gb-leaf-green",
-        "motorola-edge-2026-128gb-martini-olive",
-        "apple-iphone-17-pro-256gb-silver",
         "hisense-m7sr-75",
         "samsung-u7900h-75",
         "samsung-s84h-65",
@@ -375,9 +370,6 @@ def test_eval_set_shape():
         "oura-ring-5-size-8-silver",
         "amazon-echo-time-graphite",
         "samsung-galaxy-tab-s10-fe-256gb-gray",
-        "apple-iphone-air-256gb-space-black",
-        "google-pixel-10-pro-128gb-obsidian",
-        "oneplus-15-12gb-256gb-infinite-black",
         "hisense-qd7-55",
         "asus-rog-strix-xg27ucgr-black",
         "lenovo-loq-essential-15arp11-83va001pus",
@@ -396,7 +388,7 @@ def test_eval_set_shape():
 
 def test_evaluate_counts_fixture_snapshot(tmp_path):
     result = evaluate(_snapshot(tmp_path))
-    assert result["models"] == 600
+    assert result["models"] == 606
     assert result["total_offers"] == 1
     # No UPC in snapshots -> everything lands in "suspected", by design.
     assert result["matched"] == 0 and result["suspected"] == 1

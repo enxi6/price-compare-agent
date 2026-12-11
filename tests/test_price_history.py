@@ -165,8 +165,8 @@ def test_real_history_matches_merged_snapshot_on_dec_10():
                 for o in points[0]["offers"]
             )
     assert hist_dec8 == snap_matched
-    assert len(hist_dec8) == 193
-    assert sum(len(v) for v in hist_dec8.values()) == 214
+    assert len(hist_dec8) == 191
+    assert sum(len(v) for v in hist_dec8.values()) == 212
     assert result["meta"]["coverage_start"] == "2026-11-07"
     assert result["meta"]["coverage_end"] == "2026-12-10"
     assert result["meta"]["days"] == 34

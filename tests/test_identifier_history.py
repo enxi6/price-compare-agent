@@ -17,7 +17,7 @@ def test_parse_catalog_source_reproduces_current_catalog():
         encoding="utf-8"
     )
     parsed = parse_catalog_source(text)
-    assert len(parsed) == len(EVAL_SET) == 600
+    assert len(parsed) == len(EVAL_SET) == 606
     for product in EVAL_SET:
         entry = parsed[product.key]
         assert entry["status"] == product.status
@@ -53,7 +53,7 @@ def test_timeline_last_entry_matches_current_catalog():
     timeline = load_timeline(str(REPO_ROOT / "data" / "identifier_history.json"))
     for product in EVAL_SET:
         status, identifiers = identifiers_as_of(
-            timeline, product.key, "2026-12-04"
+            timeline, product.key, "2026-12-11"
         )
         assert status == product.status
         assert identifiers == dict(product.identifiers)
