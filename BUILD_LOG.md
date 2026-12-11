@@ -11307,3 +11307,95 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
   2026-12-11); no assertion weakened. 66 passed.
 - Kindle pin unchanged (B0CFPL6CFY). No DECISIONS.md changes,
   no Amazon touch, no spending, no registrations, no purchases.
+
+## 173 — 2026-12-11: Daily refresh — 95 moves, 15 page-confirmed, 28 falsified, ranking unchanged (191)
+
+- First refresh on the 606-model catalog (16 Macs in, 10 phones out,
+  entry 172). Meta sweep 606/606 OK, 0 failed, run as four parallel
+  shards (sweep_shard.py in goal hidden_files) — no 180 s timeouts,
+  unlike the sequential 12-10 run. 12,116 raw listings. Final
+  snapshot 2,492 offers / 514 models (prev 2,497 / 515); 95 moves
+  (54 cuts, 41 rises; 61 over $5), 423 new / 447 disappeared quotes;
+  pairs 2,350 -> 2,326. Exclusions (final rebuild): title-mismatch
+  6,426, known-bad 181, non-us/blocked 2,366, marketplace 308,
+  prev-median-sanity 53.
+- Identified stream: 69 models, 80 offers, 5 skipped (usual four
+  plus ShopCGX Xbox Series X 1TB 404 — that identified quote is
+  gone; model still has Meta-feed rows). 0 price moves; all 79
+  surviving pairs identical.
+- New Macs: 12 of 16 gained Meta-feed suspected quotes (iMac M6
+  12-core pair, mini M5 Pro + M6 24GB, Studio M5 Ultra, Air 15 M5,
+  Neo pair, Pro 14 M5 Pro, PROLED 14 M5 Max, PROLED 16 M5 Max,
+  plus iMac 10-core already present); 4 still zero quotes (Pro 16
+  M5 Max Silver, PROLED 16 M5 Pro, Air 13/15 24GB/1TB top tiers).
+  No identified quotes for any new Mac yet, so verified ranking
+  unchanged: 191 models, 212 matched. Site snapshot: 606 models,
+  2,694 offers, 535 models with offers.
+- Title/URL triage before the browser batch (+10 KNOWN_BAD):
+  Highohay U4025QW REFURB; Crutchfield Marshall Monitor III Black
+  URL vs pinned Cream; Cabela's tactix Solar vs pinned AMOLED;
+  B&H G515 Linear 920_012536 vs pinned Tactile; Skullcandy
+  Crusher 720 vs Evo; Best Buy Inspire 3 Morning Glow; Thelemonprint
+  MagGo Slim; Lensabl Ray-Ban Transitions; Nothing CMF Headphone
+  Pro; Walmart Era 100 Sl.
+- Browser verification batch (32 rows live browser 11:13–11:22 AM
+  PST + 4 Walmart rows via connector, ZIP 95829): 13 + 2 CONFIRMED,
+  16 + 2 FALSIFIED (+18 KNOWN_BAD, second rebuild), 3 UNVERIFIED.
+  Confirmed cuts: Arc Ultra Crutchfield $849, Bose Soundbar 600
+  Best Buy $599.95, ZenWiFi BT10 2-pack ASUS $579.99, Quest 3S
+  256GB B&H $404, WF-1000XM5 P.C. Richard $248, AeroFit 2 Velotric
+  $129.99, K2 HE Special Keychron $139.99, PULSE Explore Best Buy
+  $119.99, Echo Show 8 Best Buy $99.99, SoloCast 2 Walmart $49.47,
+  tactix 8 Bass Pro $1,049.98. Confirmed rises: ThinkPad E16 B&H
+  $1,249 (holiday price ended), Astro A50 Gen 5 Ultimateears
+  $299.99, MDR-MV1 Vintage King $419.99, Huntsman V3 Pro Walmart
+  $249.99. Falsified highlights: B&H Mac Studio $2,799 is 36GB/1TB
+  (Z1U4000E5), not pinned 36GB/512GB — the feed's $5,299 -> $2,799
+  "move" was a config swap, and the surviving B&H row is $5,899;
+  JBL Bar 500 Best Buy live $422.99; Boombox 4 Scheels live
+  $549.95; Echo Show 8 P.C. Richard live $99.99 (feed reversed);
+  EAH-AZ100 Macy's sold by Panasonic; MagGo $209.98 bundle kit;
+  HSTN $479 Transitions Grey; Corsair staging storefront
+  (stage-checkout.corsair.com); Target Anker dock + WH-CH520
+  marketplace; Walmart Inspire 3 POD TECH + INZONE Buds Video &
+  Audio Center marketplace. Unverified: Authentics 200 Urban
+  Outfitters (DataDome), Kindle Paperwhite Target $129.99
+  (press-and-hold), Instinct 3 Summit Racing (blank). Other 40
+  moves over $5 not page-checked, feed-reported.
+- Lowest-price analysis (final snapshot): 102 models changed lowest
+  price. Lost all Meta quotes (excl. 8 removed phones): V30i,
+  MacBook Pro 14 PROLED XDR (pre-existing model), K70 Pro TKL,
+  Fenix 8 pair, Venu 4, Vibe Flex 2, Idea Tab, Headphone (1) Pro,
+  OpenRun, PS5 Pro (NFM $899.99 + Macy's rows both gone from feed).
+  Gained: 12 new Macs (above), Air 15 M5, Watch SE3 40mm, ZenWiFi
+  BT10 1-pack, ThinkPad T14 Gen 6, Surface Laptop 15, Galaxy Book5
+  360, Tab S10 FE, PS5 1TB.
+- Rotation: Logitech patrol (live browser 10:59–11:12 AM PST), all
+  42 models, no blocks. 21 price changes vs 2026-12-04: G915 X
+  $159.99, G915 X TKL $139.99, G515 Tactile back in stock $89.99
+  (daily deal ends tonight), MX Mechanical $149.99, MX Master 4
+  $99.99, Superlight 2 / DEX $129.99, Anywhere 3S $69.99, POP Keys
+  $79.99, Superlight 2c $119.99, K950 $69.99, MX Vertical $74.99;
+  rises Yeti GX $169.99, Astro A50 Gen 5 $299.99, PRO X3 $249.99,
+  PRO X 2 $229.99, SUPERSTRIKE $179.99, G502 X wired back in stock
+  $49.99; G733 back in stock $79.96. K380 still not found; G435
+  still OOS; Zone Vibe 125 stock still not stated. Next patrol:
+  small brands. MX Master 4 retailer hunt stays PAUSED. M6 UPC
+  resolved 2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 11 (35 days, 5,548 points, 192
+  models). Dec 11 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). Three history tests re-pinned to
+  Dec 11. Tests 66 passed.
+- Watch items: PS5 Pro zero Meta rows today (Macy's UPC decision
+  still awaits user nod); Kindle Target $129.99 unverified behind
+  bot check (pin unchanged B0CFPL6CFY); Mac Studio B&H surviving
+  row $5,899 unchecked; Authentics 200 Urban Outfitters $379.95
+  unverified; new Macs suspected-only until identified collection
+  reaches them; Macy's Xbox Series X $966.99 still unchecked;
+  NFM Studio Display two-SKU confusion; Bose Lifestyle Ultra
+  standing; Switch 2 carrying cases no rows; Walmart IdeaPad
+  $1,779.99 unchecked; Logitech K380 possibly retired; G502 X
+  PLUS HERO 44K vs pinned 25K.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

@@ -71,6 +71,52 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-11: 95 price moves (54 cuts, 41 rises; 61
+  over $5), 423 new quotes, 447 disappeared; snapshot 2,492 offers,
+  514 models with quotes (prev 2,497 / 515). First refresh on the
+  606-model catalog (16 Macs added, 10 phones removed earlier the
+  same day): the Meta sweep ran 606/606 OK in four parallel shards,
+  0 failed, 12,116 raw listings. Identified stream: 69 models, 80
+  offers, 5 skipped (the usual four plus ShopCGX Xbox Series X 404 —
+  that identified quote is gone), 0 price moves. 12 of the 16 new
+  Macs gained Meta-feed (suspected) quotes; none has an identified
+  quote yet, so the verified ranking is unchanged (191 models, 212
+  matched offers). Page-confirmed cuts: Sonos Arc Ultra Crutchfield
+  $1,099.00 → $849.00, Bose Smart Soundbar 600 Best Buy $786.99 →
+  $599.95, ASUS ZenWiFi BT10 2-pack ASUS $689.99 → $579.99, Meta
+  Quest 3S 256GB B&H $449.99 → $404.00, Sony WF-1000XM5 P.C. Richard
+  $329.95 → $248.00, Soundcore AeroFit 2 Velotric $259.98 → $129.99,
+  Keychron K2 HE Special Keychron $199.99 → $139.99, Sony PULSE
+  Explore Best Buy $159.99 → $119.99, Amazon Echo Show 8 Best Buy
+  $181.99 → $99.99, HyperX SoloCast 2 Walmart $70.39 → $49.47
+  (Walmart.com direct), Garmin tactix 8 AMOLED 47mm Bass Pro
+  $1,149.98 → $1,049.98. Page-confirmed rises: Lenovo
+  ThinkPad E16 Gen 3 B&H $1,152.95 → $1,249.00 (holiday price
+  ended), Logitech Astro A50 Gen 5 Ultimateears $230.89 → $299.99,
+  Sony MDR-MV1 Vintage King $369.99 → $419.99, Razer Huntsman V3
+  Pro Walmart $209.99 → $249.99 (Walmart.com direct). Falsified
+  (+28 KNOWN_BAD across title/URL triage, the 32-row browser batch
+  and 4 Walmart connector checks): B&H Mac Studio $2,799 is the
+  36GB/1TB config, not pinned 36GB/512GB; Best Buy JBL Bar 500
+  live $422.99, not $199.99; Scheels Boombox 4 live $549.95, not
+  $429.95; P.C. Richard Echo Show 8 live $99.99 (feed reversed the
+  move); Macy's EAH-AZ100 sold by Panasonic; Anker MagGo $209.98
+  is a 10K+25K bundle; Sunglassworld HSTN $479 is Transitions
+  Grey (pinned Black/Clear $399); stage-checkout.corsair.com is a
+  staging storefront; Target Anker dock and WH-CH520 are
+  marketplace rows; Walmart Inspire 3 (POD TECH) and INZONE Buds
+  (Video & Audio Center) are marketplace rows. Three rows
+  unverified (Urban Outfitters DataDome CAPTCHA, Target Kindle
+  Paperwhite press-and-hold, Summit Racing blank page); blocks
+  not worked around. Logitech patrol (42 models): 21 price
+  changes vs 2026-12-04 — G915 X $259.99 → $159.99, G915 X TKL
+  $229.99 → $139.99, G515 Tactile back in stock at $89.99 (daily
+  deal), MX Master 4 $119.99 → $99.99; G Yeti GX $89.99 → $169.99
+  and Astro A50 Gen 5 $229.99 → $299.99 (sales ended); K380 still
+  not found, G435 still out of stock. Price history: 35 days,
+  5,548 points, 192 models; Dec 11 reconstruction equals the
+  merged snapshot exactly (191 models, 212 offers). Tests 66
+  passed.
 - Daily refresh 2026-12-10: 94 price moves (59 cuts, 35 rises; 66
   over $5), 359 new quotes, 396 disappeared; snapshot 2,497 offers,
   515 models with quotes (prev 2,543 / 515). The Meta sweep ran
