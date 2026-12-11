@@ -11261,3 +11261,49 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 172 — 2026-12-11: Mac expansion (16 added) + all phones removed (10), user-approved
+
+- User nod 2026-12-11 00:26 PT: all 16 Mac candidates from
+  MAC_EXPANSION_CANDIDATES_2026-12-11.md added, all 10 phones
+  removed. Catalog 600 → 606; verified 256 → 270; pending
+  344 → 336. Commit 217437ba (catalog + test count pins), then
+  identifier_history regenerated (631 models incl. retired,
+  73 catalog commits), site snapshot + site rebuilt.
+- Add-time live re-verification (2026-12-11 ~00:27 PT, read-only,
+  seller-direct US pages only, no Amazon): 12 of 16 at candidate
+  price and In Stock (B&H / Best Buy); Studio M5 Ultra $5,499
+  B&H PreOrder (Best Buy $5,499 Sold by Best Buy, JSON-LD
+  InStock, unattributed 'Sold Out' string noted); PROLED 14
+  M5 Max $4,499 B&H Special Order 2-4 weeks. Four holiday
+  prices had ended and notes record live prices instead: Air 13
+  24GB/1TB Best Buy $1,499 → $1,699 (lowest live B&H $1,549);
+  Air 15 24GB/1TB $1,749 → $1,999 (Best Buy and B&H); Neo
+  Indigo $649 → $699; Neo Silver 512GB $749 → $799.
+- Identifiers: all 16 UPCs dual-US-source verified. The 11
+  single-source candidates gained second sources at add time
+  (Micro Center, Adorama UPC Codes, Datavision, A5IT); the 2
+  pending candidates resolved (Neo 512GB Silver UPC
+  195950851335 B&H + Datavision; PROLED 14 M5 Max UPC
+  195951196275 Adorama + Datavision). Neo Indigo second source
+  is Datavision's authorized-dealer listing of the same bare
+  UPC (open-box row; caveat recorded in identifier_sources).
+  No identifiers invented or copied across colour/storage/
+  region/bundle; AppleCare+ kit codes excluded throughout.
+- Phones removed: Pixel 10a, Moto G Stylus/Power 2025, Edge
+  2026, iPhone 17 Pro / 17 Pro Max / Air, Galaxy Z Flip8, Pixel
+  10 Pro, OnePlus 15 (8 pending, 2 verified). Site snapshot
+  meta after rebuild: 606 models, 270 verified / 336 pending,
+  2,665 offers, 212 matched, 191 verified-ranking models
+  (193 → 191, matched 214 → 212). New Macs have no identified
+  quotes in the snapshot streams yet, so none is ranked until
+  collection reaches them. Price history follows the current
+  catalog: retired phone rows drop out (194 → 192 history
+  models, 5,395 → 5,357 points, still 34 days). Identifier
+  history keeps the retired phone timelines (631 models).
+- Tests: count pins updated to the new catalog truth (606/270/
+  336, pending set minus 8 phones, Dec 10 history 191/212,
+  history pages 192/5,357/802, identifier timeline as-of
+  2026-12-11); no assertion weakened. 66 passed.
+- Kindle pin unchanged (B0CFPL6CFY). No DECISIONS.md changes,
+  no Amazon touch, no spending, no registrations, no purchases.

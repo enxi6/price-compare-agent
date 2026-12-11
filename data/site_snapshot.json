@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T21:41:06.129167+00:00",
+    "generated_at": "2026-12-11T08:28:59.634383+00:00",
     "snapshot_date": "2026-12-10",
     "source_files": 80,
     "identified_source_files": 38,
-    "models": 600,
-    "verified_identifiers": 256,
-    "pending_identifiers": 344,
-    "total_offers": 2698,
-    "matched_offers": 214,
-    "suspected_offers": 2484,
-    "verified_ranking_models": 193,
-    "models_with_offers": 538,
+    "models": 606,
+    "verified_identifiers": 270,
+    "pending_identifiers": 336,
+    "total_offers": 2665,
+    "matched_offers": 212,
+    "suspected_offers": 2453,
+    "verified_ranking_models": 191,
+    "models_with_offers": 529,
     "note": "Latest snapshot per model (by collected_at) from the Meta Catalog stream, unioned with identifier-bearing quotes (Shopify public product JSON and browser-verified retailer spec pages). An offer enters the verified ranking only when its identifier matches the catalog's verified identifier for that exact variant; everything else is title-matched (suspected). Prices are as of their snapshot date; anything older than 24h needs re-check."
   },
   "models": [
@@ -39784,263 +39784,6 @@
       "identified_collected_at": null
     },
     {
-      "key": "google-pixel-10a-128gb-obsidian",
-      "brand": "Google",
-      "model": "Pixel 10a",
-      "variant": "Obsidian 128GB",
-      "category": "phones",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [
-        {
-          "merchant": "Moneysavingpro",
-          "price": 199.99,
-          "title": "Google Pixel 10a 128GB — Total Wireless on Verizon",
-          "url": "https://www.moneysavingpro.com/cellphones/google-pixel-10a/?utm_adgroup=total_wireless",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Totalwireless",
-          "price": 449.99,
-          "title": "Google Pixel 10a Obsidian 128GB",
-          "url": "https://www.totalwireless.com/buy/phones/google-pixel-10a-prepaid",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "T-Mobile",
-          "price": 499.99,
-          "title": "Pixel 10a - Obsidian - 128GB",
-          "url": "https://www.t-mobile.com/cell-phone/google-pixel-10a",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Victra",
-          "price": 532.0,
-          "title": "Google Pixel 10a 128GB - Obsidian",
-          "url": "https://victra.com/product/google-pixel-10a/",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Walmart",
-          "price": 854.95,
-          "title": "Google Pixel 10a - Unlocked Android Phone Gemini Live Fog - 128 Gb (2026)",
-          "url": "https://www.walmart.com/ip/20049401761",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
-      "key": "motorola-moto-g-stylus-2025-256gb-gibraltar-sea",
-      "brand": "Motorola",
-      "model": "moto g stylus 2025",
-      "variant": "PANTONE Gibraltar Sea 256GB",
-      "category": "phones",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [
-        {
-          "merchant": "Motorola",
-          "price": 249.99,
-          "title": "moto g stylus - 2025",
-          "url": "https://www.motorola.com/us/en/p/phones/moto-g/g-stylus-gen-5/pmipmhl40me?pn=PB6V0014US",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Walmart",
-          "price": 399.0,
-          "title": "Motorola Moto G Stylus - 2025 | Unlocked | Made For Us 8/256gb | 50mp Camera | Pantone Surf The Web",
-          "url": "https://www.walmart.com/ip/18409351847",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
-      "key": "motorola-moto-g-power-2025-128gb-leaf-green",
-      "brand": "Motorola",
-      "model": "moto g power 2025",
-      "variant": "Leaf Green 128GB",
-      "category": "phones",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [
-        {
-          "merchant": "Motorola",
-          "price": 199.99,
-          "title": "moto g power - 2025",
-          "url": "https://www.motorola.com/us/en/p/phones/moto-g/moto-g-power-2025/pmipmhi39mv?pn=PB640002US",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Walmart",
-          "price": 259.99,
-          "title": "Motorola Moto G Power - 2025 | Unlocked | Made For Us 8/128gb | 50mp Camera - Leaf Green",
-          "url": "https://www.walmart.com/ip/18147650332",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Tecisoft",
-          "price": 284.36,
-          "title": "Motorola moto g power 2025 Unlocked Smartphone",
-          "url": "https://www.tecisoft.com/products/motorola-moto-g-power-2025-pb640006us?variant=43195963179083",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
-      "key": "motorola-edge-2026-128gb-martini-olive",
-      "brand": "Motorola",
-      "model": "edge 2026",
-      "variant": "PANTONE Martini Olive 128GB",
-      "category": "phones",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [
-        {
-          "merchant": "Motorola",
-          "price": 599.99,
-          "title": "motorola edge - 2026",
-          "url": "https://www.motorola.com/us/en/p/phones/motorola-edge/edge-2026/pmipmjr44mu?pn=PBC70002US",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
-      "key": "apple-iphone-17-pro-256gb-silver",
-      "brand": "Apple",
-      "model": "iPhone 17 Pro",
-      "variant": "Silver 256GB",
-      "category": "phones",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [
-        {
-          "merchant": "Apple",
-          "price": 1099.0,
-          "title": "iPhone 17 Pro 256GB Silver",
-          "url": "https://www.apple.com/us/shop/go/product/MG7K4LL/A?cppart=UNLOCKED",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Abt",
-          "price": 1099.99,
-          "title": "Apple iPhone 17 Pro 256GB in Silver - MG7K4LL/A & 6084F",
-          "url": "https://www.abt.com/Apple-iPhone-17-Pro-256GB-in-Silver-MG7K4LLA6084F/p/231157.html",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Wingalpha",
-          "price": 1249.99,
-          "title": "iPhone 17 Pro",
-          "url": "https://www.wingalpha.com/shop/iphone-17-pro/new",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
       "key": "apple-airtag-2nd-gen-4-pack-white",
       "brand": "Apple",
       "model": "AirTag 2nd Gen 4-Pack",
@@ -42602,338 +42345,11 @@
       "identified_collected_at": "2026-11-07T11:32:16.629832+00:00"
     },
     {
-      "key": "apple-iphone-17-pro-max-256gb-cosmic-orange",
-      "brand": "Apple",
-      "model": "iPhone 17 Pro Max 256GB",
-      "variant": "Cosmic Orange",
-      "category": "phones",
-      "status": "verified",
-      "identifiers": {
-        "UPC": "195950638004",
-        "MPN": "MFXH4LL/A"
-      },
-      "offers": [
-        {
-          "merchant": "Best Buy",
-          "price": 1099.99,
-          "title": "Apple iPhone 17 Pro Max 256GB Unlocked - Cosmic Orange",
-          "url": "https://www.bestbuy.com/product/apple-iphone-17-pro-max-256gb-unlocked-cosmic-orange/JJGCQLQZZX/sku/6473213",
-          "collected_at": "2026-11-22T01:01:49Z",
-          "identifier": "195950638004",
-          "identifier_kind": "UPC",
-          "source_tier": 4,
-          "source": "bestbuy.com product page (live browser verified 2026-11-21 16:50-17:01 PT; $1,099.99 Black Friday, Save $100, was $1,199.99, connect-later unlocked price; Add to Cart clickable; free same-day pickup; free next-day delivery; Sold by Best Buy; UPC 195950638004 / MPN MFXH4LL/A; $999.99 carrier-activated price not used; open-box rows excluded; Cosmic Orange only; added on user approval 2026-11-21)",
-          "in_stock": true,
-          "suspected": false
-        },
-        {
-          "merchant": "Itsworthmore",
-          "price": 979.0,
-          "title": "iPhone 17 Pro Max 256GB Cosmic Orange (GSM Unlocked)",
-          "url": "https://buy.itsworthmore.com/products/iphone-17-pro-max-256gb-gsm-unlocked-cosmic-orange?variant=44424629780615",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Best Buy",
-          "price": 1149.99,
-          "title": "Apple - iPhone 17 Pro Max 256GB (Unlocked) - Cosmic Orange",
-          "url": "https://www.bestbuy.com/product/apple-iphone-17-pro-max-256gb-unlocked-cosmic-orange/JJGCQLQZZX/sku/6473213?fs=tpugpx",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Apple",
-          "price": 1199.0,
-          "title": "iPhone 17 Pro Max 256GB Cosmic Orange",
-          "url": "https://www.apple.com/us/shop/go/product/MFXH4LL/A?cppart=UNLOCKED",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Abt",
-          "price": 1199.99,
-          "title": "Apple iPhone 17 Pro Max 256GB in Cosmic Orange - MFXH4LL/A & 6094F",
-          "url": "https://www.abt.com/Apple-iPhone-17-Pro-Max-256GB-in-Cosmic-Orange-MFXH4LLA6094F/p/231237.html",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Victra",
-          "price": 1220.0,
-          "title": "Apple iPhone 17 Pro Max 256GB - Cosmic Orange",
-          "url": "https://victra.com/product/apple-iphone-17-pro-max/",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "CDW",
-          "price": 1437.99,
-          "title": "Apple iphone 17 pro max- 256gb - cosmic orange",
-          "url": "https://www.cdw.com/product/apple-iphone-17-pro-max-256gb-cosmic-orange/8504643",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": "eval_snapshots_identified_hand_2026-11-07.json",
-      "identified_collected_at": "2026-11-07T11:32:16.629832+00:00"
-    },
-    {
-      "key": "samsung-galaxy-z-flip8-256gb-graphite",
-      "brand": "Samsung",
-      "model": "Galaxy Z Flip8 256GB",
-      "variant": "Graphite",
-      "category": "phones",
-      "status": "verified",
-      "identifiers": {
-        "UPC": "0198957311260",
-        "MPN": "SM-F776UZKAXAA"
-      },
-      "offers": [
-        {
-          "merchant": "Best Buy",
-          "price": 999.99,
-          "title": "Samsung Galaxy Z Flip8 256GB Unlocked - Graphite",
-          "url": "https://www.bestbuy.com/product/samsung-galaxy-z-flip8-256gb-unlocked-graphite/JJGRF3TF7P/sku/6681665",
-          "collected_at": "2026-11-22T00:56:53Z",
-          "identifier": "0198957311260",
-          "identifier_kind": "UPC",
-          "source_tier": 4,
-          "source": "bestbuy.com product page (live browser verified 2026-11-21 16:37-16:49 PT; $999.99, was $1,199.99, connect-later unlocked price; Add to Cart clickable; Sold by Best Buy; UPC 0198957311260 / MPN SM-F776UZKAXAA; added on user approval 2026-11-21)",
-          "in_stock": true,
-          "suspected": false
-        },
-        {
-          "merchant": "NFM",
-          "price": 1129.99,
-          "title": "Samsung Galaxy Z Flip8 256GB in Graphite",
-          "url": "https://www.nfm.com/samsung-galaxy-z-flip8-256gb-in-graphite-70387600/70387600.html",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Tecisoft",
-          "price": 1176.17,
-          "title": "Samsung Galaxy Z Flip8 256GB Unlocked Graphite",
-          "url": "https://www.tecisoft.com/products/samsung-galaxy-z-flip8-256gb-unlocked-graphite?variant=43220378124363",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Abt",
-          "price": 1199.99,
-          "title": "Samsung Galaxy Z Flip8 256GB Cell Phone in Graphite (AT&T)",
-          "url": "https://www.abt.com/Samsung-Galaxy-Z-Flip8-256GB-Cell-Phone-in-Graphite-AT-T-SMF776UZKAATT6313F/p/247126.html",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Best Buy",
-          "price": 1199.99,
-          "title": "Samsung - Galaxy Z Flip8 256GB - Graphite (Verizon)",
-          "url": "https://www.bestbuy.com/product/samsung-galaxy-z-flip8-256gb-graphite-verizon/JJGRF3TTVF/sku/6684836?fs=tpufkg",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Best Buy",
-          "price": 1239.59,
-          "title": "Samsung - Galaxy Z Flip8 256GB (Unlocked) - Graphite",
-          "url": "https://www.bestbuy.com/product/samsung-galaxy-z-flip8-256gb-unlocked-graphite/JJGRF3TF7P/sku/12944810?fs=tpuiws",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": "eval_snapshots_identified_hand_2026-11-07.json",
-      "identified_collected_at": "2026-11-07T11:32:16.629832+00:00"
-    },
-    {
       "key": "samsung-galaxy-tab-s10-fe-256gb-gray",
       "brand": "Samsung",
       "model": "Galaxy Tab S10 FE 256GB",
       "variant": "Gray",
       "category": "tablets",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
-      "key": "apple-iphone-air-256gb-space-black",
-      "brand": "Apple",
-      "model": "iPhone Air 256GB",
-      "variant": "Space Black",
-      "category": "phones",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [
-        {
-          "merchant": "Best Buy",
-          "price": 999.99,
-          "title": "Apple - iPhone Air 256GB (Unlocked) - Space Black",
-          "url": "https://www.bestbuy.com/product/apple-iphone-air-256gb-unlocked-space-black/JJGCQLRKC2/sku/6473225?fs=tpuj3p",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Apple",
-          "price": 1099.0,
-          "title": "iPhone Air 256GB Space Black",
-          "url": "https://www.apple.com/us/shop/go/product/MG184LL/A?cppart=UNLOCKED",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "NFM",
-          "price": 1099.0,
-          "title": "Apple iPhone Air 256GB - Space Black",
-          "url": "https://www.nfm.com/apple-iphone-air-256gb---space-black-69034486/69034486.html?pview=PDP&srule=undefined",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "Abt",
-          "price": 1099.99,
-          "title": "Apple iPhone Air 256GB in Space Black (AT&T)",
-          "url": "https://www.abt.com/Apple-iPhone-Air-256GB-in-Space-Black-AT-T-MG184LLA6072F/p/230953.html",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        },
-        {
-          "merchant": "CDW",
-          "price": 1317.99,
-          "title": "Apple iphone air - 256gb - space black",
-          "url": "https://www.cdw.com/product/apple-iphone-air-256gb-space-black/8504962",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
-      "key": "google-pixel-10-pro-128gb-obsidian",
-      "brand": "Google",
-      "model": "Pixel 10 Pro 128GB",
-      "variant": "Obsidian",
-      "category": "phones",
-      "status": "pending",
-      "identifiers": {},
-      "offers": [
-        {
-          "merchant": "Victra",
-          "price": 1009.99,
-          "title": "Google Pixel 10 Pro 128GB - Obsidian",
-          "url": "https://victra.com/product/google-pixel-10-pro/",
-          "collected_at": "2026-12-10T21:40:27.633640+00:00",
-          "identifier": null,
-          "identifier_kind": null,
-          "source_tier": null,
-          "source": "meta-catalog",
-          "in_stock": true,
-          "suspected": true
-        }
-      ],
-      "source_file": "eval_snapshots_2026-12-10.json",
-      "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
-      "identified_source_file": null,
-      "identified_collected_at": null
-    },
-    {
-      "key": "oneplus-15-12gb-256gb-infinite-black",
-      "brand": "OnePlus",
-      "model": "OnePlus 15 12GB + 256GB",
-      "variant": "Infinite Black",
-      "category": "phones",
       "status": "pending",
       "identifiers": {},
       "offers": [],
@@ -44786,6 +44202,278 @@
       "source_collected_at": "2026-12-10T21:40:27.633640+00:00",
       "identified_source_file": "eval_snapshots_identified_hand_2026-11-07.json",
       "identified_collected_at": "2026-11-07T11:32:16.629832+00:00"
+    },
+    {
+      "key": "apple-macbook-pro-16-m5-pro-24gb-1tb-space-black",
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch (M5 Pro, 2026)",
+      "variant": "M5 Pro 18-core CPU/20-core GPU, 24GB/1TB, Space Black, Liquid Retina XDR (MGEA4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950714746",
+        "MPN": "MGEA4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-pro-16-m5-max-36gb-2tb-silver",
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch (M5 Max, 2026)",
+      "variant": "M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Silver, Liquid Retina XDR (MGE74LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950713800",
+        "MPN": "MGE74LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-pro-16-proled-m5-pro-24gb-1tb-silver",
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch with PROLED XDR Display (M5 Pro, 2026)",
+      "variant": "M5 Pro 18-core CPU/20-core GPU, 24GB/1TB, Silver, Standard display (MJ2W4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195951198217",
+        "MPN": "MJ2W4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-pro-16-proled-m5-max-36gb-2tb-space-black",
+      "brand": "Apple",
+      "model": "MacBook Pro 16-inch with PROLED XDR Display (M5 Max, 2026)",
+      "variant": "M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Space Black, Standard display (MJ314LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195951200095",
+        "MPN": "MJ314LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-pro-14-m5-pro-24gb-1tb-space-black",
+      "brand": "Apple",
+      "model": "MacBook Pro 14-inch (M5 Pro, 2026)",
+      "variant": "M5 Pro 15-core CPU/16-core GPU, 24GB/1TB, Space Black, Liquid Retina XDR (MGDR4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950718676",
+        "MPN": "MGDR4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-pro-14-m5-max-36gb-2tb-space-black",
+      "brand": "Apple",
+      "model": "MacBook Pro 14-inch (M5 Max, 2026)",
+      "variant": "M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Space Black, Liquid Retina XDR (MGDU4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950719611",
+        "MPN": "MGDU4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-mac-mini-m5-pro-24gb-512gb-silver",
+      "brand": "Apple",
+      "model": "Mac mini (M5 Pro, 2026)",
+      "variant": "M5 Pro 15-core CPU/16-core GPU, 24GB/512GB, Silver (MHQN4LL/A)",
+      "category": "desktops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195951022253",
+        "MPN": "MHQN4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-mac-mini-m6-24gb-512gb-silver",
+      "brand": "Apple",
+      "model": "Mac mini (M6, 2026)",
+      "variant": "M6 12-core CPU/12-core GPU, 24GB/512GB, Silver (MHQM4LL/A)",
+      "category": "desktops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195951021867",
+        "MPN": "MHQM4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-mac-studio-m5-ultra-96gb-1tb-silver",
+      "brand": "Apple",
+      "model": "Mac Studio (M5 Ultra, 2026)",
+      "variant": "M5 Ultra 30-core CPU/64-core GPU, 96GB/1TB, Silver (MHL74LL/A)",
+      "category": "desktops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195951078977",
+        "MPN": "MHL74LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-imac-m6-24-12core-256gb-blue",
+      "brand": "Apple",
+      "model": "iMac 24-inch (M6, 2026)",
+      "variant": "M6 12-core CPU/12-core GPU, 16GB/256GB, Blue (MH1H4LL/A)",
+      "category": "desktops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950844160",
+        "MPN": "MH1H4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-imac-m6-24-12core-512gb-blue",
+      "brand": "Apple",
+      "model": "iMac 24-inch (M6, 2026)",
+      "variant": "M6 12-core CPU/12-core GPU, 16GB/512GB, Blue (MH1J4LL/A)",
+      "category": "desktops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950844627",
+        "MPN": "MH1J4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-air-13-m5-24gb-1tb-sky-blue",
+      "brand": "Apple",
+      "model": "MacBook Air 13-inch (M5, 2026)",
+      "variant": "M5 10-core CPU/10-core GPU, 24GB/1TB, Sky Blue (MDHK4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950692556",
+        "MPN": "MDHK4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-air-15-m5-24gb-1tb-starlight",
+      "brand": "Apple",
+      "model": "MacBook Air 15-inch (M5, 2026)",
+      "variant": "M5 10-core CPU/10-core GPU, 24GB/1TB, Starlight (MDVF4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950696615",
+        "MPN": "MDVF4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-neo-13-256gb-indigo",
+      "brand": "Apple",
+      "model": "MacBook Neo 13-inch (A18 Pro, 2026)",
+      "variant": "A18 Pro 6-core CPU/5-core GPU, 8GB/256GB, Indigo (MHFF4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950852745",
+        "MPN": "MHFF4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-neo-13-512gb-silver",
+      "brand": "Apple",
+      "model": "MacBook Neo 13-inch (A18 Pro, 2026)",
+      "variant": "A18 Pro 6-core CPU/5-core GPU, 8GB/512GB, Silver (MHFC4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195950851335",
+        "MPN": "MHFC4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
+    },
+    {
+      "key": "apple-macbook-pro-14-proled-m5-max-36gb-2tb-silver",
+      "brand": "Apple",
+      "model": "MacBook Pro 14-inch with PROLED XDR Display (M5 Max, 2026)",
+      "variant": "M5 Max 18-core CPU/32-core GPU, 36GB/2TB, Silver, Standard display (MJ2J4LL/A)",
+      "category": "laptops",
+      "status": "verified",
+      "identifiers": {
+        "UPC": "195951196275",
+        "MPN": "MJ2J4LL/A"
+      },
+      "offers": [],
+      "source_file": null,
+      "source_collected_at": null,
+      "identified_source_file": null,
+      "identified_collected_at": null
     }
   ]
 }

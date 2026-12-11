@@ -224,9 +224,9 @@ def test_site_build_renders_history_pages(tmp_path):
     result = build_site(
         str(tmp_path / "site_snapshot.json"), str(tmp_path / "site")
     )
-    assert result["history_models"] == 194
-    assert result["history_points"] == 5395  # 34 days; advance on refresh
-    assert result["pages"] == 603 + 1 + 194  # + index + models
+    assert result["history_models"] == 192  # 194 - 2 ranked phones removed 2026-12-11
+    assert result["history_points"] == 5357  # 34 days; advance on refresh
+    assert result["pages"] == 609 + 1 + 192  # 606 models + 3 + history index + history models
     history_index = (tmp_path / "site" / "history.html").read_text(
         encoding="utf-8"
     )

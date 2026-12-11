@@ -11,6 +11,21 @@ releases; breaking changes are called out in the release notes.
 
 ### Added
 
+- Mac expansion, 16 models (2026-12-11, user-approved): MacBook
+  Pro 16/14 M5 Pro + M5 Max (Liquid Retina XDR), PROLED 16-inch
+  pair + 14-inch M5 Max, Mac mini M5 Pro + M6 24GB/512GB, Mac
+  Studio M5 Ultra, iMac 24 M6 12-core 256GB/512GB Blue, MacBook
+  Air 13/15 24GB/1TB top tiers, MacBook Neo Indigo 256GB + Silver
+  512GB. All 16 re-verified on live US merchant pages at add time
+  and every UPC dual-US-source verified (second sources found at
+  add time for the 11 single-source and 2 pending candidates; Neo
+  512GB UPC 195950851335 and PROLED 14 M5 Max UPC 195951196275
+  were pending in the candidate list). Four holiday prices had
+  ended by add time (Air 13 Best Buy $1,499 → $1,699, lowest live
+  B&H $1,549; Air 15 → $1,999; Neo Indigo $649 → $699; Neo Silver
+  $749 → $799) — catalog notes record the live prices. Catalog
+  600 → 606, verified 256 → 270, pending 344 → 336. New Macs
+  enter the verified ranking as identified quotes are collected.
 - Price history page (DECISIONS 069, built 2026-12-02): daily
   lowest verified price per model since 2026-11-07 (25 days,
   194 models, 3,656 points), as `site/history.html` plus one
@@ -31,6 +46,17 @@ releases; breaking changes are called out in the release notes.
   live price $10 higher at add time), Sony WH-CH720N Focus
   Camera $99.99 (was $178.00). Matched offers 211 → 214;
   ranking stays 194 (all three models already ranked).
+
+### Removed
+
+- All 10 phones (2026-12-11, user-approved): iPhone 17 Pro / 17
+  Pro Max / Air, Pixel 10 Pro / 10a, Moto G Power / G Stylus 2025,
+  Motorola Edge 2026, OnePlus 15, Galaxy Z Flip8. US buyers mostly
+  buy phones on carrier contract, so tracking interest is low.
+  Verified ranking 193 → 191, matched offers 214 → 212 (only the
+  Pro Max and Z Flip8 had verified quotes); price history drops
+  the retired phone rows with the catalog (194 → 192 history
+  models, 5,395 → 5,357 points).
 
 ### Fixed
 

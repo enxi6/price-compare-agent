@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T21:52:43.454055+00:00",
+    "generated_at": "2026-12-11T08:28:58.659386+00:00",
     "source": "git log price_agent/catalog.py",
-    "commits": 72,
-    "models": 615
+    "commits": 73,
+    "models": 631
   },
   "models": {
     "sony-wh1000xm5-black": [
@@ -5167,6 +5167,166 @@
         "identifiers": {
           "UPC": "196388601059",
           "MPN": "EP2-42276"
+        }
+      }
+    ],
+    "apple-macbook-pro-16-m5-pro-24gb-1tb-space-black": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950714746",
+          "MPN": "MGEA4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-16-m5-max-36gb-2tb-silver": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950713800",
+          "MPN": "MGE74LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-16-proled-m5-pro-24gb-1tb-silver": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951198217",
+          "MPN": "MJ2W4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-16-proled-m5-max-36gb-2tb-space-black": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951200095",
+          "MPN": "MJ314LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-14-m5-pro-24gb-1tb-space-black": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950718676",
+          "MPN": "MGDR4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-14-m5-max-36gb-2tb-space-black": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950719611",
+          "MPN": "MGDU4LL/A"
+        }
+      }
+    ],
+    "apple-mac-mini-m5-pro-24gb-512gb-silver": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951022253",
+          "MPN": "MHQN4LL/A"
+        }
+      }
+    ],
+    "apple-mac-mini-m6-24gb-512gb-silver": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951021867",
+          "MPN": "MHQM4LL/A"
+        }
+      }
+    ],
+    "apple-mac-studio-m5-ultra-96gb-1tb-silver": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951078977",
+          "MPN": "MHL74LL/A"
+        }
+      }
+    ],
+    "apple-imac-m6-24-12core-256gb-blue": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950844160",
+          "MPN": "MH1H4LL/A"
+        }
+      }
+    ],
+    "apple-imac-m6-24-12core-512gb-blue": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950844627",
+          "MPN": "MH1J4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-air-13-m5-24gb-1tb-sky-blue": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950692556",
+          "MPN": "MDHK4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-air-15-m5-24gb-1tb-starlight": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950696615",
+          "MPN": "MDVF4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-neo-13-256gb-indigo": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950852745",
+          "MPN": "MHFF4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-neo-13-512gb-silver": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195950851335",
+          "MPN": "MHFC4LL/A"
+        }
+      }
+    ],
+    "apple-macbook-pro-14-proled-m5-max-36gb-2tb-silver": [
+      {
+        "date": "2026-12-11",
+        "status": "verified",
+        "identifiers": {
+          "UPC": "195951196275",
+          "MPN": "MJ2J4LL/A"
         }
       }
     ]
