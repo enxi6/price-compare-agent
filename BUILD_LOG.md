@@ -11399,3 +11399,92 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 174 — 2026-12-12: Daily refresh — 45 moves, 27 page-confirmed, 28 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,114 raw
+  listings. Final snapshot (after verification rebuild) 2,465
+  offers / 518 models (prev 2,492 / 514); 45 moves (20 cuts, 25
+  rises; 30 over $5), 482 new / 487 disappeared quotes; pairs
+  2,326 -> 2,321. Exclusions (final rebuild): title-mismatch 6,429,
+  known-bad 178, non-us/blocked 2,431, marketplace 287,
+  prev-median-sanity 50.
+- Identified stream: 69 models, 80 offers, 5 skipped (usual set
+  incl. ShopCGX Xbox 404). 2 price moves: Samsung Buds4 Datavision
+  $179.99 -> $129.00, Buds4 Pro $249.99 -> $199.99. Verified
+  ranking unchanged: 191 models, 212 matched. Site snapshot: 606
+  models, 2,663 offers, 537 models with offers. Note: first
+  identified run hit the worker's 600 s timeout and was relaunched
+  without one; completed normally.
+- Title triage (+2 KNOWN_BAD): Bass Pro tactix 8 Solar (AMOLED
+  pinned); Best Buy S90H 65 bundle with 6-year protection plan.
+- Browser verification batch (44 rows, 11:04–11:16 AM PST) + 10
+  Walmart rows via connector (ZIP 95829): 26 + 1 CONFIRMED, 17 + 9
+  FALSIFIED (+26 KNOWN_BAD, second rebuild), 1 UNVERIFIED.
+  Confirmed cuts: ZenWiFi BT8 2-pack ASUS $449.99, ULT Tower 9
+  Electronic Express $698, HERO13 Gomacstar $429.99, Scope II 96
+  Best Buy $125, Tour Pro 3 Scheels $229.95, G915 X Lenovo/Best Buy
+  $159.99, G515 Lenovo $89.99, ThinkPad E16 B&H $1,152.95, WHOOP
+  5.0 Peak Best Buy $203, MX Keys Mini Lenovo $79.99, K950 Best Buy
+  $69.99, WH-1000XM4C NFM $177, Magic Trackpad MelroseMac $129.
+  Confirmed rises: PROLED 16 M5 Max Best Buy $4,799 (yesterday's
+  $539 was feed noise), Bose Lifestyle Ultra Best Buy $2,346, Tour
+  One M3 Best Buy $399, Tab S10 Lite Best Buy $399.99, PULSE
+  Explore Best Buy $159.99 (sale ended), Echo Hub Best Buy
+  $179.99, Viper V3 Pro Electronic Express $159.99 / NFM $129.99,
+  PartyBox 130 Crutchfield $349.95, Anker Prime 20K Patapata
+  $364.49, Joy-Con 2 grip Walmart $39.88 (Walmart.com). Falsified
+  highlights: B&H Mac Studio $3,299 is 36GB/2TB (config swap
+  again); CDW T14 Gen 5 call-for-price; Macy's T16 sold by
+  Velztorm; Dick's Forerunner 965 live $449.99; Scheels Oura $499
+  is Stealth; Scheels Charge 6 Black live $139.95; Oakley SI
+  login-only; Grivet Forerunner 165 Mist Grey; Crutchfield
+  WF-1000XM6 live $248; Best Buy HERO LIT sold by Abe's; Macy's
+  Huntsman TKL sold by TRG Warehouse; ASUS Harpe II Ace White;
+  Staples G309 live $54.99 OOS; B&H Magic Keyboard Black Keys;
+  Electronic Express PULSE Explore live $149.99; Lenovo MX Anywhere
+  3S Black; Macy's MDR-MV1 unavailable; Walmart Xbox X/S, Tune
+  770NC, DeathAdder, G733, G335, G502 HERO all marketplace;
+  Walmart Huntsman row is Tenkeyless, Crusher ANC 2 is All Love.
+  Unverified: Odyssey G9 G91F Target $899.99 (press-and-hold; page
+  text hints Beach Camera marketplace).
+- Lowest-price analysis (final snapshot): 102 models changed lowest
+  price. Lost all Meta quotes: MacBook Pro 14 M5 Pro, Watch SE3
+  40mm, HP Victus 15, HyperX Alloy Origins 60, HyperX Cloud Alpha,
+  ThinkPad T14 Gen 6, PRO X 2, Switch 2 carrying case, Galaxy Book5
+  360. Gained: Alienware AW2725D, Air 15 M5 24GB/1TB, Pro 14 M5
+  Max, PROLED 16 M5 Pro, Dell G16, Fenix 8 47mm, Venu 4, Vibe Flex
+  2, Idea Tab, Surface Pro 12, Cobra Pro, Shokz OpenRun, PS5 Pro
+  (back in feed).
+- Rotation: small-brands patrol (subagent, page fetches, ~11:05 AM
+  PST). Changed vs 2026-12-07: Shokz OpenRun Grey $129.95 ->
+  $89.95 (sale back); Harman Kardon Onyx Studio 9 $299.95 OOS ->
+  $284.95 in stock; Hisense M7 75" Best Buy $499.99 -> $529.99;
+  GoPro HERO13 $429.99 unchanged, stock just-flipped. Unchanged:
+  OpenFit 2 SE Costco $149.99 OOS, Beats Solo Buds $69.99, Studio
+  Buds+ $169.99, Oura Silver $399, Onyx Studio 8 $99.99, OnePlus 15
+  still no US store page. Not freshly verifiable: Marshall Monitor
+  III Cream, TCL Q6CH Costco, Insta360 Ace Pro 2 bundle. List-only
+  candidates: GoPro MAX2 $299.99 sale, Beats 360 $349.99,
+  Powerbeats Fit $199.99, OnePlus 15R (no US price). Next patrol:
+  Apple. MX Master 4 retailer hunt stays PAUSED. M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 12 (36 days, 5,739 points, 192
+  models). Dec 12 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). Three history tests re-pinned to
+  Dec 12. Tests 66 passed. Eval: 606 models, 270 verified, 518
+  with quotes, 2,465 suspected.
+- Watch items: PS5 Pro back in Meta feed (Macy's UPC decision still
+  awaits user nod); Odyssey G9 Target $899.99 unverified, likely
+  Beach Camera marketplace; Kindle Target $129.99 still unverified
+  behind bot check (pin unchanged B0CFPL6CFY); Mac Studio B&H
+  config swaps continue ($2,799 1TB, $3,299 2TB — pinned 512GB row
+  still not seen at B&H); Authentics 200 Urban Outfitters $379.95
+  unverified; new Macs suspected-only until identified collection
+  reaches them; Macy's Xbox Series X $966.99 still unchecked; NFM
+  Studio Display two-SKU confusion; Bose Lifestyle Ultra standing;
+  Logitech K380 possibly retired; G502 X PLUS HERO 44K vs pinned
+  25K; Marshall Monitor III Cream price needs live-browser check.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

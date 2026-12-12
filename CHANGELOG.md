@@ -71,6 +71,45 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-12: 45 price moves (20 cuts, 25 rises; 30
+  over $5) after verification rebuild, 482 new quotes, 487
+  disappeared; snapshot 2,465 offers, 518 models with quotes (prev
+  2,492 / 514). Meta sweep 606/606 OK in four parallel shards, 0
+  failed, 12,114 raw listings. Identified stream: 69 models, 80
+  offers, 5 skipped, 2 price moves (Samsung Buds4 Datavision
+  $179.99 → $129.00, Buds4 Pro $249.99 → $199.99); verified ranking
+  unchanged (191 models, 212 matched). Page-confirmed cuts: ASUS
+  ZenWiFi BT8 2-pack ASUS $599.99 → $449.99, Sony ULT Tower 9
+  Electronic Express $899.99 → $698.00, GoPro HERO13 Black Gomacstar
+  $649.99 → $429.99, ASUS ROG Strix Scope II 96 Best Buy $271.60 →
+  $125.00, JBL Tour Pro 3 Scheels $329.95 → $229.95, Logitech G915 X
+  Tactile Lenovo/Best Buy $259.99 → $159.99, Logitech G515 Tactile
+  Lenovo $159.99 → $89.99, Lenovo ThinkPad E16 Gen 3 B&H $1,249.00 →
+  $1,152.95, WHOOP 5.0 Peak Best Buy $239.00 → $203.00.
+  Page-confirmed rises: MacBook Pro 16 PROLED M5 Max Best Buy
+  $4,799.00 (yesterday's $539 feed row was noise), Bose Lifestyle
+  Ultra Best Buy $1,698.00 → $2,346.00, JBL Tour One M3 Best Buy
+  $179.95 → $399.00, Galaxy Tab S10 Lite Best Buy $299.99 → $399.99,
+  PULSE Explore Best Buy $119.99 → $159.99 (sale ended), Echo Hub
+  Best Buy $149.99 → $179.99. Falsified (+28 KNOWN_BAD across title
+  triage, the 44-row browser batch and 10 Walmart connector checks):
+  B&H Mac Studio $3,299 is 36GB/2TB, not pinned 36GB/512GB; CDW
+  ThinkPad T14 Gen 5 is call-for-price; Macy's ThinkPad T16 Gen 4
+  sold by Velztorm; Dick's Forerunner 965 live $449.99 ($599.99 is
+  struck list); Scheels Oura $499 is Stealth (Silver $399); Scheels
+  Charge 6 Black live $139.95; Oakley SI login-only pricing; Best
+  Buy HERO LIT sold by Abe's Electronics; ASUS Harpe II Ace page is
+  White; Lenovo MX Anywhere 3S is Black, not Graphite; Walmart
+  Xbox Series X / Series S / Tune 770NC / DeathAdder / G733 / G335 /
+  G502 HERO all marketplace. One row unverified (Target Odyssey G9
+  press-and-hold; page text hints Beach Camera marketplace); block
+  not worked around. Small-brands patrol: Shokz OpenRun Grey back
+  on sale $129.95 → $89.95, Harman Kardon Onyx Studio 9 back in
+  stock $284.95, Hisense M7 75" Best Buy $499.99 → $529.99; Marshall
+  Monitor III Cream, TCL Q6CH and Insta360 Ace Pro 2 bundle not
+  freshly verifiable. Price history: 36 days, 5,739 points, 192
+  models; Dec 12 reconstruction equals the merged snapshot exactly
+  (191 models, 212 offers). Tests 66 passed.
 - Daily refresh 2026-12-11: 95 price moves (54 cuts, 41 rises; 61
   over $5), 423 new quotes, 447 disappeared; snapshot 2,492 offers,
   514 models with quotes (prev 2,497 / 515). First refresh on the
