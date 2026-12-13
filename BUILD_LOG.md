@@ -11488,3 +11488,93 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 175 — 2026-12-13: Daily refresh — 47 moves, 21 page-confirmed, 37 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,108 raw
+  listings. Final snapshot (after verification rebuild) 2,424
+  offers / 505 models (prev 2,465 / 518); 47 moves (21 cuts, 26
+  rises; 32 over $5), 334 new / 374 disappeared quotes; pairs
+  2,321 -> 2,281. Exclusions (final rebuild): title-mismatch 6,355,
+  known-bad 205, non-us/blocked 2,519, marketplace 313,
+  prev-median-sanity 51.
+- Identified stream: 69 models, 80 offers, 5 skipped (usual set
+  incl. ShopCGX Xbox 404). 4 price moves: HyperX Cloud III S
+  Wireless $179.99 -> $129.99, Alloy Rise 75 $99.99 -> $169.99,
+  QuadCast 2 S $119.00 -> $149.99, Samsung Buds4 Datavision
+  $129.00 -> $129.99. Verified ranking unchanged: 191 models, 212
+  matched. Site snapshot: 606 models, 2,629 offers, 526 models
+  with offers.
+- Browser verification batch (54 rows, ~11:04 AM PST) + 9 Walmart
+  rows via connector (ZIP 95829): 21 CONFIRMED, 37 FALSIFIED (+37
+  KNOWN_BAD, second rebuild), 5 UNVERIFIED; Walmart 0 confirmed.
+  Confirmed cuts: Arc Ultra Sonos $849, Harpe II Ace ASUS $114.99,
+  PRO X2 Superstrike BrandsMart $129.99, Viper V3 Pro NFM $99,
+  BlackWidow V4 X BrandsMart $99.99, Cloud II HyperX $59.99,
+  SoloCast 2 HyperX/HP $49.99, 35W adapter Adorama $69. Confirmed
+  rises: Cloud Alpha Wireless HyperX $199.99, Cloud Alpha 2 HyperX
+  $299.99, Alloy Rise 75 HyperX $169.99, QuadCast 2 S HyperX/HP
+  $149.99, VG27AQ3A Beach Camera/BuyDig $289.99, Bar 1300XMK2
+  Walt's $1,349.95, FRAME 4000D B&H $119.99, Kraken V4 Best Buy
+  $179.99, Lift Logitech $79.99, Magic Keyboard numeric Best Buy
+  $179.99. Falsified highlights: B&H Mac Studio Ultra $2,299 is M5
+  Max 36GB/512GB (config swap again); Best Buy Bose Lifestyle
+  Ultra $1,798 sold by Adorama; HP OmniBook page 14-hy0017nr not
+  pinned hz0788dx; Cabela's tactix 8 Applied Ballistics; Best Buy
+  HERO13 $749.99 lens bundle; Bose SoundLink Max Citrus variant;
+  Urban Outfitters Authentics 200 OOS; Scheels Edge 850 live
+  $499.99; B&H ThinkPad E16 wrong config; ASUS RT-BE58U OOS; Best
+  Buy Stealth Pro II PS version; HP Cloud Alpha 2 MPN mismatch;
+  HyperX QuadCast Frost variant; Road Runner Forerunner 165 live
+  $199.99; B&H Technics AZ100 live $147.99; Soundcore Sleep A30
+  sold out/no Black; Best Buy HP 920 + Cloud II sold by HP Inc;
+  Staples G309 OOS; Scheels Skyler Chalky Grey; HyperX Cloud III
+  Black-Lavender wired URL; Anker MagGo sold out; Haste 2 White
+  variant; MelroseMac Trackpad Lightning slug; HSN AirPods 4 ANC
+  bundle; Solaris Japan non-US. Walmart all marketplace/variant:
+  Xbox X PrimeGear Digital, Oura Stealth Size 9, HP 960/920 HP
+  storefront, Cloud Alpha 2 CFG Broker, DJI Creator combo, Lift
+  Classy Outfit, Approach S72 OOS, Magic Keyboard Datavision.
+  Unverified: Stealth Pro II Turtlebeach, Viper V3 Pro + BlackShark
+  V3 Electronic Express, HERO LIT Samy's, HP 710 (429).
+- Lowest-price analysis (final snapshot): 87 models changed lowest
+  price. Lost all Meta quotes: Alienware AW2725D, iPad mini A20,
+  Air 15 M5 24GB/1TB, Pro 14 M5 Max, PROLED 16 M5 Pro, ProArt
+  PA279CRV, Gladius IV Ace, Dell G16, Fenix 8/9, HP 920/960, Omen
+  Transcend 14, Cloud III + Cloud III Black-Red, Vibe Flex 2, G915
+  X, Surface Laptop 13, Huntsman V3 Pro TKL, Wolverine V3 TE,
+  Galaxy Ring 9. Gained: PROLED 14 XDR, K70 Pro TKL, Fenix 8 Solar
+  Sapphire, Victus 15, Alloy Origins 60, Keychron K10 Max, PRO X 2
+  Lightspeed, Galaxy Book5 360.
+- Rotation: Apple patrol (subagent, page fetches, 10:53-10:58 AM
+  PST). All 57 Apple models checked; no price/stock change vs
+  2026-12-08; same 3 delisted (iPad mini A17 Pro, AirPods 4 ANC,
+  Watch Ultra 3); Dec 12 snapshot iPad mini A17 Pro Apple row $599
+  is stale feed data; all 16 new Macs live at list on apple.com;
+  12 zero-offer models in stock on apple.com (feed gap); Magic
+  Keyboard Touch ID MXCK3LL/A still 404 (live MJLY4LL/A $149),
+  HomePod 2 variant MPN MQJ73LL/A now search-redirects (live
+  MDEW4LL/A $349). List-only candidates: AirPods 5 Wireless
+  Charging $149, Vision Pro $3,699, Magic Keyboard iPad Pro 11
+  $299. Next patrol: Sony. MX Master 4 retailer hunt stays PAUSED.
+  M6 UPC resolved 2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 13 (37 days, 5,930 points, 192
+  models). Dec 13 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). Three history tests re-pinned to
+  Dec 13. Tests 66 passed. Eval: 606 models, 270 verified, 505
+  with quotes, 2,424 suspected.
+- Watch items: PS5 Pro Macy's UPC decision still awaits user nod;
+  Odyssey G9 Target $899.99 unverified; Kindle Target $129.99
+  still unverified behind bot check (pin unchanged B0CFPL6CFY);
+  Mac Studio B&H config swaps continue (Ultra row now also
+  swapped); iPad mini A17 Pro stale Apple row in feed; Magic
+  Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check (catalog untouched); new Macs suspected-only until
+  identified collection reaches them; Macy's Xbox Series X $966.99
+  still unchecked; NFM Studio Display two-SKU confusion; Bose
+  Lifestyle Ultra standing; Logitech K380 possibly retired; G502
+  X PLUS HERO 44K vs pinned 25K; Marshall Monitor III Cream price
+  needs live-browser check.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

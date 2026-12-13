@@ -71,6 +71,45 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-13: 47 price moves (21 cuts, 26 rises; 32
+  over $5) after verification rebuild, 334 new quotes, 374
+  disappeared; snapshot 2,424 offers, 505 models with quotes (prev
+  2,465 / 518). Meta sweep 606/606 OK in four parallel shards, 0
+  failed, 12,108 raw listings. Identified stream: 69 models, 80
+  offers, 5 skipped, 4 price moves (HyperX Cloud III S Wireless
+  $179.99 → $129.99, Alloy Rise 75 $99.99 → $169.99, QuadCast 2 S
+  $119.00 → $149.99, Samsung Buds4 Datavision $129.00 → $129.99);
+  verified ranking unchanged (191 models, 212 matched).
+  Page-confirmed cuts: Sonos Arc Ultra Sonos $1,099.00 → $849.00,
+  ASUS ROG Harpe II Ace ASUS $169.99 → $114.99, Logitech PRO X2
+  Superstrike BrandsMart $179.99 → $129.99, Razer Viper V3 Pro NFM
+  $129.99 → $99.00, Razer BlackWidow V4 X BrandsMart $129.99 →
+  $99.99, HyperX Cloud II HyperX $79.99 → $59.99, HyperX SoloCast
+  2 HyperX/HP $59.99 → $49.99. Page-confirmed rises: HyperX Cloud
+  Alpha Wireless $108.99 → $199.99, Cloud Alpha 2 $229.90 →
+  $299.99, Alloy Rise 75 $99.99 → $169.99, QuadCast 2 S $119.00 →
+  $149.99, ASUS VG27AQ3A Beach Camera/BuyDig $254.99 → $289.99,
+  JBL Bar 1300XMK2 Walt's $1,299.90 → $1,349.95. Falsified (+37
+  KNOWN_BAD across the 54-row browser batch and 9 Walmart connector
+  checks; Walmart 0 confirmed): B&H Mac Studio Ultra $2,299 is M5
+  Max 36GB/512GB (config swap); Best Buy Bose Lifestyle Ultra
+  $1,798 sold by Adorama; HP OmniBook page is 14-hy0017nr, not
+  pinned hz0788dx; Best Buy HERO13 $749.99 is a lens bundle;
+  Scheels Edge 850 live $499.99 ($599.99 struck list); B&H Technics
+  AZ100 live $147.99; Best Buy Stealth Pro II is the PlayStation
+  version; Walmart Xbox Series X / DJI Pocket 3 / Lift / Magic
+  Keyboard all marketplace, Oura $499 is Stealth Size 9. Five rows
+  unverified (fetch carried no price/stock; one HP 429); blocks not
+  worked around. Apple patrol: all 57 Apple models checked on
+  apple.com, no price or stock change vs 2026-12-08; same 3
+  delisted (iPad mini A17 Pro — Dec 12 snapshot Apple row $599 is
+  stale — AirPods 4 ANC, Watch Ultra 3); all 16 new Macs live at
+  list; Magic Keyboard Touch ID MPN flag stands (MXCK3LL/A 404,
+  live MJLY4LL/A $149); list-only candidates AirPods 5 Wireless
+  Charging $149, Vision Pro $3,699, Magic Keyboard iPad Pro 11
+  $299. Price history: 37 days, 5,930 points, 192 models; Dec 13
+  reconstruction equals the merged snapshot exactly (191 models,
+  212 offers). Tests 66 passed.
 - Daily refresh 2026-12-12: 45 price moves (20 cuts, 25 rises; 30
   over $5) after verification rebuild, 482 new quotes, 487
   disappeared; snapshot 2,465 offers, 518 models with quotes (prev
