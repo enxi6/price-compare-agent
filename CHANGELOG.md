@@ -71,6 +71,32 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-14: 82 price moves after verification
+  rebuild (pre-verification 114 moves, 76 cuts / 38 rises, 96 over
+  $5), 380 new quotes, 415 disappeared; snapshot 2,380 offers, 512
+  models with quotes (prev 2,424 / 505). Meta sweep 606/606 OK in
+  four parallel shards, 0 failed, 12,109 raw listings. Identified
+  stream: 69 models, 80 offers, 5 skipped, 4 price moves, all cuts
+  (Bose SoundLink Flex 2 Beach Camera $149 → $119, SoundLink Plus
+  $219 → $199, Galaxy Watch Ultra2 Datavision $699.99 → $679.99,
+  LinkBuds Clip Datavision $198 → $159); verified ranking unchanged
+  (191 models, 212 matched). Page-confirmed (32 of 96 rows over
+  $5): Odyssey G9 G91F B&H $999.99 → $649.99, Samsung HW-Q600F
+  Lowes $699.99 → $400, Sony ULT FIELD 7 Focus Camera $498 → $348,
+  Echo Show 8 Target $199.99 → $99.99, Logitech Yeti GX $169.99 →
+  $89.99, Sony LinkBuds Clip $198 → $148 and ULT WEAR $148 → $128
+  (Sony holiday sale, patrol-corroborated), Mac mini M5 Pro B&H
+  $1,549 → $1,799, DualSense Edge Best Buy $169.99 → $199.99.
+  Falsified (+38 KNOWN_BAD; 26 unverified incl. Sony 403s and
+  Sam's Club bot wall): B&H Mac Studio M5 Max $5,299 is 64GB/4TB
+  config swap, B&H Mac mini M6 $999 is 16GB/256GB, Bose Soundbar
+  600 Best Buy $798 bundle sold by Adorama, Stealth Pro II Target
+  is PC variant, G515 Target sold by antonline, Era 100 Sonos is
+  Era 100 SL, DualSense Walmart is Cosmic Red, Xbox Series X
+  Walmart is PrimeGear Digital edition. Sony patrol: 35/55 fresh
+  evidence, 3 confirmed drops (ULT WEAR, WH-1000XM4C $178,
+  LinkBuds Clip), 20 unverified, list-only candidates noted, none
+  added. Price history 38 days / 6,121 points; tests 66 passed.
 - Daily refresh 2026-12-13: 47 price moves (21 cuts, 26 rises; 32
   over $5) after verification rebuild, 334 new quotes, 374
   disappeared; snapshot 2,424 offers, 505 models with quotes (prev

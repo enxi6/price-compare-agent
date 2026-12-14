@@ -11578,3 +11578,79 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 176 — 2026-12-14: Daily refresh — 82 moves, 32 page-confirmed, 38 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,109 raw
+  listings. Final snapshot (after verification rebuild) 2,380
+  offers / 512 models (prev 2,424 / 505); 82 moves, 380 new / 415
+  disappeared quotes; pairs 2,281 -> 2,246. Exclusions (final
+  rebuild): title-mismatch 6,389, known-bad 237, non-us/blocked
+  2,464, marketplace 329, prev-median-sanity 54. Pre-verification
+  diff was 114 moves (76 cuts, 38 rises; 96 over $5).
+- Identified stream: 69 models, 80 offers, 5 skipped (usual set
+  incl. ShopCGX Xbox 404). 4 price moves, all cuts: Bose SoundLink
+  Flex 2 Beach Camera $149 -> $119, SoundLink Plus Beach Camera
+  $219 -> $199, Galaxy Watch Ultra2 Datavision $699.99 -> $679.99,
+  LinkBuds Clip Datavision $198 -> $159. Verified ranking
+  unchanged: 191 models, 212 matched. Site snapshot: 606 models,
+  2,581 offers, 528 models with offers.
+- Browser verification batch (96 rows over $5, four parallel
+  subagents, Walmart rows via connector): 32 CONFIRMED, 38
+  FALSIFIED (+38 KNOWN_BAD, rebuild), 26 UNVERIFIED (incl. 5
+  browser.open 429s not retried, Sony Electronics 403s, Sam's Club
+  bot wall). Confirmed cuts incl. Odyssey G9 G91F B&H $649.99,
+  HW-Q600F Lowes $400, ULT FIELD 7 Focus $348, Echo Show 8 Target
+  $99.99, Yeti GX Logitech $89.99, KBD-H75 Focus $218, K65 Pro
+  Mini Best Buy $79.99, A50 Gen 5 Logitech $229.99, LinkBuds Clip
+  Sony $148 (patrol-corroborated), ULT WEAR $128 (Beach Camera +
+  Best Buy). Confirmed rises incl. Odyssey G73SH Walt's $1,099.99,
+  Mac mini M5 Pro B&H $1,799 (exact config), ULT FIELD 7 RC Willey
+  $499.99, DualSense Edge Best Buy $199.99 (PS Direct $169 deal
+  ended 12-14 11:59 AM PT). Falsified highlights: B&H Mac Studio
+  M5 Max $5,299 is 64GB/4TB config swap; B&H Mac mini M6 $999 is
+  16GB/256GB; Bose Soundbar 600 Best Buy $798 bundle sold by
+  Adorama; HP OmniBook Best Buy Mica Silver sold by HP Inc;
+  Surface Laptop NFM live $2,199.99 unavailable; Stealth Pro II
+  Target PC variant / GameStop OOS; G515 Target sold by antonline;
+  Beats Buds+ Target Transparent; ASUS Azoth X White / Delta II
+  Black / Harpe II Ace live $89.99; Quest 3s Nycmbeshop sold out;
+  JBL Walt's bundle $1,449.90; Yeti GX Best Buy Yeticaster bundle;
+  Era 100 Sonos is Era 100 SL; WF-C710N Macy's sold by Beach
+  Camera; DualSense Walmart Cosmic Red; Elite Series 2 CDW Core /
+  Walmart third-party; Xbox X Walmart PrimeGear Digital; A50 X
+  Abt live $399.99; Keychron Q1 HE White/Lime; Tab S10 FE CDW
+  AT&T 5G; Anker Space 2 Pro marketplace both stores; 140W
+  Primetechsupport Amazon affiliate link.
+- Lowest-price analysis (final snapshot): 114 models changed
+  lowest price; 8 lost all Meta quotes, 15 gained.
+- Rotation: Sony patrol (subagent, page fetches). Coverage 35/55
+  with fresh evidence, 20 unverified (Sony Electronics stale
+  cache / 403, PS Direct per-item stock not extractable). 3
+  confirmed drops vs 2026-12-09 (Sony holiday sale): ULT WEAR
+  $148 -> $128, WH-1000XM4C $198 -> $178, LinkBuds Clip $198 ->
+  $148. BRAVIA Theatre Bar 9 Sony-direct re-sale unconfirmed
+  (retailers $1,398.99-1,399.99). List-only candidates: WH-CH730N
+  $98, BRAVIA Theater Bar 5 $249.99, Theater System 6 $549.99,
+  ULT TOWER 9AC $548, INZONE M10S II/M9 II/H6 Air, 1000X THE
+  COLLEXION $649.99, DualSense Sterling Silver $79 / 007 LE $84.
+  Next patrol: Nintendo. MX Master 4 retailer hunt stays PAUSED.
+  M6 UPC resolved 2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 14 (38 days, 6,121 points, 192
+  models). Dec 14 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). Three history tests re-pinned to
+  Dec 14. Tests 66 passed. Eval: 606 models, 270 verified, 512
+  with quotes, 2,380 suspected.
+- Watch items: surfaced next-lowest feed rows unverified (Victus
+  Walmart $1,497, Mac mini M6 24GB B&H $1,199, Xbox Series S
+  Macy's $1,141.99, Studio Display Sam's Club $2,299 bot-walled);
+  PS5 Pro Macy's UPC decision still awaits user nod; Odyssey G9
+  Target $899.99 unverified; Kindle Target $129.99 still
+  unverified behind bot check (pin unchanged B0CFPL6CFY); Mac
+  Studio B&H config swaps continue; Magic Keyboard Touch ID +
+  HomePod 2 MPN flags await identifier re-check (catalog
+  untouched); new Macs suspected-only until identified collection
+  reaches them.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
