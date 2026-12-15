@@ -11654,3 +11654,77 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 177 — 2026-12-15: Daily refresh — 55 moves, 20 page-confirmed, 33 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,117 raw
+  listings. Final snapshot (after verification rebuild) 2,373
+  offers / 515 models (prev 2,380 / 512); 55 moves (36 cuts, 19
+  rises), 379 new / 385 disappeared quotes; pairs 2,246 -> 2,240.
+  Exclusions (final rebuild): title-mismatch 6,323, known-bad 263,
+  non-us/blocked 2,556, marketplace 306, prev-median-sanity 51.
+  Pre-verification diff was 83 moves (53 cuts, 30 rises; 66 over
+  $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (BrandsMart
+  Switch 2 + WH-1000XM5 JSON newly 404, joining the usual set).
+  First collection hit the 550 s worker timeout with no file;
+  relaunched clean and completed. 3 price moves: HyperX QuadCast
+  2 S $149.99 -> $119.00, Sony INZONE H5 Datavision $118 -> $128,
+  HyperX Cloud III S Wireless $129.99 -> $129.49. Verified ranking
+  unchanged: 191 models, 212 matched. Site snapshot: 606 models,
+  2,570 offers, 535 models with offers.
+- Browser verification batch (66 rows over $5, three parallel
+  subagents, Walmart rows via connector): 20 CONFIRMED, 33
+  FALSIFIED (+26 KNOWN_BAD + Boolchand host block, rebuild), 13
+  UNVERIFIED (Sam's Club bot wall, fetch 429s not retried, pages
+  with no extractable price). Title/URL triage of new quotes added
+  19 more KNOWN_BAD (wrong color/model, bundles, accessories,
+  restricted/non-US channels). Boolchand proven Sint Maarten
+  (boolchand.com, +1 721): host-blocked, removing all 17 of its
+  snapshot rows. Confirmed cuts incl. Arc Ultra Audioadvice $849,
+  ROG Strix XG27ACDMS ASUS $449.99 (OutOfStock), Studio Display
+  2026 B&H $1,499, Yeti GX B&H $89.99, A50 Gen 5 B&H $229.99,
+  G502 X Plus B&H $119.99, QuadCast 2 S $119, G305 B&H $29.99,
+  Viper V3 HyperSpeed Best Buy $42.99. Confirmed rises incl.
+  Surface Pro 12 P.C. Richard $1,049 (OutOfStock), Xbox Series X
+  J&L Game $1,499.99, DualSense Edge GameStop $199.99. Falsified
+  highlights: B&H Mac Studio Ultra $3,299 M5 Max 36GB/2TB config
+  swap; B&H Mac mini 24GB $779 is 16GB/256GB; B&H HERO13 $749.99
+  lens-collection kit; ThinkPad T16 Macy's $2,479 is 32GB config;
+  Home Depot S90H page $1,597.99; Scheels Edge 840 $449.99 is
+  strikethrough; Best Buy Joy-Con 2 grip is NEXT-brand; Macy's
+  Authentics 300 / LinkBuds Clip third-party; Walmart Delta II /
+  Charge 6 / Pro X3 / PS5 Pro / Victus marketplace sellers;
+  Walmart Huntsman $149.99 is TKL variant.
+- Lowest-price analysis (final snapshot): 93 models changed lowest
+  price; 10 lost all Meta quotes, 13 gained.
+- Rotation: Nintendo patrol (subagent, page fetches). Coverage
+  16/18 verified on nintendo.com US pages, 2 not found (unchanged:
+  Switch 2 carrying cases). Zero price changes vs 2026-12-10.
+  Switch OLED White/Neon, Switch Lite Turquoise, Switch Neon flip
+  In stock -> OutOfStock in JSON-LD availability; 12-10 used
+  live-browser Add-to-cart, so sell-outs are unconfirmed pending a
+  live check. No delistings. List-only candidates: Joy-Con 2 Light
+  Purple/Light Green, Plush Pouch (Kirby), Switch 2 Cable Cover,
+  Game Card Case Set of 5, Virtual Boy stand/bracket (prices
+  unverified). Next patrol: Logitech. MX Master 4 retailer hunt
+  stays PAUSED. M6 UPC resolved 2026-11-07. DualSense White UPC:
+  no new evidence.
+- Price history: rebuild added Dec 15 (39 days, 6,312 points, 192
+  models). Dec 15 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). Three history tests re-pinned to
+  Dec 15. Tests 66 passed. Eval: 606 models, 270 verified, 515
+  with quotes, 2,373 suspected.
+- Watch items: surfaced next-lowest feed rows unverified (Mac
+  Studio Ultra B&H $3,799 after $3,299 falsified, Mac mini 24GB
+  B&H $1,099, Series S Macy's $1,074.99, Studio Display Sam's Club
+  $1,599 bot-walled, Odyssey G9 NFM $649.99 no price extractable);
+  BrandsMart identified endpoints 404 (Switch 2, XM5) — pinned
+  variants may need re-pinning, catalog untouched; PS5 Pro Macy's
+  UPC decision still awaits user nod; Kindle pin unchanged
+  (B0CFPL6CFY); Magic Keyboard Touch ID + HomePod 2 MPN flags
+  await identifier re-check; new Macs suspected-only until
+  identified collection reaches them.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

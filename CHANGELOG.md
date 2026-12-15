@@ -71,6 +71,36 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-15: 55 price moves after verification
+  rebuild (pre-verification 83 moves, 53 cuts / 30 rises, 66 over
+  $5), 379 new quotes, 385 disappeared; snapshot 2,373 offers, 515
+  models with quotes (prev 2,380 / 512). Meta sweep 606/606 OK in
+  four parallel shards, 0 failed, 12,117 raw listings. Identified
+  stream: 68 models, 78 offers, 7 skipped (BrandsMart Switch 2 and
+  WH-1000XM5 product JSON now 404), 3 price moves (HyperX QuadCast
+  2 S $149.99 → $119.00, INZONE H5 Datavision $118 → $128, Cloud
+  III S Wireless $129.99 → $129.49); verified ranking unchanged
+  (191 models, 212 matched). Page-confirmed (20 of 66 rows over
+  $5): Sonos Arc Ultra Audioadvice $1,099 → $849, ASUS ROG Strix
+  XG27ACDMS $699 → $449.99, Studio Display 2026 B&H $1,599 →
+  $1,499, Yeti GX B&H $169.99 → $89.99, Astro A50 Gen 5 B&H
+  $299.99 → $229.99, G502 X Plus B&H $159.99 → $119.99, QuadCast
+  2 S HP/HyperX $149.99 → $119, DualSense Edge GameStop $169.99 →
+  $199.99, Surface Pro 12 P.C. Richard $748.81 → $1,049, Xbox
+  Series X J&L Game $1,199.99 → $1,499.99. Falsified (+26
+  KNOWN_BAD, +19 title-triage KNOWN_BAD, Boolchand host-blocked as
+  Sint Maarten non-US covering 17 rows; 13 unverified incl. Sam's
+  Club bot wall and fetch 429s not retried): B&H Mac Studio Ultra
+  $3,299 is M5 Max 36GB/2TB config swap, B&H Mac mini 24GB $779 is
+  16GB/256GB, B&H HERO13 $749.99 lens kit, Macy's Authentics 300 /
+  LinkBuds Clip third-party sellers, Walmart Delta II / Charge 6 /
+  Pro X3 / PS5 Pro / Victus marketplace sellers, Best Buy Switch
+  OLED Neon EZ Tech marketplace. Nintendo patrol: 16/18 verified
+  on nintendo.com, zero price changes vs 2026-12-10; four
+  Switch-1 systems flip to OutOfStock in JSON-LD (method differs
+  from 12-10 live-browser check, unconfirmed); list-only
+  candidates noted, none added. Price history 39 days / 6,312
+  points; tests 66 passed.
 - Daily refresh 2026-12-14: 82 price moves after verification
   rebuild (pre-verification 114 moves, 76 cuts / 38 rises, 96 over
   $5), 380 new quotes, 415 disappeared; snapshot 2,380 offers, 512
