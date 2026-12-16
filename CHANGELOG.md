@@ -71,6 +71,33 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-16: 44 price moves after verification
+  rebuild (pre-verification 64 moves, 50 over $5), 383 new quotes,
+  341 disappeared; snapshot 2,419 offers, 514 models with quotes
+  (prev 2,373 / 515). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,115 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set as 2026-12-15 incl.
+  BrandsMart Switch 2 / WH-1000XM5 JSON 404), zero price moves;
+  verified ranking unchanged (191 models, 212 matched).
+  Page-confirmed (20 of 50 rows over $5): Samsung HW-Q600F Abt
+  $597.99 -> $397.99, DJI Mini 5 Pro Adorama $958.94 -> $759,
+  Garmin Edge 1050 Probikesupply $699.99 -> $599.99, Yeti GX
+  Staples/Focus Camera -> $89.99, Corsair K65 PRO Mini $149.99 ->
+  $79.99, HS80 MAX / HS80 v2 MAX / Virtuoso MAX / VOID v2 cuts,
+  Kindle Paperwhite Target $169.99 -> $129.99, Sony ULT WEAR B&H
+  $148 -> $128. Falsified (+26 KNOWN_BAD, +17 title-triage
+  KNOWN_BAD; 4 unverified): B&H Mac Studio Ultra $2,999 and M5 Max
+  $2,999 config swaps, B&H Studio Display $1,899 tilt-&-height
+  stand, B&H Mac mini 24GB $949 is 16GB, Dell Alienware Area-51
+  $3,949.99 RTX 5070/1TB config, Walmart Quest 3 / Series S /
+  Buds4 Pro / G733 / Series X marketplace sellers, Macy's PS5
+  3-controller bundle, HyperX Cloud III rows wrong variant/color,
+  Itsworthmore MacBook Pro refurbished. Logitech patrol: 40/42
+  verified on logitech.com, 14 price changes vs 2026-12-11 (Astro
+  A50 X $399.99 -> $299.99, Yeti GX -> $89.99, MX Master 4 sale
+  ended $99.99 -> $119.99), MX Anywhere 3S Graphite and G502 X
+  wired flip to sold out; list-only candidates noted, none added.
+  Price history 40 days / 6,503 points; tests 66 passed.
 - Daily refresh 2026-12-15: 55 price moves after verification
   rebuild (pre-verification 83 moves, 53 cuts / 30 rises, 66 over
   $5), 379 new quotes, 385 disappeared; snapshot 2,373 offers, 515

@@ -11728,3 +11728,79 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 178 — 2026-12-16: Daily refresh — 44 moves, 20 page-confirmed, 26 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,115 raw
+  listings. Final snapshot (after verification rebuild) 2,419
+  offers / 514 models (prev 2,373 / 515); 44 moves (33 cuts, 11
+  rises), 383 new / 341 disappeared quotes; pairs 2,240 -> 2,282.
+  Exclusions (final rebuild): title-mismatch 6,344, known-bad 277,
+  non-us/blocked 2,498, marketplace 295, prev-median-sanity 50.
+  Pre-verification diff was 64 moves (50 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-15: BrandsMart Switch 2 + WH-1000XM5 JSON 404, Beach
+  Camera Kraken V4 Pro 404, Silarius Buds3 FE bundle title, ShopCGX
+  Series X 404, Heart Rate Monitors USA vivoactive 6 404, Datavision
+  Tab S10 FE+ 404). Zero price moves. Verified ranking unchanged:
+  191 models, 212 matched. Site snapshot: 606 models, 2,621 offers,
+  536 models with offers.
+- Browser verification batch (50 rows over $5, three parallel
+  subagents, Walmart rows via connector): 20 CONFIRMED, 26
+  FALSIFIED (+26 KNOWN_BAD), 4 UNVERIFIED (Dell Alienware keyboard
+  URL now generic category page, ShopMyExchange ULT FIELD 5 no
+  price, CDW Elite Core no price, Electronic Express PRO X2
+  SuperStrike title-only). Title triage of new quotes added 17 more
+  KNOWN_BAD (AW2725DF title, Warm Wood, Solar variants, wrong
+  size/color, OEM part, weatherloc-treated, Axiom Care bundle,
+  custom logo, 9AC, Xbox One Elite). Confirmed cuts incl. HW-Q600F
+  Abt $397.99, DJI Mini 5 Pro Adorama $759, Edge 1050 $599.99,
+  Yeti GX Staples/Focus $89.99, Corsair K65 PRO Mini $79.99, HS80
+  MAX $99.99, Kindle Paperwhite Target $129.99, ULT WEAR B&H $128,
+  Legion 5a B&H $1,299. Confirmed rise: Switch 2 GameCube
+  controller Retrogamingofdenver $172.47. Falsified highlights:
+  B&H Mac Studio Ultra $2,999 = M5 Max 48GB/1TB; B&H Mac Studio M5
+  Max $2,999 = 48GB/1TB config; B&H Studio Display $1,899 =
+  tilt-&-height MFEW4LL/A (pinned tilt-only $1,499); B&H Mac mini
+  24GB $949 = 16GB; Dell Area-51 $3,949.99 = RTX 5070/1TB; Walmart
+  Quest 3 / Series S / Buds4 Pro / G733 / Series X marketplace;
+  Macy's PS5 3-controller bundle, Series S page $916.99
+  marketplace-style; Best Buy Soundbar 600 Beach Camera bundle,
+  Crusher ANC 2 JAZZER SHACK, OmniBook Adorama; HyperX Cloud III
+  wired White / Black-Blue colorway; Itsworthmore MacBook Pro
+  refurbished; Target POP Keys Rose Target Plus.
+- Lowest-price analysis (final snapshot): 89 models changed lowest
+  price; 9 lost all Meta quotes, 8 gained.
+- Rotation: Logitech patrol (subagent, page fetches). Coverage
+  40/42 verified on logitech.com US; K380 Dark Grey still not
+  found, PRO X3 LIGHTSPEED headset unverified (absent from index).
+  14 price changes vs 2026-12-11: down Astro A50 X $299.99, Yeti
+  GX $89.99, A50 Gen 5 $229.99, G PRO X 2 $189.99, PRO X2
+  SUPERSTRIKE $149.99, G335 $44.99, MX Master 3S $79.99, MX Brio
+  $159.99 (daily deal), Zone Vibe 125 range; up (sales ended) MX
+  Master 4 $119.99, MX Vertical $99.99, G733 $89.99, G305 $29.99,
+  G502 HERO $39.99. Stock flips to out: MX Anywhere 3S Graphite,
+  G502 X wired Black. List-only candidates: Alto Keys K98M, MX
+  Keypad, PRO X3 SUPERSTRIKE mouse, Zone Vibe Pro, G325, MX Master
+  4 Special Edition, plus index-only names. Next patrol: small
+  brands. MX Master 4 retailer hunt stays PAUSED. M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 16 (40 days, 6,503 points, 192
+  models). Dec 16 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). Three history tests re-pinned to
+  Dec 16. Tests 66 passed. Eval: 606 models, 270 verified, 514
+  with quotes, 2,419 suspected.
+- Watch items: surfaced next-lowest feed rows unverified (Mac
+  Studio M5 Max B&H $3,999 / Ultra B&H $5,299 after $2,999 rows
+  falsified, Huntsman Walmart $249.99, Series X Walmart $1,147,
+  Series S Macy's $1,043.99 / Walmart $799.99, ULT FIELD 5
+  ShopMyExchange $299 no page price); BrandsMart identified
+  endpoints 404 (Switch 2, XM5) — pinned variants may need
+  re-pinning, catalog untouched; PS5 Pro Macy's UPC decision still
+  awaits user nod; Kindle pin unchanged (B0CFPL6CFY); Magic
+  Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check; new Macs suspected-only until identified collection
+  reaches them.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

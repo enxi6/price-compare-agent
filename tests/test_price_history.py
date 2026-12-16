@@ -137,8 +137,8 @@ def test_promo_annotation_only_on_dip_and_return():
     assert "note" not in by_date["2026-11-29"]
 
 
-def test_real_history_matches_merged_snapshot_on_dec_15():
-    """The Dec 15 reconstruction must equal the merged snapshot's
+def test_real_history_matches_merged_snapshot_on_dec_16():
+    """The Dec 16 reconstruction must equal the merged snapshot's
     matched offers exactly — same merge rules, same day. Pinned
     to the latest coverage day; advance the date (and the
     coverage_end/days counts) on each daily refresh."""
@@ -158,7 +158,7 @@ def test_real_history_matches_merged_snapshot_on_dec_15():
     snap_matched = {k: v for k, v in snap_matched.items() if v}
     hist_dec8 = {}
     for model in result["models"]:
-        points = [p for p in model["points"] if p["date"] == "2026-12-15"]
+        points = [p for p in model["points"] if p["date"] == "2026-12-16"]
         if points:
             hist_dec8[model["key"]] = sorted(
                 (o["merchant"], o["price"])
@@ -168,8 +168,8 @@ def test_real_history_matches_merged_snapshot_on_dec_15():
     assert len(hist_dec8) == 191
     assert sum(len(v) for v in hist_dec8.values()) == 212
     assert result["meta"]["coverage_start"] == "2026-11-07"
-    assert result["meta"]["coverage_end"] == "2026-12-15"
-    assert result["meta"]["days"] == 39
+    assert result["meta"]["coverage_end"] == "2026-12-16"
+    assert result["meta"]["days"] == 40
 
 
 def test_real_hand_checked_models():
@@ -183,7 +183,7 @@ def test_real_hand_checked_models():
     by_key = {m["key"]: m for m in result["models"]}
     xm5 = by_key["sony-wf1000xm5-black"]
     assert xm5["first_ranked_date"] == "2026-11-10"
-    assert xm5["days_with_data"] == 36  # Nov 10 – Dec 15; advance on refresh
+    assert xm5["days_with_data"] == 37  # Nov 10 – Dec 16; advance on refresh
     assert all(p["low"] == 199.99 for p in xm5["points"])
     assert all(
         o["merchant"] == "Best Buy"
@@ -225,7 +225,7 @@ def test_site_build_renders_history_pages(tmp_path):
         str(tmp_path / "site_snapshot.json"), str(tmp_path / "site")
     )
     assert result["history_models"] == 192  # 194 - 2 ranked phones removed 2026-12-11
-    assert result["history_points"] == 6312  # 39 days; advance on refresh
+    assert result["history_points"] == 6503  # 40 days; advance on refresh
     assert result["pages"] == 609 + 1 + 192  # 606 models + 3 + history index + history models
     history_index = (tmp_path / "site" / "history.html").read_text(
         encoding="utf-8"
