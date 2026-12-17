@@ -11804,3 +11804,84 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 179 — 2026-12-17: Daily refresh — 33 moves, 12 page-confirmed, 39 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,113 raw
+  listings. Final snapshot (after verification rebuild) 2,362
+  offers / 511 models (prev 2,419 / 514); 33 moves, 382 new / 435
+  disappeared quotes; pairs 2,282 -> 2,229. Exclusions (final
+  rebuild): title-mismatch 6,352, known-bad 280, non-us/blocked
+  2,492, marketplace 331, prev-median-sanity 54. Pre-verification
+  diff was 67 moves (57 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-16: BrandsMart Switch 2 + WH-1000XM5 JSON 404, Beach
+  Camera Kraken V4 Pro 404, Silarius Buds3 FE bundle title, ShopCGX
+  Series X 404, Heart Rate Monitors USA vivoactive 6 404, Datavision
+  Tab S10 FE+ 404). Two price moves: HyperX Pulsefire Haste 2 Pro
+  $59.99 -> $119.99, Sony INZONE H5 Datavision $128 -> $135.
+  Verified ranking unchanged: 191 models, 212 matched. Site
+  snapshot: 606 models, 2,561 offers, 529 models with offers.
+- Browser verification batch (57 rows over $5, three parallel
+  subagents, Walmart rows via connector): 12 CONFIRMED, 39
+  FALSIFIED (+39 KNOWN_BAD), 6 UNVERIFIED (BJ's Ray-Ban Skyler /
+  Tune 520BT no price, NFM Studio Display no price, Electronic
+  Express PRO X2 SuperStrike no price, CDW Elite Core no price,
+  Highohay Superlight 2c color unprovable). Confirmed incl.
+  SoundSticks 5 Sweetwater $349.95, Fitbit Charge 6 Kohl's $99.99,
+  G PRO X Superlight 2 Macy's $129.99, ProArt PA279CRV Silarius
+  $503.99, DJI Osmo Pocket 3 B&H $419, PRO X2 SuperStrike B&H
+  $129.99 / BrandsMart $179.99, Soundcore Space 2 Pro Best Buy
+  $169.99, Highohay RT-BE58U / RT-BE86U / Keris II Ace White /
+  Dell P3225QE +$6 rows. Falsified highlights: B&H Mac mini M5
+  Pro $2,999 = 64GB/1TB config; Macy's PS5 Pro $1,881.99 disc-drive
+  bundle; Sonos Arc Ultra Abt page still $849 (feed $1,099 wrong);
+  Walmart Victus / Series S / HERO13 / Lift / WF-C700N / G502
+  HERO / Surface Laptop marketplace sellers; Best Buy HERO13 /
+  Kraken V4 X (Sensa edition) / Xbox controller / G502 X
+  Lightspeed / TUF M3 marketplace sellers; T-Mobile Buds4 /
+  Buds4 Pro placeholder prices; HyperX Cloud III wired/White-Pink
+  rows; HomePod mini row is full-size HomePod 2 White; Tab S11
+  Ultra LatAm model; ROG Strix G16 RTX 5070 non-Ti antonline;
+  DraftKings AirPods Max 2 price is Crown Cash points.
+- Lowest-price analysis (final snapshot): 84 models changed lowest
+  price; 15 lost all Meta quotes, 12 gained.
+- Rotation: small-brands patrol (subagent, page fetches). Coverage
+  24/34 verified on official US pages (19 brands <=5 models;
+  Motorola/OnePlus no longer in catalog), 10 unverified. 15
+  changes vs 2026-12-07: Shokz sale on (OpenRun Air 2 $99.95,
+  OpenDots Air $89.95, OpenRun Gray $89.95, OpenDots 2 $139.95),
+  Sonos Arc Ultra $849, Turtle Beach Stealth Pro II $274.99,
+  GoPro LIT Hero $169.99, Beats Solo Buds Orange $59.99 / Studio
+  Buds+ Ivory $99.99 / Solo 4 $99.99, WHOOP Peak $204/yr, Hisense
+  QD7 55" clearance $424.99 still unavailable; stock flips:
+  Crusher Evo True Black out, Onyx Studio 9 Black restocked.
+  Flag: Nothing Headphone (1) Pro Dec 7 "$79" was CMF Headphone
+  Pro mis-ID; real model $399 list, official US unverified.
+  List-only candidates: Sennheiser MTW5, Beats 360, Shokz OpenDots
+  ONE / OpenRun Pro 2, Sonos Era 100 SL / Era 300, GoPro MAX2,
+  Insta360 GO Ultra, MSI MAG 321UP X24, WHOOP Life / One, 8BitDo
+  SN30 Pro SE. Next patrol: Apple. MX Master 4 retailer hunt stays
+  PAUSED. M6 UPC resolved 2026-11-07. DualSense White UPC: no new
+  evidence.
+- Price history: rebuild added Dec 17 (41 days, 6,694 points, 192
+  models). Dec 17 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). History tests re-pinned to Dec 17
+  (coverage end, days, XM5 days_with_data, history_points). Tests
+  66 passed. Eval: 606 models, 270 verified, 511 with quotes,
+  2,362 suspected.
+- Watch items: surfaced next-lowest feed rows unverified (Victus
+  Walmart $1,098, HERO13 Walmart $534.95, WF-C700N Walmart $149,
+  Series S Macy's $1,018.99 / Walmart $797, Ray-Ban Skyler BJ's
+  $254.25 and Studio Display NFM $1,484.01 and Tune 520BT BJ's
+  $99.99 unverified rows kept in snapshot); BrandsMart identified
+  endpoints 404 (Switch 2, XM5) — pinned variants may need
+  re-pinning, catalog untouched; PS5 Pro Macy's UPC decision still
+  awaits user nod; Kindle pin unchanged (B0CFPL6CFY); Magic
+  Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check; Nothing Headphone (1) Pro catalog naming flag from
+  patrol; new Macs suspected-only until identified collection
+  reaches them.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

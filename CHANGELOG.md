@@ -71,6 +71,33 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-17: 33 price moves after verification
+  rebuild (pre-verification 67 moves, 57 over $5), 382 new quotes,
+  435 disappeared; snapshot 2,362 offers, 511 models with quotes
+  (prev 2,419 / 514). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,113 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set as 2026-12-16 incl.
+  BrandsMart Switch 2 / WH-1000XM5 JSON 404), 2 price moves
+  (HyperX Pulsefire Haste 2 Pro $59.99 -> $119.99, Sony INZONE H5
+  Datavision $128 -> $135); verified ranking unchanged (191
+  models, 212 matched). Page-confirmed (12 of 57 rows over $5):
+  SoundSticks 5 Sweetwater $279.95 -> $349.95, Fitbit Charge 6
+  Kohl's $159.99 -> $99.99, G PRO X Superlight 2 Macy's $179.99 ->
+  $129.99, ProArt PA279CRV Silarius $543.99 -> $503.99, DJI Osmo
+  Pocket 3 B&H $439 -> $419, PRO X2 SuperStrike B&H $149.99 ->
+  $129.99 (BrandsMart rises to $179.99). Falsified (+39 KNOWN_BAD;
+  6 unverified): B&H Mac mini M5 Pro $2,999 is 64GB/1TB config,
+  Macy's PS5 Pro disc-drive bundle, Sonos Arc Ultra Abt page still
+  $849, Walmart Victus / Series S / HERO13 / Lift / WF-C700N /
+  G502 HERO marketplace sellers, Best Buy HERO13 / Kraken V4 X /
+  Xbox controller / G502 X Lightspeed marketplace sellers, T-Mobile
+  Buds4 / Buds4 Pro placeholder prices, HyperX Cloud III rows wrong
+  variant/color, HomePod mini row is full-size HomePod. Small-
+  brands patrol: 24/34 verified on official US pages, 15 changes
+  vs 2026-12-07 (Shokz sale on four models, Sonos Arc Ultra ->
+  $849, Beats Studio Buds+ / Solo 4 -> $99.99, GoPro LIT Hero ->
+  $169.99); list-only candidates noted, none added. Price history
+  41 days / 6,694 points; tests 66 passed.
 - Daily refresh 2026-12-16: 44 price moves after verification
   rebuild (pre-verification 64 moves, 50 over $5), 383 new quotes,
   341 disappeared; snapshot 2,419 offers, 514 models with quotes
