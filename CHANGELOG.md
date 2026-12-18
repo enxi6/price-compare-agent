@@ -71,6 +71,34 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-18: 48 price moves after verification
+  rebuild (pre-verification 68 moves, 54 over $5), 413 new quotes,
+  400 disappeared; snapshot 2,376 offers, 512 models with quotes
+  (prev 2,362 / 511). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,112 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set as 2026-12-17 incl.
+  BrandsMart Switch 2 / WH-1000XM5 JSON 404), 8 price moves
+  (Keychron sale: Q1 Max $229.99 -> $203.99, K8 Ultra 8K $119.99
+  -> $107.99, B39/B40 cuts, K2/K8 HE Special $139.99 -> $111.99,
+  K2 Max $114.99 -> $86.24; Sony INZONE H5 Datavision $135 ->
+  $140); verified ranking unchanged (191 models, 212 matched).
+  Page-confirmed (21 of 54 rows over $5): MacBook Pro 14 PROLED
+  M5 Max Best Buy $4,499 -> $4,299, PlayStation Portal Best Buy
+  $365 -> $249.99, ULT Tower 10 Best Buy $799 -> $749, PRO X2
+  SuperStrike BrandsMart $179.99 -> $129.99, Frame 4000D RS
+  Best Buy $79.99 / Corsair $89.99, Keychron Q1 HE / Q5 Max
+  Carbon Black $211.99, WH-1000XM4C Adorama $178, SoundLink Plus
+  Best Buy $179. Falsified (+25 KNOWN_BAD; 8 unverified): B&H Mac
+  Studio Ultra $3,399 is M5 Max 48GB config, MelroseMac Mac mini
+  $1,599 upgraded config, Macy's PS5 3-controller bundle and
+  Series S wrong price, Walmart Victus / Series S / XM5 / PartyBox
+  130 / Lift / Vibe Buds 2 / Haste 2 marketplace sellers, DJI
+  Osmo Pocket 3 $495 is Creator Combo, G915 X B&H Clicky switch,
+  Keychron K2/K8 HE and Q6 Max rows White variant / marketplace.
+  Apple patrol: 57/57 verified on apple.com, no price or stock
+  changes vs 2026-12-13 (54 in stock, same 3 delisted); list-only
+  candidates noted, none added. Price history 42 days / 6,885
+  points; tests 66 passed.
 - Daily refresh 2026-12-17: 33 price moves after verification
   rebuild (pre-verification 67 moves, 57 over $5), 382 new quotes,
   435 disappeared; snapshot 2,362 offers, 511 models with quotes

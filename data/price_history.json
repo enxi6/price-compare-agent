@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T19:13:23.724384+00:00",
+    "generated_at": "2026-12-18T19:13:12.778509+00:00",
     "coverage_start": "2026-11-07",
-    "coverage_end": "2026-12-17",
-    "days": 41,
+    "coverage_end": "2026-12-18",
+    "days": 42,
     "sale_window": [
       "2026-11-24",
       "2026-12-01"
     ],
     "models_with_history": 192,
-    "total_points": 6694,
+    "total_points": 6885,
     "note": "Verified-ranking rows only (identifier-matched offers). One point per model per day it actually had a matched offer; days with no matched offer are gaps, never zero. A model appears only from the day its identifier was verified in the catalog and its first matched row was read — earlier quotes are not backfilled. The Meta Catalog stream carries no identifiers and contributes no points. Sale-window labels appear only where a dip inside the Black Friday / Cyber Monday window later returned to its pre-window low."
   },
   "models": [
@@ -23,7 +23,7 @@
         "UPC": "027242923232"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 198.0,
       "high_ever": 198.0,
       "points": [
@@ -744,6 +744,24 @@
               "in_stock": false
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 198.0,
+          "merchants": 2,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 198.0,
+              "in_stock": true
+            },
+            {
+              "merchant": "Focus Camera",
+              "price": 248.0,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -758,7 +776,7 @@
         "MPN": "MFHP4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 224.99,
       "high_ever": 224.99,
       "points": [
@@ -1294,6 +1312,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 224.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 224.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -1308,7 +1339,7 @@
         "SKU": "115461"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 399.99,
       "high_ever": 399.99,
       "points": [
@@ -1844,6 +1875,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Micro Center",
+              "price": 399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -1858,7 +1902,7 @@
         "MPN": "890101-0100"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 349.0,
       "high_ever": 449.0,
       "points": [
@@ -2401,6 +2445,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 349.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Beach Camera",
+              "price": 349.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -2415,7 +2472,7 @@
         "MPN": "SM-R640NZWAXAR"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 189.99,
       "high_ever": 249.99,
       "points": [
@@ -2958,6 +3015,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Datavision",
+              "price": 199.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -2971,7 +3041,7 @@
         "UPC": "027242925601"
       },
       "first_ranked_date": "2026-11-10",
-      "days_with_data": 38,
+      "days_with_data": 39,
       "low_ever": 199.99,
       "high_ever": 199.99,
       "points": [
@@ -3468,6 +3538,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 199.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -3482,7 +3565,7 @@
         "MPN": "MKFW4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 129.0,
       "high_ever": 129.0,
       "points": [
@@ -4018,6 +4101,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 129.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -4032,7 +4128,7 @@
         "MPN": "920-011559"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 129.99,
       "high_ever": 129.99,
       "points": [
@@ -4568,6 +4664,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 129.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -4582,7 +4691,7 @@
         "SKU": "K8U-J1"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 107.99,
       "high_ever": 119.99,
       "points": [
@@ -5118,6 +5227,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 107.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Keychron",
+              "price": 107.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -5132,7 +5254,7 @@
         "MPN": "HDHSBAZAA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 229.99,
       "high_ever": 229.99,
       "points": [
@@ -5668,6 +5790,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 229.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "JustPressPlay",
+              "price": 229.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -5682,7 +5817,7 @@
         "MPN": "1914"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 61.99,
       "high_ever": 61.99,
       "points": [
@@ -6218,6 +6353,19 @@
               "in_stock": false
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 61.99,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "ThinkEdu",
+              "price": 61.99,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -6232,7 +6380,7 @@
         "MPN": "SK-1000926-01"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 296.99,
       "high_ever": 349.99,
       "points": [
@@ -6768,6 +6916,19 @@
               "in_stock": false
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 314.99,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "Meta Store Official",
+              "price": 314.99,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -6782,7 +6943,7 @@
         "MPN": "MXK53AM/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 79.0,
       "high_ever": 79.0,
       "points": [
@@ -7318,6 +7479,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 79.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 79.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -7332,7 +7506,7 @@
         "MPN": "910-006628"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 159.99,
       "high_ever": 159.99,
       "points": [
@@ -7868,6 +8042,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 159.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Abt",
+              "price": 159.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -7882,7 +8069,7 @@
         "MPN": "GA05760-US"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 229.99,
       "high_ever": 229.99,
       "points": [
@@ -8418,6 +8605,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 229.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 229.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -8432,7 +8632,7 @@
         "MPN": "MDHE4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1299.0,
       "high_ever": 1299.0,
       "points": [
@@ -8968,6 +9168,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1299.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "MelroseMac",
+              "price": 1299.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -8982,7 +9195,7 @@
         "MPN": "MDVH4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1429.0,
       "high_ever": 1429.0,
       "points": [
@@ -9518,6 +9731,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1429.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 1429.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -9532,7 +9758,7 @@
         "MPN": "MHWT4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1999.0,
       "high_ever": 1999.0,
       "points": [
@@ -10068,6 +10294,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1999.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 1999.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -10082,7 +10321,7 @@
         "MPN": "MHQK4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 854.0,
       "high_ever": 854.0,
       "points": [
@@ -10618,6 +10857,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 854.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 854.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -10632,7 +10884,7 @@
         "MPN": "MD3Y4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 419.0,
       "high_ever": 419.0,
       "points": [
@@ -11168,6 +11420,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 419.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 419.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -11182,7 +11447,7 @@
         "MPN": "MH304LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 719.0,
       "high_ever": 719.0,
       "points": [
@@ -11718,6 +11983,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 719.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 719.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -11732,7 +12010,7 @@
         "MPN": "MDWK4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1139.0,
       "high_ever": 1139.0,
       "points": [
@@ -12268,6 +12546,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1139.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 1139.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -12282,7 +12573,7 @@
         "MPN": "MHWK4AM/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 549.0,
       "high_ever": 549.0,
       "points": [
@@ -12818,6 +13109,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 549.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 549.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -12832,7 +13136,7 @@
         "MPN": "BEE-001"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 499.99,
       "high_ever": 499.99,
       "points": [
@@ -13368,6 +13672,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 499.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Micro Center",
+              "price": 499.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -13382,7 +13699,7 @@
         "MPN": "WH1000XM6/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 349.99,
       "high_ever": 459.99,
       "points": [
@@ -13918,6 +14235,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 349.99,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "Audio46",
+              "price": 349.99,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -14297,7 +14627,7 @@
         "MPN": "SM-R540NZKAXAR"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 129.0,
       "high_ever": 179.99,
       "points": [
@@ -14833,6 +15163,19 @@
               "in_stock": false
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.99,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "Datavision",
+              "price": 129.99,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -14847,7 +15190,7 @@
         "MPN": "WF1000XM6/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 248.0,
       "high_ever": 298.0,
       "points": [
@@ -15383,6 +15726,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 248.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Moon Audio",
+              "price": 248.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -15397,7 +15753,7 @@
         "MPN": "BEE-008"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 89.99,
       "high_ever": 89.99,
       "points": [
@@ -15923,6 +16279,19 @@
         },
         {
           "date": "2026-12-17",
+          "low": 89.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "JustPressPlay",
+              "price": 89.99,
+              "in_stock": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
           "low": 89.99,
           "merchants": 1,
           "in_stock_merchants": 1,
@@ -15947,7 +16316,7 @@
         "MPN": "920-010475"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 89.99,
       "high_ever": 89.99,
       "points": [
@@ -16673,6 +17042,24 @@
         },
         {
           "date": "2026-12-17",
+          "low": 89.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 89.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Adorama",
+              "price": 96.49,
+              "in_stock": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
           "low": 89.99,
           "merchants": 2,
           "in_stock_merchants": 2,
@@ -16702,7 +17089,7 @@
         "MPN": "HEGSKABAA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 399.99,
       "high_ever": 399.99,
       "points": [
@@ -17238,6 +17625,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "JustPressPlay",
+              "price": 399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -17252,7 +17652,7 @@
         "MPN": "910-006466"
       },
       "first_ranked_date": "2026-11-09",
-      "days_with_data": 39,
+      "days_with_data": 40,
       "low_ever": 74.99,
       "high_ever": 74.99,
       "points": [
@@ -17762,6 +18162,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 74.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 74.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -17776,7 +18189,7 @@
         "MPN": "899-00583-01"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 599.99,
       "high_ever": 599.99,
       "points": [
@@ -18312,6 +18725,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 599.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Golf+ VR",
+              "price": 599.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -18326,7 +18752,7 @@
         "MPN": "MJ6J4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 669.0,
       "high_ever": 699.0,
       "points": [
@@ -18862,6 +19288,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 669.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 669.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -18876,7 +19315,7 @@
         "MPN": "1000049898"
       },
       "first_ranked_date": "2026-11-10",
-      "days_with_data": 38,
+      "days_with_data": 39,
       "low_ever": 599.99,
       "high_ever": 599.99,
       "points": [
@@ -19373,6 +19812,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 599.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 599.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -19387,7 +19839,7 @@
         "MPN": "BEEAJAAAA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 99.99,
       "high_ever": 99.99,
       "points": [
@@ -19923,6 +20375,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "JustPressPlay",
+              "price": 99.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -19937,7 +20402,7 @@
         "MPN": "910-006160"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 159.99,
       "high_ever": 159.99,
       "points": [
@@ -20473,6 +20938,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 159.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 159.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -20487,7 +20965,7 @@
         "MPN": "GA06155-US"
       },
       "first_ranked_date": "2026-11-08",
-      "days_with_data": 40,
+      "days_with_data": 41,
       "low_ever": 129.0,
       "high_ever": 129.0,
       "points": [
@@ -21010,6 +21488,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 129.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -21024,7 +21515,7 @@
         "MPN": "MH5N4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 909.0,
       "high_ever": 909.0,
       "points": [
@@ -21560,6 +22051,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 909.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 909.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -21574,7 +22078,7 @@
         "MPN": "HACAJAEAA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 89.99,
       "high_ever": 89.99,
       "points": [
@@ -22110,6 +22614,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 89.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Micro Center",
+              "price": 89.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -22124,7 +22641,7 @@
         "MPN": "910-005447"
       },
       "first_ranked_date": "2026-11-08",
-      "days_with_data": 40,
+      "days_with_data": 41,
       "low_ever": 119.99,
       "high_ever": 119.99,
       "points": [
@@ -22647,6 +23164,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 119.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 119.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -22661,7 +23191,7 @@
         "MPN": "888507-0100"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 129.0,
       "high_ever": 129.0,
       "points": [
@@ -23197,6 +23727,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 129.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -23211,7 +23754,7 @@
         "MPN": "MDYJ4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1429.0,
       "high_ever": 1429.0,
       "points": [
@@ -23747,6 +24290,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1429.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 1429.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -23761,7 +24317,7 @@
         "MPN": "1000041319"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 249.99,
       "high_ever": 249.99,
       "points": [
@@ -24297,6 +24853,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 249.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Micro Center",
+              "price": 249.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -24311,7 +24880,7 @@
         "MPN": "HADSKABAH"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 339.99,
       "high_ever": 339.99,
       "points": [
@@ -24847,6 +25416,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 339.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Micro Center",
+              "price": 339.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -24861,7 +25443,7 @@
         "MPN": "897806-0010"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 269.0,
       "high_ever": 299.0,
       "points": [
@@ -25400,6 +25982,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 269.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Beach Camera",
+              "price": 269.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -25414,7 +26009,7 @@
         "MPN": "1000049888"
       },
       "first_ranked_date": "2026-11-10",
-      "days_with_data": 38,
+      "days_with_data": 39,
       "low_ever": 649.99,
       "high_ever": 649.99,
       "points": [
@@ -25911,6 +26506,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 649.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 649.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -25925,7 +26533,7 @@
         "MPN": "HACAFSSKA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 79.99,
       "high_ever": 79.99,
       "points": [
@@ -26461,6 +27069,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 79.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "JustPressPlay",
+              "price": 79.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -26475,7 +27096,7 @@
         "MPN": "920-010547"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 179.99,
       "high_ever": 179.99,
       "points": [
@@ -27011,6 +27632,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 179.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 179.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -27025,7 +27659,7 @@
         "MPN": "MH094LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1429.0,
       "high_ever": 1499.0,
       "points": [
@@ -27561,6 +28195,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1429.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 1429.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -27575,7 +28222,7 @@
         "MPN": "920-009166"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 149.99,
       "high_ever": 149.99,
       "points": [
@@ -28316,6 +28963,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 149.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Adorama",
+              "price": 149.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "B&H Photo",
+              "price": 149.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -28330,7 +28995,7 @@
         "SKU": "K8H-F1"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 111.99,
       "high_ever": 139.99,
       "points": [
@@ -28866,6 +29531,19 @@
               "in_stock": false
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 111.99,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "Keychron",
+              "price": 111.99,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -28880,7 +29558,7 @@
         "MPN": "MHL64LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 2299.0,
       "high_ever": 2374.0,
       "points": [
@@ -29416,6 +30094,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 2299.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 2299.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -29430,7 +30121,7 @@
         "MPN": "WHULT900N/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 148.0,
       "high_ever": 148.0,
       "points": [
@@ -29966,6 +30657,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 148.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 148.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -29980,7 +30684,7 @@
         "MPN": "MFEX4LL/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1499.0,
       "high_ever": 1499.0,
       "points": [
@@ -30516,6 +31220,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1499.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Expercom",
+              "price": 1499.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -30530,7 +31247,7 @@
         "MPN": "WFLS910N/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 198.0,
       "high_ever": 208.0,
       "points": [
@@ -31066,6 +31783,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 198.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Worldwidestereo",
+              "price": 198.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -31080,7 +31810,7 @@
         "MPN": "MXK93AM/A"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 129.0,
       "high_ever": 129.0,
       "points": [
@@ -31616,6 +32346,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "MelroseMac",
+              "price": 129.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -31630,7 +32373,7 @@
         "MPN": "WHCH720N/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 99.99,
       "high_ever": 178.0,
       "points": [
@@ -32258,6 +33001,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Focus Camera",
+              "price": 99.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Beach Camera",
+              "price": 178.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -32272,7 +33033,7 @@
         "MPN": "920-012670"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 159.99,
       "high_ever": 259.99,
       "points": [
@@ -32943,6 +33704,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 159.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Lenovo",
+              "price": 159.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "B&H Photo",
+              "price": 259.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -32957,7 +33736,7 @@
         "MPN": "WFC710N/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 78.0,
       "high_ever": 98.0,
       "points": [
@@ -33493,6 +34272,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 78.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Beach Camera",
+              "price": 78.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -33507,7 +34299,7 @@
         "MPN": "WFL910/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 228.0,
       "high_ever": 228.0,
       "points": [
@@ -34043,6 +34835,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 228.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Beach Camera",
+              "price": 228.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -34057,7 +34862,7 @@
         "MPN": "WFC510/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 58.0,
       "high_ever": 58.0,
       "points": [
@@ -34593,6 +35398,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 58.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 58.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -34607,7 +35425,7 @@
         "MPN": "WHG500/B"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 118.0,
       "high_ever": 128.0,
       "points": [
@@ -35348,6 +36166,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 118.0,
+          "merchants": 2,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Focus Camera",
+              "price": 118.0,
+              "in_stock": false
+            },
+            {
+              "merchant": "Datavision",
+              "price": 140.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -35362,7 +36198,7 @@
         "MPN": "JBLFLIP7BLKAM"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 99.95,
       "high_ever": 149.95,
       "points": [
@@ -35898,6 +36734,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Datavision",
+              "price": 99.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -35912,7 +36761,7 @@
         "MPN": "F06FR"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 329.99,
       "high_ever": 329.99,
       "points": [
@@ -36448,6 +37297,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 329.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Micro Center",
+              "price": 329.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -36462,7 +37324,7 @@
         "MPN": "6H1A4AA#ABA"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 64.99,
       "high_ever": 64.99,
       "points": [
@@ -36816,6 +37678,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 64.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "HP",
+              "price": 64.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -36830,7 +37705,7 @@
         "MPN": "A59Z0AA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 109.99,
       "high_ever": 179.99,
       "points": [
@@ -37366,6 +38241,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.49,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "HyperX",
+              "price": 129.49,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -37380,7 +38268,7 @@
         "MPN": "3PVPJ"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 1074.02,
       "high_ever": 1074.02,
       "points": [
@@ -37916,6 +38804,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1074.02,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "CompTechDirect",
+              "price": 1074.02,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -37930,7 +38831,7 @@
         "MPN": "RRT-00001"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 799.99,
       "high_ever": 799.99,
       "points": [
@@ -38466,6 +39367,19 @@
               "in_stock": false
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 799.99,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "ShopCGX",
+              "price": 799.99,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -38480,7 +39394,7 @@
         "MPN": "8LI-00001"
       },
       "first_ranked_date": "2026-11-08",
-      "days_with_data": 40,
+      "days_with_data": 41,
       "low_ever": 59.99,
       "high_ever": 59.99,
       "points": [
@@ -39003,6 +39917,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 59.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 59.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -39017,7 +39944,7 @@
         "MPN": "010-02985-00"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 299.99,
       "high_ever": 299.99,
       "points": [
@@ -39553,6 +40480,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Heart Rate Monitors USA",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -39567,7 +40507,7 @@
         "MPN": "010-03014-01"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 449.99,
       "high_ever": 549.99,
       "points": [
@@ -40093,6 +41033,19 @@
         },
         {
           "date": "2026-12-17",
+          "low": 449.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Heart Rate Monitors USA",
+              "price": 449.99,
+              "in_stock": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
           "low": 449.99,
           "merchants": 1,
           "in_stock_merchants": 1,
@@ -40117,7 +41070,7 @@
         "MPN": "010-02970-02"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 449.99,
       "high_ever": 549.99,
       "points": [
@@ -40653,6 +41606,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 449.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Recovery For Athletes",
+              "price": 449.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -40667,7 +41633,7 @@
         "MPN": "010-02890-00"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 599.99,
       "high_ever": 699.99,
       "points": [
@@ -41818,6 +42784,34 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 599.99,
+          "merchants": 4,
+          "in_stock_merchants": 3,
+          "offers": [
+            {
+              "merchant": "6ave",
+              "price": 599.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Beach Camera",
+              "price": 599.99,
+              "in_stock": false
+            },
+            {
+              "merchant": "Contender Bicycles",
+              "price": 599.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Focus Camera",
+              "price": 599.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -41832,7 +42826,7 @@
         "MPN": "ZAH20126US"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 799.99,
       "high_ever": 799.99,
       "points": [
@@ -42368,6 +43362,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 799.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 799.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -42382,7 +43389,7 @@
         "MPN": "SM-L500NZKAXAA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 499.0,
       "high_ever": 499.0,
       "points": [
@@ -42918,6 +43925,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 499.0,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "Datavision",
+              "price": 499.0,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -42932,7 +43952,7 @@
         "MPN": "SM-L715UZSAXAA"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 679.99,
       "high_ever": 699.99,
       "points": [
@@ -43468,6 +44488,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 679.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Datavision",
+              "price": 679.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -43482,7 +44515,7 @@
         "MPN": "SM-X520NZAAXAR"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 399.0,
       "high_ever": 549.99,
       "points": [
@@ -44020,6 +45053,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 429.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Datavision",
+              "price": 429.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -44034,7 +45080,7 @@
         "MPN": "SM-X230NZAIXAR"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 209.0,
       "high_ever": 299.99,
       "points": [
@@ -44577,6 +45623,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 234.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Datavision",
+              "price": 234.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -44591,7 +45650,7 @@
         "MPN": "SM-X620NZAAXAR"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 699.99,
       "high_ever": 699.99,
       "points": [
@@ -45127,6 +46186,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 699.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Micro Center",
+              "price": 699.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -45141,7 +46213,7 @@
         "MPN": "010-02863-20"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 199.99,
       "high_ever": 249.99,
       "points": [
@@ -45882,6 +46954,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.99,
+          "merchants": 2,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Focus Camera",
+              "price": 199.99,
+              "in_stock": false
+            },
+            {
+              "merchant": "Heart Rate Monitors USA",
+              "price": 199.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -45896,7 +46986,7 @@
         "MPN": "010-03023-00"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 499.99,
       "high_ever": 599.99,
       "points": [
@@ -46637,6 +47727,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 499.99,
+          "merchants": 2,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Contender Bicycles",
+              "price": 499.99,
+              "in_stock": false
+            },
+            {
+              "merchant": "Incycle",
+              "price": 499.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -46651,7 +47759,7 @@
         "MPN": "010-02936-00"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 249.99,
       "high_ever": 349.99,
       "points": [
@@ -47187,6 +48295,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 249.99,
+          "merchants": 1,
+          "in_stock_merchants": 0,
+          "offers": [
+            {
+              "merchant": "Heart Rate Monitors USA",
+              "price": 249.99,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -47201,7 +48322,7 @@
         "MPN": "887612-0100"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 99.0,
       "high_ever": 159.0,
       "points": [
@@ -48077,6 +49198,29 @@
               "in_stock": false
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.0,
+          "merchants": 3,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Abt",
+              "price": 99.0,
+              "in_stock": true
+            },
+            {
+              "merchant": "B&H Photo",
+              "price": 99.0,
+              "in_stock": true
+            },
+            {
+              "merchant": "Beach Camera",
+              "price": 119.0,
+              "in_stock": false
+            }
+          ]
         }
       ]
     },
@@ -48091,7 +49235,7 @@
         "MPN": "894040-0100"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 199.0,
       "high_ever": 269.0,
       "points": [
@@ -48627,6 +49771,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Beach Camera",
+              "price": 199.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -48641,7 +49798,7 @@
         "MPN": "883848-0100"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 299.0,
       "high_ever": 399.0,
       "points": [
@@ -49184,6 +50341,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Beach Camera",
+              "price": 299.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -49198,7 +50368,7 @@
         "MPN": "PA279CRV"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 429.0,
       "high_ever": 429.0,
       "points": [
@@ -49734,6 +50904,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 429.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 429.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -49748,7 +50931,7 @@
         "MPN": "RZ01-05330100-R3U1"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 169.99,
       "high_ever": 169.99,
       "points": [
@@ -50284,6 +51467,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 169.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Abt",
+              "price": 169.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -50298,7 +51494,7 @@
         "MPN": "010-02784-01"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 299.99,
       "high_ever": 449.99,
       "points": [
@@ -51039,6 +52235,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Focus Camera",
+              "price": 299.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Heart Rate Monitors USA",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -51053,7 +52267,7 @@
         "MPN": "JBLXTREME4BLKAM"
       },
       "first_ranked_date": "2026-11-07",
-      "days_with_data": 41,
+      "days_with_data": 42,
       "low_ever": 269.95,
       "high_ever": 379.95,
       "points": [
@@ -51592,6 +52806,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 289.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Rock & Soul",
+              "price": 289.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -51606,7 +52833,7 @@
         "MPN": "WHCH520/B"
       },
       "first_ranked_date": "2026-11-10",
-      "days_with_data": 38,
+      "days_with_data": 39,
       "low_ever": 57.99,
       "high_ever": 57.99,
       "points": [
@@ -52103,6 +53330,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 57.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 57.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -52116,7 +53356,7 @@
         "UPC": "027242928923"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 139.99,
       "high_ever": 139.99,
       "points": [
@@ -52600,6 +53840,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 139.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 139.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -52613,7 +53866,7 @@
         "UPC": "027242923522"
       },
       "first_ranked_date": "2026-11-12",
-      "days_with_data": 36,
+      "days_with_data": 37,
       "low_ever": 178.0,
       "high_ever": 178.0,
       "points": [
@@ -53614,6 +54867,34 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 178.0,
+          "merchants": 4,
+          "in_stock_merchants": 4,
+          "offers": [
+            {
+              "merchant": "Crutchfield",
+              "price": 178.0,
+              "in_stock": true
+            },
+            {
+              "merchant": "ListenUp",
+              "price": 178.0,
+              "in_stock": true
+            },
+            {
+              "merchant": "Sweetwater",
+              "price": 178.0,
+              "in_stock": true
+            },
+            {
+              "merchant": "Best Buy",
+              "price": 179.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -53627,7 +54908,7 @@
         "UPC": "050036400077"
       },
       "first_ranked_date": "2026-11-10",
-      "days_with_data": 38,
+      "days_with_data": 39,
       "low_ever": 79.95,
       "high_ever": 79.95,
       "points": [
@@ -54124,6 +55405,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 79.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 79.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -54138,7 +55432,7 @@
         "MPN": "MJLX4LL/A"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 99.99,
       "high_ever": 99.99,
       "points": [
@@ -54622,6 +55916,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 99.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -54636,7 +55943,7 @@
         "MPN": "SM-L320NDAAXAA"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 299.99,
       "high_ever": 299.99,
       "points": [
@@ -55120,6 +56427,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -55134,7 +56454,7 @@
         "MPN": "SM-X400NZAAXAR"
       },
       "first_ranked_date": "2026-11-10",
-      "days_with_data": 38,
+      "days_with_data": 39,
       "low_ever": 399.99,
       "high_ever": 399.99,
       "points": [
@@ -55631,6 +56951,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -55645,7 +56978,7 @@
         "MPN": "010-02809-00"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 599.99,
       "high_ever": 599.99,
       "points": [
@@ -56129,6 +57462,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 599.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 599.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -56143,7 +57489,7 @@
         "MPN": "010-02839-00"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 249.99,
       "high_ever": 249.99,
       "points": [
@@ -56627,6 +57973,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 249.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 249.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -56641,7 +58000,7 @@
         "MPN": "010-02694-00"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 349.99,
       "high_ever": 349.99,
       "points": [
@@ -57125,6 +58484,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 349.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Excel Sports",
+              "price": 349.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -57139,7 +58511,7 @@
         "MPN": "EP2-33670"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 1049.99,
       "high_ever": 1049.99,
       "points": [
@@ -57623,6 +58995,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1049.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 1049.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -57637,7 +59022,7 @@
         "MPN": "B0CZ9VFQ2P"
       },
       "first_ranked_date": "2026-11-10",
-      "days_with_data": 38,
+      "days_with_data": 39,
       "low_ever": 399.99,
       "high_ever": 399.99,
       "points": [
@@ -58134,6 +59519,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -58148,7 +59546,7 @@
         "MPN": "SM-L330NDAAXAA"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 329.99,
       "high_ever": 329.99,
       "points": [
@@ -58632,6 +60030,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 329.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 329.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -58646,7 +60057,7 @@
         "MPN": "JBLLIVEBEAM3BLKAM"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 199.99,
       "high_ever": 199.99,
       "points": [
@@ -59315,6 +60726,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 199.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "B&H Photo",
+              "price": 229.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -59329,7 +60758,7 @@
         "MPN": "A3062Z11"
       },
       "first_ranked_date": "2026-11-11",
-      "days_with_data": 37,
+      "days_with_data": 38,
       "low_ever": 169.99,
       "high_ever": 169.99,
       "points": [
@@ -59813,6 +61242,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 169.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 169.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -59827,7 +61269,7 @@
         "MPN": "SRSULT70"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 499.99,
       "high_ever": 499.99,
       "points": [
@@ -60246,6 +61688,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 499.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 499.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -60260,7 +61715,7 @@
         "MPN": "SRSULT30/B"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 129.99,
       "high_ever": 209.99,
       "points": [
@@ -60771,6 +62226,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Sony",
+              "price": 129.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Best Buy",
+              "price": 209.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -60785,7 +62258,7 @@
         "MPN": "SRSULT50/B"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 189.99,
       "high_ever": 349.99,
       "points": [
@@ -61296,6 +62769,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 189.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "Sony",
+              "price": 189.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Best Buy",
+              "price": 349.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -61310,7 +62801,7 @@
         "MPN": "882963-1100"
       },
       "first_ranked_date": "2026-11-19",
-      "days_with_data": 29,
+      "days_with_data": 30,
       "low_ever": 699.0,
       "high_ever": 699.0,
       "points": [
@@ -61690,6 +63181,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 699.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Sweetwater",
+              "price": 699.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -61704,7 +63208,7 @@
         "MPN": "JBLLIVEBUDS3BLKAM"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 99.95,
       "high_ever": 99.95,
       "points": [
@@ -62123,6 +63627,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 99.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -62137,7 +63654,7 @@
         "MPN": "JBLBOOMBOX4BLKAM"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 399.95,
       "high_ever": 399.95,
       "points": [
@@ -62556,6 +64073,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 399.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -62570,7 +64100,7 @@
         "MPN": "JBLPB330BLKAM"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 499.95,
       "high_ever": 499.95,
       "points": [
@@ -62989,6 +64519,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 499.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 499.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -63003,7 +64546,7 @@
         "MPN": "MUWA3AM/A"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 79.0,
       "high_ever": 79.0,
       "points": [
@@ -63422,6 +64965,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 79.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 79.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -63436,7 +64992,7 @@
         "MPN": "D1203Z11"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 169.99,
       "high_ever": 169.99,
       "points": [
@@ -63855,6 +65411,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 169.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 169.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -63869,7 +65438,7 @@
         "MPN": "2MHGG"
       },
       "first_ranked_date": "2026-11-16",
-      "days_with_data": 32,
+      "days_with_data": 33,
       "low_ever": 899.99,
       "high_ever": 899.99,
       "points": [
@@ -64288,6 +65857,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 899.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 899.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -64302,7 +65884,7 @@
         "MPN": "HTA9000"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 1398.0,
       "high_ever": 1398.0,
       "points": [
@@ -64708,6 +66290,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1398.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H",
+              "price": 1398.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -64722,7 +66317,7 @@
         "MPN": "HTA8000"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 998.0,
       "high_ever": 998.0,
       "points": [
@@ -65128,6 +66723,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 998.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H",
+              "price": 998.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -65142,7 +66750,7 @@
         "MPN": "892930-1100"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 1099.0,
       "high_ever": 1099.0,
       "points": [
@@ -65548,6 +67156,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1099.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 1099.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -65562,7 +67183,7 @@
         "MPN": "895491-0100"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 219.0,
       "high_ever": 219.0,
       "points": [
@@ -65968,6 +67589,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 219.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Crutchfield",
+              "price": 219.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -65982,7 +67616,7 @@
         "MPN": "JBLVBEAM2BLKAM"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 39.95,
       "high_ever": 39.95,
       "points": [
@@ -66388,6 +68022,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 39.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H",
+              "price": 39.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -66402,7 +68049,7 @@
         "MPN": "JBLTFLEX2BLKAM"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 49.95,
       "high_ever": 49.95,
       "points": [
@@ -66798,6 +68445,19 @@
         },
         {
           "date": "2026-12-17",
+          "low": 49.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 49.95,
+              "in_stock": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
           "low": 49.95,
           "merchants": 1,
           "in_stock_merchants": 1,
@@ -66822,7 +68482,7 @@
         "MPN": "JBLTBUDS2BLKAM"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 49.95,
       "high_ever": 49.95,
       "points": [
@@ -67228,6 +68888,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 49.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H",
+              "price": 49.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -67242,7 +68915,7 @@
         "MPN": "JBLPARTYBOX520AM"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 699.95,
       "high_ever": 699.95,
       "points": [
@@ -67648,6 +69321,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 699.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 699.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -67662,7 +69348,7 @@
         "MPN": "910-006178"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 139.99,
       "high_ever": 139.99,
       "points": [
@@ -68068,6 +69754,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 139.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 139.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -68082,7 +69781,7 @@
         "MPN": "CH-911911G-NA"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 169.99,
       "high_ever": 169.99,
       "points": [
@@ -68488,6 +70187,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 169.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 169.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -68502,7 +70214,7 @@
         "MPN": "CH-911911E-NA"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 99.99,
       "high_ever": 99.99,
       "points": [
@@ -68908,6 +70620,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 99.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -68922,7 +70647,7 @@
         "MPN": "MLFF4LL/A"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 299.0,
       "high_ever": 299.0,
       "points": [
@@ -69328,6 +71053,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 299.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -69342,7 +71080,7 @@
         "MPN": "MFE94LL/A"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 23.0,
       "high_ever": 23.0,
       "points": [
@@ -69748,6 +71486,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 23.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 23.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -69762,7 +71513,7 @@
         "MPN": "010-13314-00"
       },
       "first_ranked_date": "2026-11-17",
-      "days_with_data": 31,
+      "days_with_data": 32,
       "low_ever": 149.99,
       "high_ever": 149.99,
       "points": [
@@ -70168,6 +71919,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 149.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "BikeTiresDirect",
+              "price": 149.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -70182,7 +71946,7 @@
         "MPN": "JBLPARTYBOX720AM"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 899.95,
       "high_ever": 899.95,
       "points": [
@@ -70565,6 +72329,19 @@
         },
         {
           "date": "2026-12-17",
+          "low": 899.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 899.95,
+              "in_stock": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
           "low": 899.95,
           "merchants": 1,
           "in_stock_merchants": 1,
@@ -70589,7 +72366,7 @@
         "MPN": "JBLBAR1000M2BLKAM"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 899.95,
       "high_ever": 899.95,
       "points": [
@@ -70982,6 +72759,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 899.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 899.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -70996,7 +72786,7 @@
         "MPN": "SA-RS8"
       },
       "first_ranked_date": "2026-11-19",
-      "days_with_data": 29,
+      "days_with_data": 30,
       "low_ever": 399.99,
       "high_ever": 399.99,
       "points": [
@@ -71376,6 +73166,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Sony",
+              "price": 399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -71390,7 +73193,7 @@
         "MPN": "910-005469"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 64.99,
       "high_ever": 64.99,
       "points": [
@@ -71783,6 +73586,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 64.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 64.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -71797,7 +73613,7 @@
         "SKU": "K8M-J3"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 124.99,
       "high_ever": 124.99,
       "points": [
@@ -72190,6 +74006,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 124.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "MechanicalKeyboards.com",
+              "price": 124.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -72204,7 +74033,7 @@
         "MPN": "939-002126"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 399.99,
       "high_ever": 399.99,
       "points": [
@@ -72597,6 +74426,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -72611,7 +74453,7 @@
         "MPN": "RZ01-04630100-R3U1"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 104.99,
       "high_ever": 104.99,
       "points": [
@@ -73004,6 +74846,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 104.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 104.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -73018,7 +74873,7 @@
         "MPN": "920-012423"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 159.99,
       "high_ever": 159.99,
       "points": [
@@ -73411,6 +75266,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 159.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 159.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -73425,7 +75293,7 @@
         "MPN": "981-001262"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 229.99,
       "high_ever": 229.99,
       "points": [
@@ -73818,6 +75686,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 229.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 229.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -73832,7 +75713,7 @@
         "MPN": "HW-LS60D/ZA"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 399.99,
       "high_ever": 399.99,
       "points": [
@@ -74186,6 +76067,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Samsung",
+              "price": 399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -74200,7 +76094,7 @@
         "MPN": "BEEABU2AA"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 24.99,
       "high_ever": 24.99,
       "points": [
@@ -74593,6 +76487,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 24.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Nintendo Store",
+              "price": 24.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -74607,7 +76514,7 @@
         "MPN": "010-02751-00"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 699.99,
       "high_ever": 699.99,
       "points": [
@@ -75000,6 +76907,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 699.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Garmin",
+              "price": 699.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -75014,7 +76934,7 @@
         "MPN": "A3871Z11"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 179.99,
       "high_ever": 179.99,
       "points": [
@@ -75407,6 +77327,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 179.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 179.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -75421,7 +77354,7 @@
         "MPN": "MB16ACV"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 189.0,
       "high_ever": 189.0,
       "points": [
@@ -75814,6 +77747,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 189.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 189.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -75828,7 +77774,7 @@
         "MPN": "S2725QC"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 249.99,
       "high_ever": 249.99,
       "points": [
@@ -76182,6 +78128,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 249.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 249.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -76196,7 +78155,7 @@
         "MPN": "FB424BKBK-US"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 99.95,
       "high_ever": 99.95,
       "points": [
@@ -76589,6 +78548,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 99.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -76603,7 +78575,7 @@
         "MPN": "981-000863"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 129.99,
       "high_ever": 129.99,
       "points": [
@@ -76996,6 +78968,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 129.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 129.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -77010,7 +78995,7 @@
         "MPN": "981-001256"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 99.99,
       "high_ever": 99.99,
       "points": [
@@ -77403,6 +79388,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 99.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -77417,7 +79415,7 @@
         "MPN": "8R2E6AA"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 49.99,
       "high_ever": 49.99,
       "points": [
@@ -77810,6 +79808,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 49.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "HP",
+              "price": 49.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -77824,7 +79835,7 @@
         "MPN": "939-002217"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 299.99,
       "high_ever": 299.99,
       "points": [
@@ -78217,6 +80228,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Abt",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -78231,7 +80255,7 @@
         "MPN": "010-03405-00"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 1049.99,
       "high_ever": 1049.99,
       "points": [
@@ -78624,6 +80648,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1049.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 1049.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -78638,7 +80675,7 @@
         "MPN": "VG27AQ3A"
       },
       "first_ranked_date": "2026-11-18",
-      "days_with_data": 30,
+      "days_with_data": 31,
       "low_ever": 219.0,
       "high_ever": 219.0,
       "points": [
@@ -79031,6 +81068,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 219.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 219.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -79045,7 +81095,7 @@
         "MPN": "E210-ST-BK-US"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 89.99,
       "high_ever": 89.99,
       "points": [
@@ -79399,6 +81449,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 89.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 89.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -79413,7 +81476,7 @@
         "MPN": "S803-ST-GY-US"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 77.95,
       "high_ever": 77.95,
       "points": [
@@ -79767,6 +81830,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 77.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Shokz",
+              "price": 77.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -79781,7 +81857,7 @@
         "MPN": "E10G1US1BLK"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 179.0,
       "high_ever": 179.0,
       "points": [
@@ -80135,6 +82211,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 179.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 179.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -80149,7 +82238,7 @@
         "MPN": "ARCG2US1BLK"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 849.0,
       "high_ever": 849.0,
       "points": [
@@ -80503,6 +82592,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 849.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 849.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -80517,7 +82619,7 @@
         "MPN": "1009077"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 199.99,
       "high_ever": 199.99,
       "points": [
@@ -80871,6 +82973,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 199.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -80885,7 +83000,7 @@
         "MPN": "TBS-2104-05"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 249.99,
       "high_ever": 249.99,
       "points": [
@@ -81239,6 +83354,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 249.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 249.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -81253,7 +83381,7 @@
         "MPN": "700365"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 299.99,
       "high_ever": 299.99,
       "points": [
@@ -81607,6 +83735,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -81621,7 +83762,7 @@
         "MPN": "MFEA4LL/A"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 95.99,
       "high_ever": 95.99,
       "points": [
@@ -81975,6 +84116,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 95.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 95.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -81989,7 +84143,7 @@
         "MPN": "HW-LS50H/ZA"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 299.99,
       "high_ever": 299.99,
       "points": [
@@ -82343,6 +84497,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -82357,7 +84524,7 @@
         "MPN": "CHDHF-132-AT"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 199.0,
       "high_ever": 199.0,
       "points": [
@@ -82711,6 +84878,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 199.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -82725,7 +84905,7 @@
         "MPN": "CP.OS.00000302.01"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 466.0,
       "high_ever": 466.0,
       "points": [
@@ -83079,6 +85259,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 466.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 466.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -83093,7 +85286,7 @@
         "MPN": "83Q70068US"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 1249.99,
       "high_ever": 1249.99,
       "points": [
@@ -83447,6 +85640,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1249.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 1249.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -83461,7 +85667,7 @@
         "MPN": "MAG321UPQDOLED"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 569.99,
       "high_ever": 569.99,
       "points": [
@@ -83815,6 +86021,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 569.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 569.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -83829,7 +86048,7 @@
         "MPN": "988-000567"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 89.99,
       "high_ever": 89.99,
       "points": [
@@ -84183,6 +86402,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 89.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 89.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -84197,7 +86429,7 @@
         "MPN": "21ST0008US"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 1217.5,
       "high_ever": 1217.5,
       "points": [
@@ -84551,6 +86783,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1217.5,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 1217.5,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -84565,7 +86810,7 @@
         "MPN": "CP.OS.00000441.02"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 417.99,
       "high_ever": 417.99,
       "points": [
@@ -84919,6 +87164,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 417.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Abt",
+              "price": 417.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -84933,7 +87191,7 @@
         "MPN": "LS32FM703UNXZA"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 299.99,
       "high_ever": 299.99,
       "points": [
@@ -85287,6 +87545,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -85301,7 +87572,7 @@
         "MPN": "83GH000AUS"
       },
       "first_ranked_date": "2026-11-21",
-      "days_with_data": 27,
+      "days_with_data": 28,
       "low_ever": 699.0,
       "high_ever": 699.0,
       "points": [
@@ -85655,6 +87926,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 699.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 699.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -85669,7 +87953,7 @@
         "MPN": "E320-ST-BK-US"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 139.95,
       "high_ever": 139.95,
       "points": [
@@ -86010,6 +88294,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 139.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 139.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -86024,7 +88321,7 @@
         "MPN": "MUW23LL/A"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 99.99,
       "high_ever": 99.99,
       "points": [
@@ -86365,6 +88662,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 99.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 99.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -86379,7 +88689,7 @@
         "MPN": "HKSOUNDSTK5WAM2"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 279.95,
       "high_ever": 279.95,
       "points": [
@@ -86720,6 +89030,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 279.95,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 279.95,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -86734,7 +89057,7 @@
         "MPN": "010-02980-00"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 499.99,
       "high_ever": 499.99,
       "points": [
@@ -87075,6 +89398,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 499.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 499.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -87089,7 +89425,7 @@
         "MPN": "973-004-000"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 199.0,
       "high_ever": 199.0,
       "points": [
@@ -87430,6 +89766,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 199.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -87444,7 +89793,7 @@
         "MPN": "MF0J4LW/A"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 549.0,
       "high_ever": 549.0,
       "points": [
@@ -87785,6 +90134,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 549.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 549.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -87799,7 +90161,7 @@
         "MPN": "QN65S90HAEXZA"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 1399.99,
       "high_ever": 1399.99,
       "points": [
@@ -88130,6 +90492,19 @@
         },
         {
           "date": "2026-12-17",
+          "low": 1399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 1399.99,
+              "in_stock": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
           "low": 1399.99,
           "merchants": 1,
           "in_stock_merchants": 1,
@@ -88154,7 +90529,7 @@
         "MPN": "OLED65C6PUA"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 1399.99,
       "high_ever": 1399.99,
       "points": [
@@ -88495,6 +90870,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1399.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 1399.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -88509,7 +90897,7 @@
         "MPN": "HW-Q990H/ZA"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 1497.99,
       "high_ever": 1497.99,
       "points": [
@@ -88850,6 +91238,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1497.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Best Buy",
+              "price": 1497.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -88864,7 +91265,7 @@
         "MPN": "JBLSB580BLKAM"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 199.0,
       "high_ever": 199.0,
       "points": [
@@ -89205,6 +91606,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 199.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Walmart",
+              "price": 199.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -89219,7 +91633,7 @@
         "MPN": "LS43FM702UNXZA"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 399.99,
       "high_ever": 499.99,
       "points": [
@@ -89652,6 +92066,24 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 399.99,
+          "merchants": 2,
+          "in_stock_merchants": 2,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 399.99,
+              "in_stock": true
+            },
+            {
+              "merchant": "Samsung",
+              "price": 499.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -89666,7 +92098,7 @@
         "MPN": "83RU0006US"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 4949.0,
       "high_ever": 4949.0,
       "points": [
@@ -90007,6 +92439,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 4949.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Adorama",
+              "price": 4949.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -90021,7 +92466,7 @@
         "MPN": "LAC16250-7469BLU-PUS"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 1549.0,
       "high_ever": 1549.0,
       "points": [
@@ -90362,6 +92807,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 1549.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 1549.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -90376,7 +92834,7 @@
         "MPN": "CP.OS.00000377.01"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 319.0,
       "high_ever": 319.0,
       "points": [
@@ -90717,6 +93175,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 319.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 319.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -90731,7 +93202,7 @@
         "MPN": "CP.OS.00000301.01"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 373.0,
       "high_ever": 373.0,
       "points": [
@@ -91072,6 +93543,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 373.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 373.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -91086,7 +93570,7 @@
         "MPN": "CP.MA.00000838.03"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 759.0,
       "high_ever": 759.0,
       "points": [
@@ -91427,6 +93911,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 759.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 759.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -91441,7 +93938,7 @@
         "MPN": "CP.FP.00000270.01"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 259.0,
       "high_ever": 259.0,
       "points": [
@@ -91782,6 +94279,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 259.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 259.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -91796,7 +94306,7 @@
         "MPN": "CINSAAHA_X501"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 439.99,
       "high_ever": 439.99,
       "points": [
@@ -92137,6 +94647,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 439.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 439.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -92151,7 +94674,7 @@
         "MPN": "CINSABXA-X601"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 629.99,
       "high_ever": 629.99,
       "points": [
@@ -92492,6 +95015,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 629.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 629.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -92506,7 +95042,7 @@
         "MPN": "CINSAATA_GO3S13"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 299.99,
       "high_ever": 299.99,
       "points": [
@@ -92847,6 +95383,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 299.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 299.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -92861,7 +95410,7 @@
         "MPN": "BT8(W-3-PK)"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 699.99,
       "high_ever": 699.99,
       "points": [
@@ -93202,6 +95751,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 699.99,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 699.99,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -93216,7 +95778,7 @@
         "MPN": "BT10(W-1-PK)"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 346.0,
       "high_ever": 346.0,
       "points": [
@@ -93557,6 +96119,19 @@
               "in_stock": true
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "low": 346.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "B&H Photo",
+              "price": 346.0,
+              "in_stock": true
+            }
+          ]
         }
       ]
     },
@@ -93571,7 +96146,7 @@
         "MPN": "EP2-42276"
       },
       "first_ranked_date": "2026-11-22",
-      "days_with_data": 26,
+      "days_with_data": 27,
       "low_ever": 49.0,
       "high_ever": 49.0,
       "points": [
@@ -93902,6 +96477,19 @@
         },
         {
           "date": "2026-12-17",
+          "low": 49.0,
+          "merchants": 1,
+          "in_stock_merchants": 1,
+          "offers": [
+            {
+              "merchant": "Walmart",
+              "price": 49.0,
+              "in_stock": true
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
           "low": 49.0,
           "merchants": 1,
           "in_stock_merchants": 1,

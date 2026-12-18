@@ -11885,3 +11885,83 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 180 — 2026-12-18: Daily refresh — 48 moves, 21 page-confirmed, 25 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,112 raw
+  listings. Final snapshot (after verification rebuild) 2,376
+  offers / 512 models (prev 2,362 / 511); 48 moves, 413 new / 400
+  disappeared quotes; pairs 2,229 -> 2,242. Exclusions (final
+  rebuild): title-mismatch 6,336, known-bad 299, non-us/blocked
+  2,497, marketplace 317, prev-median-sanity 53. Pre-verification
+  diff was 68 moves (54 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-17: BrandsMart Switch 2 + WH-1000XM5 JSON 404, Beach
+  Camera Kraken V4 Pro 404, Silarius Buds3 FE bundle title, ShopCGX
+  Series X 404, Heart Rate Monitors USA vivoactive 6 404, Datavision
+  Tab S10 FE+ 404). Eight price moves, mostly a Keychron sale:
+  B39 $54.99 -> $46.74, B40 $49.99 -> $42.49, K2 HE Special and
+  K8 HE Special $139.99 -> $111.99, K2 Max $114.99 -> $86.24,
+  K8 Ultra 8K $119.99 -> $107.99, Q1 Max $229.99 -> $203.99;
+  Sony INZONE H5 Datavision $135 -> $140. Verified ranking
+  unchanged: 191 models, 212 matched. Site snapshot: 606 models,
+  2,572 offers, 533 models with offers.
+- Browser verification batch (54 rows over $5, three parallel
+  subagents, Walmart rows via connector): 21 CONFIRMED, 25
+  FALSIFIED (+25 KNOWN_BAD), 8 UNVERIFIED (CDW U4025QW and WB726
+  no price, NFM Studio Display / PRO X2 SuperStrike / Samys
+  MDR-7506 no price, Aeonfly Scope II color unprovable, Keychron
+  K2 Max / K3 Max variant unprovable). Confirmed incl. MacBook Pro
+  14 PROLED M5 Max Best Buy $4,299, PlayStation Portal Best Buy
+  $249.99, ULT Tower 10 Best Buy $749, PRO X2 SuperStrike
+  BrandsMart $129.99, Frame 4000D RS Best Buy $79.99 / Corsair
+  $89.99, Osmo Pocket 3 Uniquephoto $395, G502 X Lightspeed Lenovo
+  $99.99, Bose TV Speaker Target $259.99, Keychron Q1 HE / Q5 Max
+  Carbon Black $211.99, WH-1000XM4C Adorama $178, SoundLink Plus
+  Best Buy $179, Brio 500 B&H $123.49. Falsified highlights: B&H
+  Mac Studio Ultra $3,399 = M5 Max 48GB/1TB config; MelroseMac Mac
+  mini $1,599 upgraded config (base $899); Macy's PS5 $1,213.99 is
+  a 3-controller bundle at $1,238.99, Series S page $760.99 not
+  $833.99; Walmart Victus / Series S / XM5 / PartyBox 130 / Lift /
+  Vibe Buds 2 / Haste 2 Wireless / Cloud Stinger 2 marketplace
+  sellers; DJI Osmo Pocket 3 $495 = Creator Combo (standard $395);
+  G915 X B&H $129.99 Clicky switch; Keychron K2/K8 HE Special and
+  Q6 Max feed rows are White variants (Black at same price but
+  out of stock / still $239.99), K2 HE Best Buy and Q1 HE Best Buy
+  marketplace; ThinkPad T16 B&H Intel config; Oakley HSTN Scheels
+  Warm Grey; Solarisjapan Pro Controller non-US import.
+- Lowest-price analysis (final snapshot): 91 models changed lowest
+  price; 13 lost all Meta quotes, 14 gained.
+- Rotation: Apple patrol (subagent, page fetches). Coverage 57/57
+  verified on apple.com, no page blocked. No price changes and no
+  stock flips vs 2026-12-13: 54/57 sold new in stock, same 3
+  delisted (iPad mini A17 Pro, AirPods 4 ANC, Watch Ultra 3). All
+  16 Apple-merchant rows in the Dec 17 snapshot match live prices;
+  AirPods Max 2 Apple row missing from feed (live $549, feed gap);
+  10 zero-offer models live in stock. MPN flags unchanged: Magic
+  Keyboard Touch ID MXCK3LL/A 404 (live MJLY4LL/A $149), HomePod
+  MQJ73LL/A search-redirect (live MDEW4LL/A $349). List-only
+  candidates: AirPods 5 Wireless Charging Case $149, Vision Pro
+  $3,699, Magic Keyboard iPad Pro 11" $299. Next patrol: Sony.
+  MX Master 4 retailer hunt stays PAUSED. M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 18 (42 days, 6,885 points, 192
+  models). Dec 18 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). History tests re-pinned to Dec 18
+  (coverage end, days, XM5 days_with_data, history_points). Tests
+  66 passed. Eval: 606 models, 270 verified, 512 with quotes,
+  2,376 suspected.
+- Watch items: surfaced next-lowest feed rows unverified (Mac
+  Studio Ultra B&H $3,799, Victus Walmart $2,119, Series S Macy's
+  $955.99 / Walmart $748, K8 HE Keychron $159.99, CDW U4025QW
+  $4,219.99 and Studio Display NFM $1,385.99 unverified rows kept
+  in snapshot); BrandsMart identified endpoints 404 (Switch 2,
+  XM5) — pinned variants may need re-pinning, catalog untouched;
+  PS5 Pro Macy's UPC decision still awaits user nod; Kindle pin
+  unchanged (B0CFPL6CFY); Magic Keyboard Touch ID + HomePod 2 MPN
+  flags await identifier re-check; Nothing Headphone (1) Pro
+  catalog naming flag from patrol; new Macs suspected-only until
+  identified collection reaches them.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
