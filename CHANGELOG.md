@@ -71,6 +71,28 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-19: 28 price moves after verification
+  rebuild (pre-verification 52 moves, 42 over $5), 467 new quotes,
+  491 disappeared; snapshot 2,352 offers, 506 models with quotes
+  (prev 2,376 / 512). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,102 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set as 2026-12-18 incl.
+  BrandsMart Switch 2 / WH-1000XM5 JSON 404), zero price moves;
+  verified ranking unchanged (191 models, 212 matched).
+  Page-confirmed (11 of 42 rows over $5): MDR-MV1 Uniquephoto
+  $418 -> $199 (discontinued), Echo Show 8 Best Buy $99.99, ROG
+  Strix Scope II 96 Black ASUS $109.99, Endurance Race 2 Scheels
+  $49.95, G733 Best Buy $89.99, Ray-Ban Meta Gen 2 Meta $284.25
+  (out of stock), PRO X2 SuperStrike Abt $129.99, Brio 500 Staples
+  $123.49. Falsified (+29 KNOWN_BAD; 2 unverified): Sam's Studio
+  Display $2,299 nano-texture option, B&H Mac Studio Ultra $3,499
+  M5 Max config, B&H Mac mini M6 $1,199 16GB config, marketplace
+  sellers behind Best Buy / Walmart rows (Quest 3S, Buds3 Pro,
+  Watch Ultra2, Victus, Series X/S), Alarmo $33.49 Mario clock,
+  AirPods Pro 3 Walmart $227 vs page $149. Sony patrol: 22/55
+  fresh price evidence, DualSense Edge $169 -> $199 confirmed,
+  no MPN flags; list-only candidates noted, none added. Price
+  history 43 days / 7,076 points; tests 66 passed.
 - Daily refresh 2026-12-18: 48 price moves after verification
   rebuild (pre-verification 68 moves, 54 over $5), 413 new quotes,
   400 disappeared; snapshot 2,376 offers, 512 models with quotes

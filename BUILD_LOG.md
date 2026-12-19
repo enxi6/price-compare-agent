@@ -11965,3 +11965,79 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 181 — 2026-12-19: Daily refresh — 28 moves, 11 page-confirmed, 29 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,102 raw
+  listings. Final snapshot (after verification rebuild) 2,352
+  offers / 506 models (prev 2,376 / 512); 28 moves, 467 new / 491
+  disappeared quotes; pairs 2,242 -> 2,218. Exclusions (final
+  rebuild): title-mismatch 6,373, known-bad 306, non-us/blocked
+  2,469, marketplace 319, prev-median-sanity 57. Pre-verification
+  diff was 52 moves (42 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-18: BrandsMart Switch 2 + WH-1000XM5 JSON 404, Beach
+  Camera Kraken V4 Pro 404, Silarius Buds3 FE bundle title, ShopCGX
+  Series X 404, Heart Rate Monitors USA vivoactive 6 404, Datavision
+  Tab S10 FE+ 404). Zero price moves vs 2026-12-18. Verified ranking
+  unchanged: 191 models, 212 matched. Site snapshot: 606 models,
+  2,554 offers, 526 models with offers.
+- Browser verification batch (42 rows over $5, three parallel
+  subagents, Walmart rows via connector): 11 CONFIRMED, 29
+  FALSIFIED (+29 KNOWN_BAD), 2 UNVERIFIED (Sam's Club HW-QS700F
+  robot-blocked, BJ's WH-CH720N no price on page). Confirmed:
+  MDR-MV1 Uniquephoto $199 (discontinued/out of stock), Echo Show 8
+  Best Buy $99.99, ROG Strix Scope II 96 Black ASUS $109.99,
+  Endurance Race 2 Scheels $49.95, G733 Best Buy $89.99, Ray-Ban
+  Meta Gen 2 Meta $284.25 (out of stock), 35W adapter Adorama $69,
+  PRO X2 SuperStrike Abt $129.99, Sport Open Earbuds Bose $149,
+  Surface Slim Pen 2 B&H $119, Brio 500 Staples $123.49. Falsified
+  highlights: Sam's Studio Display $2,299 = nano-texture
+  tilt-&-height option; B&H Mac Studio Ultra $3,499 = M5 Max
+  64GB/512GB; B&H Mac mini M6 24GB $1,199 = 16GB/512GB/10GbE;
+  marketplace sellers behind Best Buy (Quest 3S 256GB/128GB, Buds3
+  Pro, Watch Ultra2, IdeaPad, OmniBook, Switch Lite Blue) and
+  Walmart (Victus upgraded config, Series X, Series S, Quest 3S
+  128GB, PartyBox Encore, Cetra Open, Cloud Alpha, Bar 1300XMK2
+  bundle) rows; Alarmo $33.49 = Paladone Mario clock; AirPods Pro 3
+  Walmart $227 vs page $149; Scope II White $109.99 = Black part;
+  Tune Flex 2 $69.95 Black vs page $49.95 White; Cloud III $99.99 =
+  wired; Pop Keys $64.99 = Blast Yellow Target Plus; Astro A50
+  $229.99 = White; Approach S44 $299.99 = struck list (sells
+  $249.99); Kindle Colorsoft Macy's Graphite; Oakley HSTN Nordstrom
+  $399 vs $299.25–$319.20; Series S Macy's page $781.99 not $780.99.
+- Lowest-price analysis (final snapshot): 97 models changed lowest
+  price; 18 lost all Meta quotes, 12 gained.
+- Rotation: Sony patrol (subagent, page fetches). Coverage 22/55
+  with fresh price evidence (Sony page crawls, PlayStation Direct);
+  33/55 unverified on current Sony-direct price, per-item stock
+  unverified, no delisting confirmed. One confirmed change vs
+  2026-12-14 patrol: DualSense Edge $169 sale -> $199 (deal ended
+  2026-12-14 as flagged). Flagged unresolved: BRAVIA Theatre Bar 9,
+  ULT Tower 10, INZONE M10S Sony-direct prices. No MPN flags.
+  List-only candidates: WH-CH730N $98, BRAVIA Theater Bar 5 /
+  System 6 / Bar 7+Sub 7 / Theater Quad, INZONE M10S II / M9 II /
+  H6 Air, 1000X THE COLLEXION, ULT TOWER 9AC, DualSense colour
+  variants. Next patrol: Nintendo. MX Master 4 retailer hunt stays
+  PAUSED. M6 UPC resolved 2026-11-07. DualSense White UPC: no new
+  evidence.
+- Price history: rebuild added Dec 19 (43 days, 7,076 points, 192
+  models). Dec 19 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). History tests re-pinned to Dec 19
+  (coverage end, days, XM5 days_with_data, history_points). Tests
+  66 passed. Eval: 606 models, 270 verified, 506 with quotes,
+  2,352 suspected.
+- Watch items: surfaced next-lowest feed rows unverified (Victus
+  Walmart $1,999, Series S Macy's $902.99 / Walmart $733, Buds3 Pro
+  Best Buy $179, Quest 3S 256GB Best Buy $635; HW-QS700F Sam's $599
+  and WH-CH720N BJ's $129.99 unverified rows kept in snapshot);
+  BrandsMart identified endpoints 404 (Switch 2, XM5) — pinned
+  variants may need re-pinning, catalog untouched; PS5 Pro Macy's
+  UPC decision still awaits user nod; Kindle pin unchanged
+  (B0CFPL6CFY); Magic Keyboard Touch ID + HomePod 2 MPN flags await
+  identifier re-check; Nothing Headphone (1) Pro catalog naming
+  flag from patrol; new Macs suspected-only until identified
+  collection reaches them.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
