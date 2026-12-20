@@ -12041,3 +12041,91 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 182 — 2026-12-20: Daily refresh — 56 moves, 21 page-confirmed, 38 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,112 raw
+  listings. Final snapshot (after verification rebuild) 2,313
+  offers / 508 models (prev 2,352 / 506); 56 moves, 378 new / 409
+  disappeared quotes; pairs 2,218 -> 2,187. Exclusions (final
+  rebuild): title-mismatch 6,409, known-bad 307, non-us/blocked
+  2,494, marketplace 319, prev-median-sanity 56. Pre-verification
+  diff was 91 moves (75 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-19: BrandsMart Switch 2 + WH-1000XM5 JSON 404, Beach
+  Camera Kraken V4 Pro 404, Silarius Buds3 FE bundle title, ShopCGX
+  Series X 404, Heart Rate Monitors USA vivoactive 6 404, Datavision
+  Tab S10 FE+ 404). Five moves vs 2026-12-19: Alloy Rise 75
+  $169.99 -> $99.99, QuadCast 2 S $119 -> $199.99, OMEN OLED 27q
+  $399.99 -> $499.99, Edge 1050 Beach Camera $599.99 -> $679.99,
+  Cloud III S $129.49 -> $129.99. Verified ranking unchanged: 191
+  models, 212 matched. Site snapshot: 606 models, 2,518 offers,
+  527 models with offers.
+- Browser verification batch (75 rows over $5, three parallel
+  subagents, Walmart rows via connector): 21 CONFIRMED, 38
+  FALSIFIED (+38 KNOWN_BAD), 16 UNVERIFIED (incl. 5x 429 not
+  retried). Confirmed: PROLED MacBook Pro 14 M5 Max NFM $4,298,
+  Cloud Alpha Wireless HyperX $108.99, Alloy Rise 75 $99.99,
+  QuadCast 2 S $199.99 (HP + HyperX), tactix 8 Houseofscuba
+  $1,299.99, Cobra Pro Tecisoft $523.65, Cloud Alpha 2 HyperX
+  $249.99, Bose TV Speaker Target $299.99, Viper V3 HyperSpeed B&H
+  $42.99, G335 Ultimateears $44.99, Cloud III S Best Buy $149.99,
+  HP 920 mouse $114.99, Pulsefire Haste 2 Core $49.99, AeroFit 2
+  Target $79.99, Cloud Stinger 2 Core $29.99, Fitbit Inspire 3
+  Lenovo $69.95, Access Controller Best Buy $89.99, Ray-Ban Meta
+  Gen 2 Meta $306.75, Kraken V4 Best Buy $159.99, G733 Best Buy
+  $79.99. Falsified highlights: marketplace sellers behind Best Buy
+  (Lifestyle Ultra $2,346 Adorama, HW-Q600F $397.99, Echo Show 8
+  $181.99, Buds3 Pro $199, A50 X $354.99, Bose TV Speaker $299,
+  Beats Studio Buds+ $162.60, Kraken V4 X $97.74), Walmart (Victus
+  $1,399 upgraded config, Series X $1,125 Digital White, Series S
+  $720, Music Frame $197.99, Tab S11 Ultra $1,143.97 Latin-America
+  model, ROG Delta II White $263.35 black specs, Cobra $29.99,
+  BlackWidow $139.99, Joy-Con 2 grip $21.94 third-party grip,
+  Skullcandy $223.19 wrong color) and Target (ULT WEAR $135.99
+  Target Plus); DJI Mini 5 Pro $869 = Macau store (US $679);
+  Switch OLED Neon Nintendo $109.99 = White-set page $349.99;
+  ThinkPad T14 CDW $3,481.99 wrong MPN; OmniBook HP $529.99 wrong
+  variant; BlackShark V3 Pro Best Buy $175.99 Xbox version;
+  Huntsman V3 Pro Walmart $184.99 Tenkeyless, BrandsMart $219.99
+  8KHz model; QuadCast 2 HP $199.99 = QuadCast 2 S page; Cloud III
+  S HyperX $149.99 = White-Pink (Black-Red $129.99); Magic Trackpad
+  Expercom $149 = black MXKA3AM/A; Magic Keyboard Best Buy $161.99
+  model MXK73LL/A vs catalog MJM64LL/A (possible catalog MPN flag);
+  PS5 Macy's $1,293.99 = 3-controller bundle; Watch7 Watchband
+  $199.99 ships from Berlin.
+- Lowest-price analysis (final snapshot): 91 models changed lowest
+  price; 11 lost all Meta quotes, 13 gained.
+- Rotation: Nintendo patrol (subagent, page fetches). Coverage
+  16/18 verified, zero price changes vs 2026-12-15; Switch OLED
+  White/Neon and Switch (original) Neon JSON-LD stock flipped
+  OutOfStock -> InStock (restock vs JSON-LD volatility unresolved,
+  unconfirmed); Switch Lite Turquoise + Switch Pro Controller still
+  OutOfStock; 2 carrying cases still unverified (no US product
+  page); Alarmo Black variant still unconfirmable. No MPN flags.
+  List-only candidates: Switch 2 bundles, Joy-Con 2 Light
+  Purple/Light Green and Blue/Light Yellow $99.99. Next patrol:
+  Logitech. MX Master 4 retailer hunt stays PAUSED. M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 20 (44 days, 7,267 points, 192
+  models). Dec 20 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). History tests re-pinned to Dec 20
+  (coverage end, days, XM5 days_with_data, history_points). Tests
+  66 passed. Eval: 606 models, 270 verified, 508 with quotes,
+  2,313 suspected.
+- Watch items: surfaced next-lowest feed rows unverified (OmniBook
+  HP $759.99, Music Frame Walmart $224.99, Series S Walmart
+  $768.99; BJ's Tune 520BT $219.99 and Crutchfield Technics
+  $299.99 unverified rows kept in snapshot); Magic Keyboard Touch
+  ID catalog MPN flag (Best Buy page MXK73LL/A vs catalog
+  MJM64LL/A) joins the existing MPN re-check queue; BrandsMart
+  identified endpoints 404 (Switch 2, XM5) — pinned variants may
+  need re-pinning, catalog untouched; PS5 Pro Macy's UPC decision
+  still awaits user nod; Kindle pin unchanged (B0CFPL6CFY); Magic
+  Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check; Nothing Headphone (1) Pro catalog naming flag from
+  patrol; new Macs suspected-only until identified collection
+  reaches them.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

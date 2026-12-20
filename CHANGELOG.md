@@ -71,6 +71,32 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-20: 56 price moves after verification
+  rebuild (pre-verification 91 moves, 75 over $5), 378 new quotes,
+  409 disappeared; snapshot 2,313 offers, 508 models with quotes
+  (prev 2,352 / 506). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,112 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set as 2026-12-19 incl.
+  BrandsMart Switch 2 / WH-1000XM5 JSON 404), 5 moves (HyperX
+  Alloy Rise 75 $169.99 -> $99.99, QuadCast 2 S $119 -> $199.99,
+  OMEN OLED 27q $399.99 -> $499.99, Garmin Edge 1050 Beach Camera
+  $599.99 -> $679.99, Cloud III S $129.49 -> $129.99); verified
+  ranking unchanged (191 models, 212 matched). Page-confirmed
+  (21 of 75 rows over $5): PROLED MacBook Pro 14 M5 Max NFM
+  $4,298, HyperX Cloud Alpha Wireless $108.99, Alloy Rise 75
+  $99.99, QuadCast 2 S $199.99 (HP + HyperX), tactix 8 Houseofscuba
+  $1,299.99, Cobra Pro Tecisoft $523.65, Fitbit Inspire 3 Lenovo
+  $69.95, Access Controller Best Buy $89.99, G733 Best Buy $79.99.
+  Falsified (+38 KNOWN_BAD; 16 unverified): marketplace sellers
+  behind Best Buy / Walmart / Target rows (Lifestyle Ultra, HW-Q600F,
+  Victus, Series X/S, Buds3 Pro, ULT WEAR), DJI Mini 5 Pro $869
+  Macau store, Switch OLED Neon Nintendo $109.99 White-set page,
+  Tab S11 Ultra Walmart Latin-America model, Magic Trackpad
+  Expercom black variant. Nintendo patrol: 16/18 verified, zero
+  price changes vs 2026-12-15, 3 Switch-1 systems JSON-LD stock
+  flipped to InStock (unconfirmed), 2 carrying cases still
+  unverified, no MPN flags; list-only candidates noted, none
+  added. Price history 44 days / 7,267 points; tests 66 passed.
 - Daily refresh 2026-12-19: 28 price moves after verification
   rebuild (pre-verification 52 moves, 42 over $5), 467 new quotes,
   491 disappeared; snapshot 2,352 offers, 506 models with quotes
