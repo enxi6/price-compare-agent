@@ -71,6 +71,33 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-21: 61 price moves after verification
+  rebuild (pre-verification 91 moves, 79 over $5), 422 new quotes,
+  421 disappeared; snapshot 2,330 offers, 508 models with quotes
+  (prev 2,313 / 508). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,054 raw listings. Identified stream: 67
+  models, 77 offers, 8 skipped (previous 7 plus Meta Quest 3s
+  Beach Camera JSON 404), 3 moves (Bose SoundLink Max Beach
+  Camera $299 -> $289, LinkBuds Clip Datavision $159 -> $165,
+  WH-1000XM5 Focus Camera $248 -> $348); verified ranking
+  unchanged (191 models, 212 matched). Page-confirmed (23 of 79
+  rows over $5): Mac Studio M5 Max B&H $2,249, Zenbook A14 ASUS
+  $1,199.99, Odyssey G9 G91F B&H $999.99, HW-Q600F Lowes $600,
+  LG C6 65 $1,499.99 (B&H + RC Willey), G502 X Lenovo $39.99,
+  G502 HERO B&H $39.99, BlackShark V3 Pro Razer $219.99.
+  Falsified (+36 KNOWN_BAD; 20 unverified): marketplace sellers
+  behind Best Buy / Walmart rows (Pixel Watch 4, Series X/S,
+  G733, Pulsefire Haste 2, SoundLink Max, DualSense), wrong
+  variants (Mac Studio Ultra row = M5 Max page, Mac mini Expercom
+  32GB/512GB, MX Brio Graphite rows = Black 960-001558, Kraken
+  V4 row = V4 X page, Huntsman row = Tenkeyless), Pencil Pro
+  DraftKings points price. Logitech patrol: 40/42 verified at
+  logitech.com, 5 price changes vs 2026-12-16 (PRO X2
+  SUPERSTRIKE $149.99 -> $129.99, G502 X wired $49.99 -> $39.99
+  still sold out, MX Keys S $109.99 -> $129.99, MX Brio $159.99
+  -> $199.99, Zone Vibe 125 -> $129.99), G502 X LIGHTSPEED sold
+  out flip, no MPN flags; list-only candidates noted, none
+  added. Price history 45 days / 7,458 points; tests 66 passed.
 - Daily refresh 2026-12-20: 56 price moves after verification
   rebuild (pre-verification 91 moves, 75 over $5), 378 new quotes,
   409 disappeared; snapshot 2,313 offers, 508 models with quotes

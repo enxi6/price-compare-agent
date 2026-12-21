@@ -12129,3 +12129,92 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 183 — 2026-12-21: Daily refresh — 61 moves, 23 page-confirmed, 36 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,054 raw
+  listings. Final snapshot (after verification rebuild) 2,330
+  offers / 508 models (prev 2,313 / 508); 61 moves, 422 new / 421
+  disappeared quotes; pairs 2,187 -> 2,188. Exclusions (final
+  rebuild): title-mismatch 6,305, known-bad 316, non-us/blocked
+  2,513, marketplace 327, prev-median-sanity 54. Pre-verification
+  diff was 91 moves (79 over $5).
+- Identified stream: 67 models, 77 offers, 8 skipped (previous 7
+  plus Meta Quest 3s @ Meta Store Official — Beach Camera JSON
+  404; BrandsMart Switch 2 + WH-1000XM5, Beach Camera Kraken V4
+  Pro, Silarius Buds3 FE bundle title, ShopCGX Series X, Heart
+  Rate Monitors USA vivoactive 6, Datavision Tab S10 FE+ still
+  skipped). Three moves vs 2026-12-20: Bose SoundLink Max Beach
+  Camera $299 -> $289, LinkBuds Clip Datavision $159 -> $165,
+  WH-1000XM5 Focus Camera $248 -> $348. Verified ranking
+  unchanged: 191 models, 212 matched. Site snapshot: 606 models,
+  2,531 offers, 526 models with offers.
+- Browser verification batch (79 rows over $5, three parallel
+  subagents, Walmart rows via connector): 23 CONFIRMED, 36
+  FALSIFIED (+36 KNOWN_BAD), 20 UNVERIFIED. Confirmed: Mac Studio
+  M5 Max B&H $2,249, Odyssey G73SH Walt's $699.99, Zenbook A14
+  ASUS $1,199.99, Odyssey G9 G91F B&H $999.99, HW-Q600F Lowes
+  $600, LG C6 65 $1,499.99 (B&H + RC Willey), INZONE H3 Focus
+  Camera $118, G502 X Lenovo $39.99, Superlight 2 DEX Focus Camera
+  $129.99, Mac mini M6 24GB/512GB B&H $1,299, BlackShark V3 Pro
+  Razer $219.99, G502 HERO B&H $39.99, WF-C510 Focus Camera $68,
+  Era 100 BrandsMart $179, M70F 43 Beach Camera $379.99,
+  BlackShark V3 Razer $129.99, K950 Focus Camera $69.99, PartyBox
+  Stage 320 P.C. Richard $499.95, Harpe Ace Extreme ASUS $229.99,
+  TUF K3 Gen II ASUS $62.99, AW2725QF Staples $289.99, Cloud
+  Stinger 2 Core Target $29.99. Falsified highlights: marketplace
+  sellers behind Best Buy (Pixel Watch 4 $227.96 Merchant Expo,
+  G733 $126 Esquared, Pulsefire Haste 2 $59.99 HP Inc, SoundLink
+  Max $289 Beach Camera) and Walmart (Series X $1,049.99 Ozeal,
+  Music Frame $297.99, PRO X3 $374.04, Series S $748, Scope II 96
+  $181.90 SPOGLINK x2, Venu 3 $289.99, AeroFit 2 $79.99
+  AnkerDirect, DualSense $74 6AVE, MX Anywhere 3S $74.97 Rose /
+  Newegg, Watch7 $227.88); wrong variants (Mac Studio Ultra
+  $2,249 = M5 Max page, Mac mini Expercom $1,424 = 32GB/512GB,
+  Crusher Evo $229.99 = Crusher 720 Leopard, ROG Azoth $172.99 =
+  Moonlight White, K8 HE $159.99 = All-Wood, Keris II Ace White
+  $109.99 = black part, MX Brio Graphite $199.99 Logitech /
+  $189.99 Abt = Black 960-001558, Magic Mouse Expercom $99 =
+  black MXK63AM/A, Kraken V4 $59.99 = V4 X page, Kraken V4 X
+  $59.99 wrong MPN, Huntsman $149.99 = Tenkeyless, ULT Field 3
+  $179.98 = Off-White bundle, Prime Power Bank $205.98 = bag
+  combo, MX Master 4 Sweetwater $119.99 = Black variant);
+  Pencil Pro DraftKings $154 = Crown Cash points; Endurance Race
+  2 Scheels $89.95 = struck list (actual $49.95), Liberty 5 Pro
+  Abt $169.99 = Comp. Value (actual $129.99), POP Keys Lenovo
+  $99.99 = actual $79.99, Instinct 3 Dick's $349.99 vs page
+  $399.99-$449.99.
+- Lowest-price analysis (final snapshot): 100 models changed
+  lowest price; 13 lost all Meta quotes, 13 gained.
+- Rotation: Logitech patrol (subagent, page fetches). Coverage
+  40/42 verified at logitech.com/en-us, no blocks; K380 still not
+  found, PRO X3 headset still unverified. Five price changes vs
+  2026-12-16: PRO X2 SUPERSTRIKE $149.99 -> $129.99, G502 X wired
+  $49.99 -> $39.99 (still sold out), MX Keys S Pale Grey $109.99
+  -> $129.99, MX Brio Graphite $159.99 -> $199.99 (Daily Deal
+  ended; note feed rows for this model pointed at the Black page
+  and were falsified, patrol MPN-pinned price stands), Zone Vibe
+  125 range -> $129.99 exact. Stock flip: G502 X LIGHTSPEED Black
+  $99.99 -> Sold Out Temporarily. No MPN flags. List-only
+  candidates: G305 X SUPERLIGHT $59.99, PRO X3 SUPERSTRIKE mouse
+  $199.99, plus carryover index candidates. Next patrol: small
+  brands. MX Master 4 retailer hunt stays PAUSED. M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 21 (45 days, 7,458 points, 192
+  models). Dec 21 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). History tests re-pinned to Dec 21
+  (coverage end, days, XM5 days_with_data, history_points). Tests
+  66 passed. Eval: 606 models, 270 verified, 508 with quotes,
+  2,330 suspected.
+- Watch items: Meta Quest 3s identified endpoint now 404 (Beach
+  Camera) — pinned variant may need re-pinning, catalog untouched;
+  BrandsMart identified endpoints still 404 (Switch 2, XM5);
+  Magic Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check; PS5 Pro Macy's UPC decision still awaits user nod;
+  Nothing Headphone (1) Pro catalog naming flag from patrol; new
+  Macs suspected-only until identified collection reaches them;
+  20 unverified feed rows kept in snapshot (incl. Crutchfield C6
+  $1,499.99 stale crawl, Keris II Ace Black ASUS $109.99).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
