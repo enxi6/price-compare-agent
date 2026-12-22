@@ -71,6 +71,39 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-22: 35 price moves after verification
+  rebuild (pre-verification 56 moves, 46 over $5), 428 new quotes,
+  379 disappeared; snapshot 2,372 offers, 513 models with quotes
+  (prev 2,330 / 508). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,114 raw listings. Identified stream: 67
+  models, 77 offers, 8 skipped (same set), 0 moves; verified
+  ranking unchanged (191 models, 212 matched). Page-confirmed
+  (12 of 46 rows over $5): Mac Studio M5 Max Costco $2,449.99
+  (JSON-LD OutOfStock), ULT Tower 5 NFM $449.99, Charge 6
+  T-Mobile $199.99, HS80 MAX Corsair $149.99, Ray-Ban Meta Gen 2
+  Meta $284.25 (OutOfStock), BlackShark V3 Electronic Express
+  $129.99, MX Vertical B&H $89.99, Forerunner 570 Dick's
+  $549.99, Oakley Meta HSTN Best Buy $299, Fire TV Stick 4K Max
+  NFM $84.99, PRO X 2 Chatwindirect $238.99, G502 X P.C. Richard
+  $39.99 (OutOfStock). Falsified (+26 KNOWN_BAD; 8 unverified):
+  marketplace sellers behind Walmart / Best Buy / Macy's rows
+  (Series X/S, ULT Wear, Crusher ANC 2, Tour Pro 3, TUF M3 Gen
+  II, K950), wrong variants (Mac Studio M5 Max B&H row = 48GB/1TB
+  config, Mac Studio Ultra row = M5 Max page, Mac mini M6
+  24GB/512GB B&H row = 32GB/1TB, OmniBook 3 HP row = different
+  model, ULT Tower 9 NFM row = 9AC variant, Sleep A30 Eufy = no
+  Black colorway, MagGo Eufy = bundle, ZenWiFi BT10 B&H row =
+  1-pack, Cloud Alpha HyperX row = wired model, Boom 2 Anker row
+  = non-Phantom-Black variant, Scope II 96 White ASUS row =
+  Black RX model, 35W adapter Adorama wrong MPN), PS5 / PS5 Pro
+  Macy's bundles, Keris II Ace ASUS regular-price row, MacBook
+  Air 13 M5 Itsworthmore refurbished. Small-brands patrol: 24/34
+  verified, 5 confirmed changes vs 2026-12-17 (Hisense M7 75
+  Best Buy $499.99 -> $549.99, Shokz OpenFit 2 SE Costco $119.99
+  restock, LG C6 65 Best Buy anchor $1,399.99 -> $1,391.99,
+  Crusher Evo restock $99.99, Crusher ANC 2 Realtree EDGE Drab
+  out of stock); list-only candidates noted, none added. Price
+  history 46 days / 7,649 points; tests 66 passed.
 - Daily refresh 2026-12-21: 61 price moves after verification
   rebuild (pre-verification 91 moves, 79 over $5), 422 new quotes,
   421 disappeared; snapshot 2,330 offers, 508 models with quotes

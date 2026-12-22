@@ -12218,3 +12218,91 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 184 — 2026-12-22: Daily refresh — 35 moves, 12 page-confirmed, 26 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,114 raw
+  listings. Final snapshot (after verification rebuild) 2,372
+  offers / 513 models (prev 2,330 / 508); 35 moves, 428 new / 379
+  disappeared quotes; pairs 2,188 -> 2,237. Exclusions (final
+  rebuild): title-mismatch 6,301, known-bad 333, non-us/blocked
+  2,524, marketplace 320, prev-median-sanity 53. Pre-verification
+  diff was 56 moves (46 over $5).
+- Identified stream: 67 models, 77 offers, 8 skipped (same set as
+  2026-12-21: Meta Quest 3s @ Meta Store Official — Beach Camera
+  JSON 404; BrandsMart Switch 2 + WH-1000XM5, Beach Camera Kraken
+  V4 Pro, Silarius Buds3 FE bundle title, ShopCGX Series X, Heart
+  Rate Monitors USA vivoactive 6, Datavision Tab S10 FE+). Zero
+  moves vs 2026-12-21. Verified ranking unchanged: 191 models,
+  212 matched. Site snapshot: 606 models, 2,571 offers, 532 models
+  with offers.
+- Browser verification batch (46 rows over $5, three parallel
+  subagents, Walmart rows via connector): 12 CONFIRMED, 26
+  FALSIFIED (+26 KNOWN_BAD), 8 UNVERIFIED. Confirmed: Mac Studio
+  M5 Max Costco $2,449.99 (JSON-LD OutOfStock), ULT Tower 5 NFM
+  $449.99, Charge 6 T-Mobile $199.99, HS80 MAX Corsair $149.99,
+  Ray-Ban Meta Gen 2 Meta $284.25 (OutOfStock), BlackShark V3
+  Electronic Express $129.99, MX Vertical B&H $89.99, Forerunner
+  570 Dick's $549.99, Oakley Meta HSTN Best Buy $299, Fire TV
+  Stick 4K Max NFM $84.99, PRO X 2 Chatwindirect $238.99, G502 X
+  P.C. Richard $39.99 (JSON-LD OutOfStock). Falsified highlights:
+  marketplace sellers behind Walmart (Series X $1,198 PrimeGear
+  Tech, Series S $739 Daily Spirit Deals, ULT Wear $128 Video &
+  Audio Center, Crusher ANC 2 $380.48 Hidden Path Trading),
+  Best Buy (Tour Pro 3 $279 Abe's Electronics, TUF M3 Gen II
+  $31.19 Beach Audio) and Macy's (K950 $69.99 marketplace
+  disclosure); wrong variants (Mac Studio M5 Max B&H $3,399 =
+  40-core/48GB/1TB, Mac Studio Ultra B&H $3,799 = M5 Max 64GB/1TB
+  page, Mac mini M6 24GB/512GB B&H $1,799 = 32GB/1TB, OmniBook 3
+  HP $509.99 = 14-hu0026nr, ULT Tower 9 NFM $749.99 = 9AC variant,
+  Sleep A30 Eufy $199.99 = no Black colorway, MagGo Eufy $209.98
+  = 10K+25K bundle, ZenWiFi BT10 B&H $359.99 = 1-pack, Cloud
+  Alpha Wireless HyperX $99.99 = wired model, Boom 2 Anker
+  $129.99 = non-Phantom-Black variant, Scope II 96 White ASUS
+  $120.99 = Black RX CA-layout, 35W adapter Adorama $89 = wrong
+  MPN MNWM3AM/A, ThinkPad T14 CDW $2,605.99 = AMD config,
+  Alienware 16 Aurora Dell $1,749.99 = no such config); PS5
+  Macy's $1,220.99 = 3-controller bundle at $1,195.99, PS5 Pro
+  Macy's $1,713.99 = disc-drive bundle OutOfStock, Series S
+  Macy's $775.99 vs page $757.99, Keris II Ace ASUS $159.99 =
+  regular price (selling $109.99), MacBook Air 13 M5 Itsworthmore
+  $999.99 = refurbished.
+- Lowest-price analysis (final snapshot): 85 models changed
+  lowest price; 11 lost all Meta quotes, 16 gained.
+- Rotation: small-brands patrol (subagent, page fetches). Coverage
+  24/34 verified, 10 unverified. Five confirmed changes vs
+  2026-12-17: Hisense M7 75 Best Buy $499.99 -> $549.99 InStock,
+  Shokz OpenFit 2 SE Costco $149.99 snippet -> $119.99 InStock
+  (restock confirmed), LG C6 65 Best Buy anchor $1,399.99 ->
+  $1,391.99 (LG.com still unverified), Skullcandy Crusher Evo
+  True Black Out of Stock -> Available $99.99, Crusher ANC 2
+  Realtree EDGE Drab Available -> Out of Stock $161.99.
+  Verification upgrades: Insta360 X6 $629.99 direct, Nothing
+  Headphone (1) Pro $319/$399 on us.nothing.tech, Marshall
+  Monitor III ANC Cream $199.99 Best Buy (official US still
+  unverified). List-only candidates: Shokz OpenFit Pro /
+  OpenSwim Pro / OpenFit 2+, Sonos Play / Beam Ultra / Five /
+  Ray, GoPro MAX2 / MISSION 1, Turtle Beach Stealth 700/600
+  Gen 3, Sennheiser MOMENTUM 4 Wireless, Hisense AX700. Next
+  patrol: Apple. MX Master 4 retailer hunt stays PAUSED. M6 UPC
+  resolved 2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 22 (46 days, 7,649 points, 192
+  models). Dec 22 reconstruction equals merged snapshot exactly
+  (191 models, 212 offers). History tests re-pinned to Dec 22
+  (coverage end, days, XM5 days_with_data, history_points). Tests
+  66 passed. Eval: 606 models, 270 verified, 513 with quotes,
+  2,372 suspected.
+- Watch items: Meta Quest 3s identified endpoint still 404 (Beach
+  Camera); BrandsMart identified endpoints still 404 (Switch 2,
+  XM5); Magic Keyboard Touch ID + HomePod 2 MPN flags await
+  identifier re-check; PS5 Pro Macy's UPC decision still awaits
+  user nod; Nothing Headphone (1) Pro catalog naming flag;
+  Insta360 GO 3S naming flag (official defaults 64GB Cosmic
+  Black vs catalog Midnight Black); new Macs suspected-only
+  until identified collection reaches them; 8 unverified feed
+  rows kept in snapshot (incl. JBL Bar 1300X MK2 Target
+  $1,699.95, Kraken V4 Pro BrandsMart $199.77, Elite Series 2
+  Core CDW $186.99).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
