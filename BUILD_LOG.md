@@ -12306,3 +12306,95 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 185 — 2026-12-23: Daily refresh — 53 moves, 23 page-confirmed, 32 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,106 raw
+  listings. Final snapshot (after verification rebuild) 2,338
+  offers / 509 models (prev 2,372 / 513); 53 moves, 489 new / 512
+  disappeared quotes; pairs 2,237 -> 2,214. Exclusions (final
+  rebuild): title-mismatch 6,366, known-bad 319, non-us/blocked
+  2,508, marketplace 308, prev-median-sanity 56. Pre-verification
+  diff was 81 moves (59 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (BrandsMart
+  Switch 2 + WH-1000XM5 endpoints back after 404s; new skip
+  Garmin Edge 1050 @ 6ave 404; Meta Quest 3s @ Beach Camera,
+  Kraken V4 Pro @ Beach Camera, Series X @ ShopCGX, vivoactive 6
+  @ Heart Rate Monitors USA, Tab S10 FE+ @ Datavision still 404;
+  Silarius Buds3 FE bundle title). One move: Mac mini M6 Expercom
+  $854 -> $859. Verified ranking unchanged: 191 models, 212
+  matched. Site snapshot: 606 models, 2,541 offers, 527 models
+  with offers.
+- Browser verification batch (59 rows over $5, three parallel
+  subagents): 23 CONFIRMED, 32 FALSIFIED (+32 KNOWN_BAD), 4
+  UNVERIFIED. Confirmed: ULT Field 7 Beach Camera $348,
+  Forerunner 965 Ascentoutdoors $449.99, QuadCast 2 HyperX
+  $119.99, Yeti GX QVC $89.99, AirPods Pro 3 Walmart $149,
+  Fitbit Charge 6 Best Buy $99.95, Lily 2 Ascentoutdoors +
+  Miyaradventures $199.99, INZONE Mouse A Focus Camera $98,
+  Scope II 96 Black Aeonfly $357.26, Frame 4000D RS Corsair
+  $124.99, HS80 MAX Corsair $119.99, Xbox Wireless Headset
+  GameStop $119.99, Ray-Ban Meta Gen 2 Meta $306.75, Xtreme 4
+  Macy's $289.95, Sport Open Earbuds Bose $149, K70 Core TKL
+  Corsair $89.99, Pulsefire Haste 2 HyperX $59.99, SoloCast 2
+  Best Buy $44.99, K2 HE Special Byok $139.99 (sold out), G502
+  Hero Dell $69.99, K2 Max Keychron $86.24, RT-BE92U
+  Westenditstore $316.74. Falsified highlights: marketplace
+  sellers behind Walmart (WF-1000XM5 $198 AVC Photo, Quest 3s
+  $529 Geeks and Express, HP 960 $134.99, Astro A50 X $359 The
+  Deal Source), Best Buy (Fenix 8 $849.99 Adorama, Bar 500
+  $449.95 Electronics Expo / MK2, Strix G16 $2,199 PC Heaven /
+  non-Ti, Pixel Buds 2a $142.54 IPC-STORE / Fog, Switch Lite
+  $344 PC Heaven / Blue, Kindle Colorsoft $249.99 WackyJacky);
+  wrong variants (OmniBook 3 HP $449.99 = 14-hu0016nr, HT-A5000
+  Dell $599.99 = SA-RS5 rear speakers, ULT Tower 9 NFM $919.98 =
+  9AC bundle, ThinkPad E16 B&H $1,199.99 config, tactix 8 Tridot
+  $1,399.99 = 51mm, Venu 4 Miyaradventures $449.99 = Lunar Gold,
+  INZONE Buds Focus Camera $148 = Glass Purple, Crusher ANC 2
+  Underyours $340.48 = True Black, Cloud Stinger 2 Tecisoft
+  $61.09 = Xbox White, Scope II 96 White Aeonfly/ASUS rows =
+  Black SKU, Pulsefire Haste 2 Wireless HyperX $49.99 = White
+  wired, GO 4 Drtechpr $59.99 = Red, Cloud III B&H $89.99 =
+  non-red); stale/was-price rows (Aurora Dell $2,349.99 vs page
+  $1,499.99, Descent Mk3 Scheels $1,199.99 was-price,
+  XG27ACDMS ASUS $699 vs $449.99 OOS, Forerunner 570 Dick's
+  $449.99 vs $549.99, Azoth X ASUS $188.99 vs $171.99, Series S
+  Macy's $769.99 vs $736.14, Series X Macy's $1,212.99 vs
+  $1,203.99, TV Streamer Walmart $131.50 vs $145). Unverified
+  kept in snapshot: Zenbook A14 Target $1,527.99, Studio Display
+  NFM $1,484.01, PartyBox Encore Essential 2 Ruelala $329.99,
+  Studio Buds+ Staples $189.99. Post-rebuild surfaced rows
+  unverified: Aurora Dell $2,699.99, Switch Lite Best Buy $399.
+- Lowest-price analysis (final snapshot): 101 models changed
+  lowest price; 13 lost all Meta quotes, 9 gained.
+- Rotation: Apple patrol (subagent, page fetches). Coverage
+  47/57 pinned prices verified unchanged vs 2026-12-18, 3/57
+  delisted as before (iPad mini A17 Pro, AirPods 4 ANC, Watch
+  Ultra 3), 7/57 unverified (MBP M5 Max / PROLED pairs, iMac
+  12-core 512GB, Mac mini M6 24GB/512GB, MacBook Neo 512GB); no
+  price or stock changes confirmed. MPN flags unchanged: Magic
+  Keyboard Touch ID pinned MXCK3LL/A not live (live MJLY4LL/A
+  $149), HomePod pinned MQJ73LL/A not live (live MDEW4LL/A
+  $349). List-only candidates: Apple HomeView $299, AirPods 5
+  Wireless Charging Case $149, Vision Pro from $3,699, Magic
+  Keyboard for iPad Pro 11-inch $299, AirPods Pro 3 Wrist Strap
+  (RED) $269. Next patrol: Sony. MX Master 4 retailer hunt stays
+  PAUSED. M6 UPC resolved 2026-11-07. DualSense White UPC: no
+  new evidence.
+- Price history: rebuild added Dec 23 (47 days, 7,840 points, 192
+  models). History tests re-pinned to Dec 23 (coverage end, days,
+  XM5 days_with_data, history_points). Tests 66 passed. Eval: 606
+  models, 270 verified, 509 with quotes, 2,338 suspected.
+- Watch items: Meta Quest 3s identified endpoint still 404 (Beach
+  Camera); Garmin Edge 1050 @ 6ave newly 404; BrandsMart
+  endpoints recovered; Magic Keyboard Touch ID + HomePod 2 MPN
+  flags await identifier re-check; PS5 Pro Macy's UPC decision
+  still awaits user nod; Nothing Headphone (1) Pro catalog
+  naming flag; Insta360 GO 3S naming flag; new Macs
+  suspected-only until identified collection reaches them; 4
+  unverified feed rows kept in snapshot (Zenbook A14 Target
+  $1,527.99, Studio Display NFM $1,484.01, PartyBox Encore
+  Essential 2 Ruelala $329.99, Studio Buds+ Staples $189.99).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

@@ -71,6 +71,45 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-23: 53 price moves after verification
+  rebuild (pre-verification 81 moves, 59 over $5), 489 new quotes,
+  512 disappeared; snapshot 2,338 offers, 509 models with quotes
+  (prev 2,372 / 513). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,106 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (BrandsMart Switch 2 + WH-1000XM5
+  endpoints back; Garmin Edge 1050 @ 6ave now 404), 1 move
+  (Mac mini M6 Expercom $854 -> $859); verified ranking unchanged
+  (191 models, 212 matched). Page-confirmed (23 of 59 rows over
+  $5): ULT Field 7 Beach Camera $348, Forerunner 965
+  Ascentoutdoors $449.99, QuadCast 2 HyperX $119.99, Yeti GX QVC
+  $89.99, AirPods Pro 3 Walmart $149, Fitbit Charge 6 Best Buy
+  $99.95, Lily 2 $199.99 x2, INZONE Mouse A Focus Camera $98,
+  Scope II 96 Black Aeonfly $357.26, Frame 4000D RS Corsair
+  $124.99, HS80 MAX Corsair $119.99, Xbox Wireless Headset
+  GameStop $119.99, Ray-Ban Meta Gen 2 Meta $306.75, Xtreme 4
+  Macy's $289.95, Sport Open Earbuds Bose $149, K70 Core TKL
+  Corsair $89.99, Pulsefire Haste 2 HyperX $59.99, SoloCast 2
+  Best Buy $44.99, K2 HE Special Byok $139.99 (sold out), G502
+  Hero Dell $69.99, K2 Max Keychron $86.24, RT-BE92U
+  Westenditstore $316.74. Falsified (+32 KNOWN_BAD; 4
+  unverified): marketplace sellers behind Walmart / Best Buy /
+  Macy's rows (WF-1000XM5, Quest 3s, HP 960, Astro A50 X,
+  Fenix 8, Bar 500, Strix G16, Pixel Buds 2a, Switch Lite,
+  Kindle Colorsoft), wrong variants (OmniBook 3 HP, HT-A5000
+  Dell = rear speakers, ULT Tower 9 NFM = 9AC bundle, ThinkPad
+  E16 B&H config, tactix 8 51mm, Venu 4 colorway, INZONE Buds
+  purple, Crusher ANC 2 colorway, Cloud Stinger 2 Xbox white,
+  Scope II 96 White rows, Pulsefire Haste 2 Wireless white
+  wired, GO 4 red, Cloud III B&H non-red), stale/was-price rows
+  (Descent Mk3 Scheels, XG27ACDMS ASUS, Forerunner 570 Dick's,
+  Azoth X ASUS, Series S/X Macy's, TV Streamer Walmart, Aurora
+  Dell). Apple patrol: 47/57 pinned prices verified unchanged,
+  3 delisted as before, 7 unverified, no price/stock changes;
+  MPN flags unchanged (Magic Keyboard Touch ID, HomePod);
+  list-only candidates noted (HomeView $299, AirPods 5 wireless
+  charging $149, Vision Pro $3,699, Magic Keyboard iPad Pro 11
+  $299), none added. Price history 47 days / 7,840 points; tests
+  66 passed.
 - Daily refresh 2026-12-22: 35 price moves after verification
   rebuild (pre-verification 56 moves, 46 over $5), 428 new quotes,
   379 disappeared; snapshot 2,372 offers, 513 models with quotes
