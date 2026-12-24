@@ -71,6 +71,33 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-24: 39 price moves after verification
+  rebuild (pre-verification 59 moves, 45 over $5), 511 new quotes,
+  493 disappeared; snapshot 2,362 offers, 511 models with quotes
+  (prev 2,338 / 509). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,100 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set), zero moves; verified
+  ranking unchanged (191 models, 212 matched). Page-confirmed (14
+  of 45 rows over $5): ULT Tower 9 NFM $899.99, PartyBox Club 120
+  Downeycamera $399.95, Lily 2 Summitracing $199.99, INZONE Mouse
+  A Target $98, WH-CH520 P.C. Richard $38 (OOS) + Target $69.99,
+  ROG Pelta ASUS $79.99, AW2725QF Staples $279.99, K2 HE Special
+  Byok $129.99 (sold out), K2 Max Keychron $93.74, TUF VG27AQ3A
+  Walmart $183, AirPods 4 ANC Pzdeals $148.99, Xbox Wireless
+  Headset Microsoft $107.99, Studio Buds+ Ivory Staples $184.89.
+  Falsified (+24 KNOWN_BAD; 7 unverified): marketplace sellers
+  behind Walmart / Macy's / Best Buy rows (Victus 15, ZenWiFi
+  BT10, S90H, Series X/S, Bar 1000 MK2 / Bar 500MK2, C6 65, Tab
+  S10 Lite, MX Master 4, PS5 bundle, INZONE H3, Venu X1), wrong
+  variants (Mac Studio 4TB, Mac mini 24GB/1TB, Area-51 config,
+  Strix G16 2023, AeroFit 2 AI edition, QuadCast 2 S, Haste 2
+  White, Oakley Amethyst), stale rows (Aurora Dell, Lily 2
+  Roadrunnersports). Sony patrol: 20/55 verified, Pulse Elite
+  $109 -> $149, Pulse Explore $119 -> $149, Access Controller
+  $59 -> $89, WH-CH720N $78 OOS; no MPN flags; list-only
+  candidates noted (WH-CH730N $98, COLLEXION, INZONE M10S II),
+  none added. Price history 48 days / 8,031 points; tests 66
+  passed.
 - Daily refresh 2026-12-23: 53 price moves after verification
   rebuild (pre-verification 81 moves, 59 over $5), 489 new quotes,
   512 disappeared; snapshot 2,338 offers, 509 models with quotes

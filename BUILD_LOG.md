@@ -12398,3 +12398,79 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 186 — 2026-12-24: Daily refresh — 39 moves, 14 page-confirmed, 24 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,100 raw
+  listings. Final snapshot (after verification rebuild) 2,362
+  offers / 511 models (prev 2,338 / 509); 39 moves, 511 new / 493
+  disappeared quotes; pairs 2,214 -> 2,232. Exclusions (final
+  rebuild): title-mismatch 6,401, known-bad 297, non-us/blocked
+  2,483, marketplace 317, prev-median-sanity 56. Pre-verification
+  diff was 59 moves (45 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-23: Meta Quest 3s + Kraken V4 Pro @ Beach Camera,
+  Series X @ ShopCGX, Edge 1050 @ 6ave, vivoactive 6 @ Heart Rate
+  Monitors USA, Tab S10 FE+ @ Datavision 404s; Silarius Buds3 FE
+  bundle title). Zero moves. Verified ranking unchanged: 191
+  models, 212 matched. Site snapshot: 606 models, 2,570 offers,
+  531 models with offers.
+- Browser verification batch (45 rows over $5, three parallel
+  subagents): 14 CONFIRMED, 24 FALSIFIED (+24 KNOWN_BAD), 7
+  UNVERIFIED. Confirmed: ULT Tower 9 NFM $899.99, PartyBox Club
+  120 Downeycamera $399.95, Lily 2 Summitracing $199.99, INZONE
+  Mouse A Target $98, WH-CH520 P.C. Richard $38 (out of stock) +
+  Target $69.99, ROG Pelta ASUS $79.99, AW2725QF Staples $279.99,
+  K2 HE Special Byok $129.99 (sold out), K2 Max Keychron $93.74,
+  TUF VG27AQ3A Walmart $183, AirPods 4 ANC Pzdeals $148.99, Xbox
+  Wireless Headset Microsoft $107.99, Studio Buds+ Ivory Staples
+  $184.89. Falsified highlights: marketplace sellers behind
+  Walmart (Victus 15 Geeks and Express, ZenWiFi BT10 1-pack
+  Hidden Path, S90H Walts TV bundle, Series X Holiday Coming
+  white digital, Series S Daily Spirit Deals region-free, Bar
+  1000 MK2 Walts TV bundle, Bar 500MK2 not Bar 500, C6 65 Beach
+  Camera, Tab S10 Lite HotDeals, MX Master 4 Hidden Path), Macy's
+  (PS5 1TB two-controller bundle $1,211.99 page, Series S
+  $715.99 page, INZONE H3 Focus Camera), Best Buy (Venu X1
+  Sports-and-Gadgets, Oakley HSTN Amethyst Transitions not
+  Clear); wrong variants (Mac Studio M5 Max B&H $3,999 = 4TB
+  config, Mac mini M6 Expercom $1,529 = 24GB/1TB, Area-51 Dell
+  $6,449.99 vs $5,049.99 5090/1TB page, Strix G16 ASUS = 2023
+  series, AeroFit 2 Soundcore = AI Assistant edition, QuadCast 2
+  HyperX = QuadCast 2 S, Pulsefire Haste 2 HyperX $49.99 =
+  White); stale rows (Aurora Dell $1,999.99 no such config, Lily
+  2 Roadrunnersports $249.99 vs $199.99 page). Unverified kept in
+  snapshot: AeroFit 2 Eufy $259.98 (404), C6 65 Lg $1,399.99 +
+  Crutchfield $1,399.99 (no fresh price), Sport Open Earbuds Bose
+  $159, G502 Hero Dell $79.99, Alienware Pro Keyboard Dell
+  $179.99, WF-C510 Electronic Express $49.99. Post-rebuild
+  surfaced rows unverified: Bar 1000 MK2 Walmart $1,019.99,
+  Series X Walmart $1,269, Series S Macy's $781.99 / Walmart
+  $668.
+- Lowest-price analysis (final snapshot): 105 models changed
+  lowest price; 14 lost all Meta quotes, 16 gained.
+- Rotation: Sony patrol (subagent, page fetches). Coverage 20/55
+  verified with fresh price evidence, 35/55 unverified; no
+  delisting confirmed. Confirmed changes vs 2026-12-19: Pulse
+  Elite Midnight Black $109 -> $149 (deal ended 12-21), Pulse
+  Explore Midnight Black $119 -> $149, Access Controller $59 ->
+  $89, WH-CH720N $78 sale out of stock (timing unproven). No MPN
+  flags. List-only candidates: WH-CH730N $98, 1000X THE
+  COLLEXION $498/$548, INZONE M10S II $949.99, BRAVIA Bar 5 /
+  System 6, DualSense LE variants. Next patrol: Nintendo. MX
+  Master 4 retailer hunt stays PAUSED. M6 UPC resolved 2026-11-07.
+  DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 24 (48 days, 8,031 points, 192
+  models). History tests re-pinned to Dec 24 (coverage end, days,
+  XM5 days_with_data, history_points). Tests 66 passed. Eval: 606
+  models, 270 verified, 531 with quotes, 2,358 suspected.
+- Watch items: Meta Quest 3s identified endpoint still 404 (Beach
+  Camera); Garmin Edge 1050 @ 6ave still 404; Magic Keyboard
+  Touch ID + HomePod 2 MPN flags await identifier re-check; PS5
+  Pro Macy's UPC decision still awaits user nod; Nothing
+  Headphone (1) Pro catalog naming flag; Insta360 GO 3S naming
+  flag; new Macs suspected-only until identified collection
+  reaches them; 7 unverified feed rows kept in snapshot (above).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
