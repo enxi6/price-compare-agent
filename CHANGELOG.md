@@ -71,6 +71,38 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-25: 48 price moves after verification
+  rebuild (pre-verification 74 moves, 62 over $5), 429 new quotes,
+  449 disappeared; snapshot 2,340 offers, 514 models with quotes
+  (prev 2,362 / 511). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,102 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set), 1 move (Buds4 Pro
+  White Datavision $199.99 -> $189.99); verified ranking unchanged
+  (191 models, 212 matched). Page-confirmed (19 of 62 rows over
+  $5): Mac mini M6 24/512 NFM $1,299, C6 65 Abcwarehouse $1,399.99,
+  Kindle Colorsoft Best Buy $169.99, FRAME 4000D RS Corsair
+  $79.99, RT-BE58U B&H $149.99, Titan II Corsair $154.99 / Best Buy
+  $179.99, G502 Hero Dell $69.99 (OOS), Brio 500 B&H $129.99 /
+  Logitech $99.99, Series X Macstarcamera $1,199.99, Bar 1000 MK2
+  Walmart $899.95, Surface TB4 Dock Microsoft $299.99, AirPods 4
+  ANC Pzdeals $169, Magic Mouse Best Buy $79.99, Haste 2 Pro
+  Nextrend08 $349.98 (sold out), MacBook Pro 14 PROLED Best Buy
+  $2,899, ULT Tower 10 Best Buy $799, Quest 3S Golf+ VR $349.99
+  (sold out). Falsified (+30 KNOWN_BAD; 13 unverified):
+  marketplace sellers behind Walmart / Best Buy / Target rows
+  (Series X/S, WH-CH520, Tab S10 Lite, Crusher ANC 2, Quest 3S,
+  TUF VG27AQ3A, Buds3, G502 Hero, GoPro Hero13, Cloud Alpha),
+  wrong variants (Mac mini 256GB, Zephyrus RTX 5070, Kindle Scribe
+  no-light, N64 Grape used, Lily 2 Active, Q3 Max Banana, MX
+  Master 4 Adobe Edition, Harpe II Ace Red, Q1 Knob variant, TB4
+  Dock T8I-00007), stale/bundle rows (Music Frame Abt, Studio
+  Display B&H, Oakley Macy's, Series S Macy's, Anker bundle,
+  Q800F open-box, C6 Abt, Crusher BJ's Black, Solaris JP import).
+  Nintendo patrol: 16/18 verified, no price changes; Switch Lite
+  Turquoise + Pro Controller JSON-LD OutOfStock -> InStock
+  (unconfirmed flip); no MPN flags; list-only candidates noted,
+  none added. Price history 49 days / 8,222 points; tests 66
+  passed.
 - Daily refresh 2026-12-24: 39 price moves after verification
   rebuild (pre-verification 59 moves, 45 over $5), 511 new quotes,
   493 disappeared; snapshot 2,362 offers, 511 models with quotes

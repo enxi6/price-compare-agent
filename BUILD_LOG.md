@@ -12474,3 +12474,75 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 187 — 2026-12-25: Daily refresh — 48 moves, 19 page-confirmed, 30 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,102 raw
+  listings. Final snapshot (after verification rebuild) 2,340
+  offers / 514 models (prev 2,362 / 511); 48 moves, 429 new / 449
+  disappeared quotes; pairs 2,232 -> 2,212. Exclusions (final
+  rebuild): title-mismatch 6,341, known-bad 334, non-us/blocked
+  2,507, marketplace 336, prev-median-sanity 59. Pre-verification
+  diff was 74 moves (62 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-24). 1 move: Buds4 Pro White Datavision $199.99 ->
+  $189.99. Verified ranking unchanged: 191 models, 212 matched.
+  Site snapshot: 606 models, 2,546 offers, 535 models with offers.
+- Browser verification batch (62 rows over $5, three parallel
+  subagents): 19 CONFIRMED, 30 FALSIFIED (+30 KNOWN_BAD), 13
+  UNVERIFIED. Confirmed: Mac mini M6 24/512 NFM $1,299, C6 65
+  Abcwarehouse $1,399.99, Kindle Colorsoft Best Buy $169.99, FRAME
+  4000D RS Corsair $79.99, RT-BE58U B&H $149.99, Titan II Corsair
+  $154.99 / Best Buy $179.99, G502 Hero Dell $69.99 (OOS), Brio 500
+  B&H $129.99 / Logitech $99.99, Series X Macstarcamera $1,199.99,
+  Bar 1000 MK2 Walmart $899.95, Surface TB4 Dock Microsoft
+  $299.99, AirPods 4 ANC Pzdeals $169, Magic Mouse Best Buy
+  $79.99, Haste 2 Pro Nextrend08 $349.98 (sold out), MacBook Pro
+  14 PROLED Best Buy $2,899, ULT Tower 10 Best Buy $799, Quest 3S
+  Golf+ VR $349.99 (sold out). Falsified highlights: marketplace
+  sellers behind Walmart/Best Buy/Target (Series X Holiday Coming
+  white digital, Series S 1899MART, WH-CH520 Beach Camera bundle,
+  Tab S10 Lite Spice Mobile intl, Crusher ANC 2 DrMegaDeals, Quest
+  3S PC Heaven, TUF VG27AQ3A Garner Supply, Buds3 NewTech, G502
+  Hero CompNex, GoPro Novaa, Cloud Alpha Hidden Path mouse page);
+  wrong variants (Mac mini B&H 256GB, Zephyrus RTX 5070 config,
+  Kindle Scribe no-light Graphite, N64 Grape used, Lily 2 Active,
+  Q3 Max Banana, MX Master 4 Adobe Edition, Harpe II Ace Red, Q1
+  Knob variant, TB4 Dock T8I-00007); stale/bundle (Music Frame Abt
+  $297.99 page, Studio Display B&H $1,549 page, Oakley Macy's
+  $299.25 Prizm, Series S Macy's $812.99 page, Anker charging-base
+  bundle, Q800F Walt's open-box, C6 Abt $1,499.99 page, Crusher
+  BJ's Black, Solaris Japan import). Unverified kept in snapshot:
+  iPad Air M4 Sam's Club $729/$929 (bot wall), K2 HE Byok $103.99,
+  Zone Vibe 100 Office Depot $79.99, DeathAdder V4 Pro Electronic
+  Express $129.99, Keychron Lcdmould rows, K3 Max Keychron
+  $72.49, PRO X Superlight 2 Goodsuite $186.93, Cloud III Lpdica
+  $40.59 x2 (404). Post-rebuild surfaced rows unverified: Zephyrus
+  ASUS $3,599.99, Series S Macy's $869.99, Series X Walmart
+  $1,185, Tab S10 Lite Walmart $299.98.
+- Lowest-price analysis (final snapshot): 104 models changed
+  lowest price; 11 lost all Meta quotes, 14 gained.
+- Rotation: Nintendo patrol (subagent, page fetches). Coverage
+  16/18 verified, no price changes vs 2026-12-20; Switch Lite
+  Turquoise ($229.99) and Switch Pro Controller ($79.99) JSON-LD
+  OutOfStock -> InStock (flip unconfirmed, JSON-LD has flipped
+  both ways before); 2 carrying cases still no US page; Alarmo
+  Black variant unconfirmable. No MPN flags. List-only candidates:
+  Switch 2 bundles, Zelda 40th items. Next patrol: Logitech. MX
+  Master 4 retailer hunt stays PAUSED. M6 UPC resolved 2026-11-07.
+  DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 25 (49 days, 8,222 points, 192
+  models). History tests re-pinned to Dec 25 (coverage end, days,
+  XM5 days_with_data, history_points). Tests 66 passed. Eval: 606
+  models, 270 verified, 514 with quotes, 2,340 suspected (Meta
+  snapshot); site snapshot 535 with offers, 2,334 suspected.
+- Watch items: Meta Quest 3s identified endpoint still 404 (Beach
+  Camera); Garmin Edge 1050 @ 6ave still 404; Magic Keyboard
+  Touch ID + HomePod 2 MPN flags await identifier re-check; PS5
+  Pro Macy's UPC decision still awaits user nod; Nothing
+  Headphone (1) Pro catalog naming flag; Insta360 GO 3S naming
+  flag; new Macs suspected-only until identified collection
+  reaches them; 13 unverified feed rows kept in snapshot (above).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
