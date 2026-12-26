@@ -12546,3 +12546,78 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 188 — 2026-12-26: Daily refresh — 46 moves, 11 page-confirmed, 23 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,101 raw
+  listings. Final snapshot (after verification rebuild) 2,361
+  offers / 504 models (prev 2,340 / 514); 46 moves, 443 new / 416
+  disappeared quotes; pairs 2,212 -> 2,239. Exclusions (final
+  rebuild): title-mismatch 6,304, known-bad 317, non-us/blocked
+  2,546, marketplace 330, prev-median-sanity 53. Pre-verification
+  diff was 63 moves (46 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-25). 0 moves. Verified ranking unchanged: 191 models,
+  212 matched. Site snapshot: 606 models, 2,567 offers, 525 models
+  with offers.
+- Browser verification batch (46 rows over $5, three parallel
+  subagents): 11 CONFIRMED, 23 FALSIFIED (+23 KNOWN_BAD), 12
+  UNVERIFIED. Confirmed: C6 65 Worldwidestereo $1,599.99, G515
+  TKL Tactile Lenovo $159.99, G502 X Plus Lenovo $159.99, G502 X
+  Lightspeed Lenovo $140.35, OpenDots Air Black RC Willey $129.99
+  / Shokz $129.95 / Noboundariessport $129.95 (pre-order), MX Keys
+  Mini Lenovo $99.99, U2725QE Tecisoft $873.89, HW-QS700F Tecisoft
+  $473.74, Elite Series 2 Core White P.C. Richard $149.99 (OOS).
+  Falsified: marketplace sellers behind Walmart/Best Buy/Target/
+  Bloomingdale's (WH-1000XM5 AVC Photo, MX Keys S Hidden Path,
+  C6 65 Beach Camera, Tab S10 Lite DealZone, Series X Ozeal,
+  QuadCast 2 ExcellentBuyJames, Haste 2 + Cloud Alpha HP, Switch
+  OLED White Michael Electronics 2, G335 antonline, G305
+  SpaceBound, Brio 500 IPC-STORE, Tour One M3 World Wide Stereo,
+  Watch7 EXPO PLANET, PartyBox 130 third-party returns); wrong
+  variants (Mac Studio B&H 64GB/2TB $4,299 page, Descent Mk3i,
+  AW2725QF, Oakley HSTN lenses-only, OpenDots 2 Grey, K380 Rose);
+  bundle/stale (ULT Field 7 pair+bundle BuyDig, RT-BE92U ASUS page
+  $289.99). Unverified kept in snapshot: Studio Display NFM
+  $1,855 (glass variant contradictory), AeroFit 2 Eufy $129.99
+  (404), AirTag Pzdeals $24, OpenRun Air 2 Thefeed $129.95, G502
+  Hero Lenovo $69.99 (color unstated), K2 Max Keychron $78.74,
+  K2 HE Lcdmould $97.99, Cloud III Lpdica $48.99 x2 (404), Series
+  S Macy's $842.99, BlackWidow V4 X Electronic Express $84.99,
+  Xbox Stereo Headset ShopMyExchange $19.95. Post-rebuild
+  surfaced row unverified: Tab S10 Lite Walmart $399.99.
+- Lowest-price analysis (final snapshot): 103 models changed
+  lowest price; 16 lost all Meta quotes, 6 gained.
+- Rotation: Logitech patrol (subagent, logitech.com US). Coverage
+  38/42 checked; broad holiday-sale direct prices below catalog
+  notes (MX Vertical $99.99, Brio 500 $99.99, MX Anywhere 3S
+  $69.99, G502 HERO $39.99, G305 $29.99, PRO X TKL $124.99+,
+  Astro A50 X $299.99); MX Master 4 Graphite $119.99 in stock.
+  Flags: G502 X wired White OOS (Black unconfirmed), G435 / K380
+  original / Zone Vibe 125 absent from US direct, G915 X pair
+  category-delisted but PDPs live; MPN flags: G502 X Plus PDP now
+  leads with HERO 44K refresh (pinned 25K 910-006160 no longer
+  the direct default; same for G502 X Lightspeed 910-006178),
+  PRO X3 White 981-001739 vs Abt 981-001746, G915 X TKL internal
+  conflict 920-012715 vs 920-012726, PRO X3 catalog note stale
+  (direct $219.99 sale, not $189.99). List-only candidates noted
+  (Mobi Fold, MX Keypad, Pebble Keys 2 K380s, G305 X pair, Brio
+  300/4K, etc.), none added. Next patrol: small brands. MX Master
+  4 retailer hunt stays PAUSED. M6 UPC resolved 2026-11-07.
+  DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 26 (50 days, 8,413 points, 192
+  models). History tests re-pinned to Dec 26 (coverage end, days,
+  XM5 days_with_data, history_points). Tests 66 passed. Eval: 606
+  models, 270 verified, 504 with quotes, 2,361 suspected (Meta
+  snapshot); site snapshot 525 with offers.
+- Watch items: Meta Quest 3s identified endpoint still 404 (Beach
+  Camera); Garmin Edge 1050 @ 6ave still 404; Magic Keyboard
+  Touch ID + HomePod 2 MPN flags await identifier re-check; PS5
+  Pro Macy's UPC decision still awaits user nod; Nothing
+  Headphone (1) Pro catalog naming flag; Insta360 GO 3S naming
+  flag; new Macs suspected-only until identified collection
+  reaches them; Logitech MPN flags above; 12 unverified feed rows
+  kept in snapshot (above).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.

@@ -71,6 +71,36 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-26: 46 price moves after verification
+  rebuild (pre-verification 63 moves, 46 over $5), 443 new quotes,
+  416 disappeared; snapshot 2,361 offers, 504 models with quotes
+  (prev 2,340 / 514). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,101 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set), 0 moves; verified
+  ranking unchanged (191 models, 212 matched). Page-confirmed
+  (11 of 46 rows over $5): C6 65 Worldwidestereo $1,599.99,
+  G515 TKL Tactile Lenovo $159.99, G502 X Plus Lenovo $159.99,
+  G502 X Lightspeed Lenovo $140.35, OpenDots Air Black RC Willey
+  $129.99 / Shokz $129.95 / Noboundariessport $129.95, MX Keys
+  Mini Lenovo $99.99, U2725QE Tecisoft $873.89, HW-QS700F
+  Tecisoft $473.74, Elite Series 2 Core White P.C. Richard
+  $149.99 (OOS). Falsified (+23 KNOWN_BAD; 12 unverified):
+  marketplace sellers behind Walmart / Best Buy / Target /
+  Bloomingdale's rows (WH-1000XM5, MX Keys S, C6 65, Tab S10
+  Lite, Series X, QuadCast 2, Haste 2, Cloud Alpha, Switch OLED
+  Neon, G335, G305, Brio 500, Tour One M3, Watch7, PartyBox
+  130), wrong variants (Mac Studio 64GB/2TB at B&H, Descent Mk3i,
+  AW2725QF, Oakley HSTN lenses, OpenDots 2 Grey, K380 Rose),
+  bundle/stale rows (ULT Field 7 pair at BuyDig, RT-BE92U ASUS
+  page $289.99). Logitech patrol: 38/42 checked on logitech.com
+  US, broad holiday-sale direct prices below catalog notes
+  (MX Vertical $99.99, Brio 500 $99.99, G502 HERO $39.99, PRO X
+  TKL $124.99+); flags: G502 X wired White OOS, G435 / K380 /
+  Zone Vibe 125 absent from US direct, G502 X Plus PDP now leads
+  with HERO 44K refresh, PRO X3 White MPN conflict (981-001739
+  vs Abt 981-001746), G915 X TKL internal MPN conflict
+  (920-012715 vs 920-012726); list-only candidates noted, none
+  added. Price history 50 days / 8,413 points; tests 66 passed.
 - Daily refresh 2026-12-25: 48 price moves after verification
   rebuild (pre-verification 74 moves, 62 over $5), 429 new quotes,
   449 disappeared; snapshot 2,340 offers, 514 models with quotes
