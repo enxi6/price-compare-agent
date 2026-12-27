@@ -71,6 +71,45 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-27: 37 price moves after verification
+  rebuild (pre-verification 56 moves, 49 over $5), 375 new quotes,
+  467 disappeared; snapshot 2,277 offers, 501 models with quotes
+  (prev 2,361 / 504). Meta sweep 606/606 OK in four parallel
+  shards, 0 failed, 12,097 raw listings. Identified stream: 68
+  models, 78 offers, 7 skipped (same set), 1 move (WF-1000XM6
+  Black ListenUp $248.00 -> $328.00, page-confirmed); verified
+  ranking unchanged (191 models, 212 matched). Page-confirmed
+  (20 of 49 rows over $5), mostly post-holiday sale ends:
+  Monitor III ANC Cream Marshall $379.99, SoundLink Max Staples
+  $399.00, PartyBox 130 JBL $449.95, Kraken V4 Pro BrandsMart
+  $299.77, MDR-MV1 ListenUp $418.00, WF-1000XM6 ListenUp
+  $328.00, Echo Show 8 Best Buy $99.99, Osmo Pocket 3
+  Uniquephoto $439.00, WH-CH520 Target $69.99, K380 Tecisoft
+  $92.59, G515 TKL Target $129.99, Fire TV Stick 4K Max $49.99
+  at Home Depot / NFM, Crusher Evo Staples $209.99, Quest 3
+  Macstarcamera $649.99 (OOS), WH-1000XM4C Target $199.99,
+  Magic Mouse Target $79.99, K2 Max Keychron $93.74, SN30 Pro
+  Best Buy $44.99, Watch7 Tecisoft $455.16. Falsified (+21
+  KNOWN_BAD; 8 unverified): marketplace sellers behind Walmart /
+  Best Buy / Macy's rows (Crusher ANC 2, Technics AZ100 x2,
+  Series X, OMEN 27qs, Astro A50 X, Series S, ZenWiFi BT10
+  1-pack, Buds3 FE LatAm open-box, G502 X Plus via Adorama),
+  wrong variants (Mac mini 16GB/256GB at B&H, Kindle Graphite at
+  NFM, Mac mini 1TB at Expercom, OpenDots 2 Grey, OpenDots Air
+  Purple, OpenRun Black), bundle/stale rows (Mini 5 Pro hard-case
+  bundle at Adorama, MacBook Pro NFM page $4,298, Studio Display
+  NFM page $1,529.00, Series S Macy's page $844.99, PRO X TKL
+  Staples page $220.00). Post-rebuild surfaced rows unverified:
+  Series X Walmart $1,230.00, Series S Walmart $749.00.
+  Small-brands patrol: 13/34 price-verified (upstream 429 cut
+  coverage; blocked opens not retried), 7 confirmed sale-end
+  rises (Beats Studio Buds+ $169.99, Solo 4 $199.99, HERO13
+  $499.99, OpenDots 2 $199.95, Monitor III ANC Best Buy
+  $279.99, Technics AZ100 $299.99, LG C6 65 Best Buy anchor
+  $1,399.99); MPN flags: Hisense QD7 55" exact MPN not found at
+  Best Buy, Sennheiser MTW4 refurb-only page, Insta360 GO 3S
+  colorway naming; list-only candidates noted, none added.
+  Price history 51 days / 8,604 points; tests 66 passed.
 - Daily refresh 2026-12-26: 46 price moves after verification
   rebuild (pre-verification 63 moves, 46 over $5), 443 new quotes,
   416 disappeared; snapshot 2,361 offers, 504 models with quotes

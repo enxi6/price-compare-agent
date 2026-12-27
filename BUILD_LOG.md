@@ -12621,3 +12621,80 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 189 — 2026-12-27: Daily refresh — 37 moves, 20 page-confirmed, 21 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,097 raw
+  listings. Final snapshot (after verification rebuild) 2,277
+  offers / 501 models (prev 2,361 / 504); 37 moves, 375 new / 467
+  disappeared quotes; pairs 2,239 -> 2,147. Exclusions (final
+  rebuild): title-mismatch 6,354, known-bad 322, non-us/blocked
+  2,560, marketplace 337, prev-median-sanity 56. Pre-verification
+  diff was 56 moves (49 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-26). 1 move: WF-1000XM6 Black ListenUp $248.00 ->
+  $328.00 (page-confirmed in the Meta batch). Verified ranking
+  unchanged: 191 models, 212 matched. Site snapshot: 606 models,
+  2,485 offers, 522 models with offers.
+- Browser verification batch (49 rows over $5, three parallel
+  subagents; Walmart rows read via the Walmart connector):
+  20 CONFIRMED, 21 FALSIFIED (+21 KNOWN_BAD), 8 UNVERIFIED.
+  Confirmed, mostly post-holiday sale ends: Monitor III ANC
+  Cream Marshall $379.99, SoundLink Max Staples $399.00,
+  PartyBox 130 JBL $449.95, Kraken V4 Pro BrandsMart $299.77,
+  MDR-MV1 ListenUp $418.00, WF-1000XM6 ListenUp $328.00, Echo
+  Show 8 Best Buy $99.99, Osmo Pocket 3 Uniquephoto $439.00,
+  WH-CH520 Target $69.99, K380 Tecisoft $92.59, G515 TKL Target
+  $129.99, Fire TV Stick 4K Max Home Depot / NFM $49.99, Crusher
+  Evo Staples $209.99, Quest 3 Macstarcamera $649.99 (OOS),
+  WH-1000XM4C Target $199.99, Magic Mouse Target $79.99, K2 Max
+  Keychron $93.74, SN30 Pro Best Buy $44.99, Watch7 Tecisoft
+  $455.16. Falsified: marketplace sellers behind Walmart / Best
+  Buy / Macy's (Crusher ANC 2 Hidden Path, Technics AZ100
+  Panasonic x2, Series X Ozeal, OMEN 27qs Mot Goodz, Astro A50 X
+  Factory Depot, Series S Brookhaven, ZenWiFi BT10 1-pack ASUS,
+  Buds3 FE LatAm open-box Lifeline786, G502 X Plus via Adorama);
+  wrong variants (Mac mini 16GB/256GB B&H, Kindle Graphite NFM,
+  Mac mini 1TB Expercom, OpenDots 2 Grey, OpenDots Air Purple,
+  OpenRun Black); bundle/stale (Mini 5 Pro hard-case bundle
+  Adorama, MacBook Pro NFM page $4,298, Studio Display NFM page
+  $1,529.00, Series S Macy's page $844.99, PRO X TKL Staples page
+  $220.00). Unverified kept in snapshot: PartyBox Club 120 BJ's
+  $299.99, RT-BE92U ASUS $219.99, Osmo Pocket 3 DJI $549.00,
+  Fire TV Stick Lowes $49.99, MagGo Eufy $115.98 (404), Bose TV
+  Speaker $199.00, Superlight 2c Highohay $176.99, G502 Hero
+  Macy's $72.44 (429). Post-rebuild surfaced rows unverified:
+  Series X Walmart $1,230.00, Series S Walmart $749.00.
+- Lowest-price analysis (final snapshot): 91 models changed
+  lowest price; 13 lost all Meta quotes, 10 gained.
+- Rotation: small-brands patrol (subagent, official US pages).
+  Coverage 13/34 price-verified (upstream 429 during parallel
+  checks; blocked opens not retried — sequential opens next
+  patrol); 7 confirmed sale-end rises, 0 stock flips: Beats
+  Studio Buds+ Ivory $169.99, Solo 4 Matte Black $199.99 (both
+  apple.com), HERO13 Black $499.99, OpenDots 2 Black $199.95,
+  Monitor III ANC Cream Best Buy $279.99, Technics AZ100
+  $299.99, LG C6 65 Best Buy anchor $1,399.99. Flags: Hisense
+  QD7 55" exact MPN 55QD75SFC not found at Best Buy (possible
+  delisting, unverified), Sennheiser MTW4 refurb-only page,
+  Insta360 GO 3S Cosmic vs Midnight naming, Insta360 sale may
+  end early 12/28, Shokz Costco deals through 12/27 unconfirmed
+  last-day. List-only candidates noted, none added. Next patrol:
+  Apple. MX Master 4 retailer hunt stays PAUSED. M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 27 (51 days, 8,604 points, 192
+  models). History tests re-pinned to Dec 27 (coverage end, days,
+  XM5 days_with_data, history_points). Tests 66 passed. Eval: 606
+  models, 270 verified, 501 with quotes, 2,277 suspected (Meta
+  snapshot); site snapshot 522 with offers.
+- Watch items: Meta Quest 3s identified endpoint still 404 (Beach
+  Camera); Garmin Edge 1050 @ 6ave still 404; Magic Keyboard
+  Touch ID + HomePod 2 MPN flags await identifier re-check; PS5
+  Pro Macy's UPC decision still awaits user nod; Nothing
+  Headphone (1) Pro catalog naming flag; Insta360 GO 3S naming
+  flag; new Macs suspected-only until identified collection
+  reaches them; Logitech MPN flags from 2026-12-26; Hisense QD7
+  flag above; 8 unverified feed rows kept in snapshot (above).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
+  no DECISIONS.md changes, no models added, no Amazon touch, no
+  spending, no registrations, no purchases.
