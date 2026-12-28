@@ -71,6 +71,54 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-28: 120 price moves after verification
+  rebuild (pre-verification 174 moves, 158 over $5 — holiday
+  sale-end wave), 444 new quotes, 383 disappeared; snapshot
+  2,336 offers, 496 models with quotes (prev 2,277 / 501). Meta
+  sweep 606/606 OK in four parallel shards, 0 failed, 12,099 raw
+  listings. Identified stream: 68 models, 78 offers, 7 skipped
+  (same set), 12 moves (WF-1000XM6 Datavision $248 -> $328 /
+  Moon Audio $329.99, LinkBuds Clip Datavision $165 -> $228,
+  Buds4 Pro White $189.99 -> $249.99, INZONE H5 $118/$140 ->
+  $178, Buds4 $129.99 -> $179.99, WH-1000XM5 Focus $348 ->
+  $398, SoundLink Plus $199 -> $239, LinkBuds Fit $198 ->
+  $228, WH-1000XM6 Audio46 $349.99 -> $379.99, SoundLink Max
+  $289 -> $299); verified ranking unchanged (191 models, 212
+  matched). Page verification of 158 rows over $5 in six
+  batches: 41 confirmed, 66 falsified, 51 unverified (many
+  tool-side 429 / Sony 403; kept in snapshot, not confirmed).
+  Confirmed incl. ULT Tower Max Abt $1,198.00, tactix 8 Tridot
+  $1,299.99, SoundLink Max Target $399.99, Osmo Pocket 3 DJI
+  $439.00, INZONE H9 II / KBD-H75 / LinkBuds / WF-1000XM6
+  sale-end rises at Sony-ecosystem merchants, MDR-MV1 B&H
+  $418.00 / Audio46 $419.99 (OOS), MDR-M1 B&H $268.00,
+  AirPods Max 2 NFM $444.51 (OOS), Echo Show 8 / Quest 3S /
+  Series X|S marketplace rows falsified. Falsified (+61
+  KNOWN_BAD; 5 stale-crawl falsified kept unverified, not
+  blocklisted): marketplace sellers behind Walmart / Best Buy /
+  Macy's / Target (Datavision, Ozeal, AnkerDirect, Focus
+  Camera, DataVision, WackyJacky, Spice Mobile + international
+  Tab S10 Lite, ATHQ, Great Office Deals), wrong variants
+  (Pixel Buds 2a Iris x2, AirPods Max 2 Orange, Descent G2
+  Paloma, Lily 2 Classic leather, Era 100 SL White, SRS-XB100
+  Orange, XTREME 4 Blue, Instinct 3 Solar, AW2725DM for
+  AW2725D, Lenovo/IdeaPad wrong MPNs, M650 L for M650),
+  comp/list-price feed rows (ULT Field 5/1 RC Willey,
+  SoundLink Flex Abt, MDR-7506 Abt, Space One Pro Abt),
+  bundle/pre-owned/affiliate rows (Quest 3S EDU bundle,
+  PS5 two-controller, Sleep A30 bundle, Tune Buds 2
+  pre-owned, 140W adapter Amazon-affiliate). Post-rebuild
+  surfaced rows unverified: Legion 5a Lenovo $2,489.99,
+  Space 2 Pro Walmart $314.97, IdeaPad Best Buy $1,129.63.
+  Apple patrol: 47/57 verified at 2026-12-23 price, 0 changes,
+  same 3 delisted, 7 high-end configs unverified; MPN flags
+  unchanged (Magic Keyboard Touch ID MJLY4LL/A $149 live vs
+  pinned MXCK3LL/A; HomePod MDEW4LL/A $349 vs pinned
+  MQJ73LL/A); list-only candidates rechecked (HomeView $299,
+  AirPods 5 Wireless $149, Vision Pro $3,699, Magic Keyboard
+  iPad Pro 11 $299), none added. Next patrol: Sony. MX Master
+  4 hunt stays paused. Price history 52 days / 8,795 points;
+  tests 66 passed.
 - Daily refresh 2026-12-27: 37 price moves after verification
   rebuild (pre-verification 56 moves, 49 over $5), 375 new quotes,
   467 disappeared; snapshot 2,277 offers, 501 models with quotes

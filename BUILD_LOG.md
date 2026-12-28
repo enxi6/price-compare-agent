@@ -12698,3 +12698,94 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier changes,
   no DECISIONS.md changes, no models added, no Amazon touch, no
   spending, no registrations, no purchases.
+
+## 190 — 2026-12-28: Daily refresh — 120 moves, 41 page-confirmed, 66 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,099 raw
+  listings. Final snapshot (after verification rebuild) 2,336
+  offers / 496 models (prev 2,277 / 501); 120 moves, 444 new / 383
+  disappeared quotes; pairs 2,147 -> 2,208. Exclusions (final
+  rebuild): title-mismatch 6,302, known-bad 357, non-us/blocked
+  2,541, marketplace 325, prev-median-sanity 55. Pre-verification
+  diff was 174 moves (158 over $5) — a holiday sale-end wave,
+  mostly Sony/Logitech/Anker rises back to list.
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-27). 12 moves, all sale-end rises: WF-1000XM6 Datavision
+  $248.00 -> $328.00 / Moon Audio $248.00 -> $329.99, LinkBuds
+  Clip Datavision $165.00 -> $228.00, Buds4 Pro White Datavision
+  $189.99 -> $249.99, INZONE H5 Focus $118.00 / Datavision
+  $140.00 -> $178.00, Buds4 Datavision $129.99 -> $179.99,
+  WH-1000XM5 Focus $348.00 -> $398.00, SoundLink Plus Beach
+  $199.00 -> $239.00, LinkBuds Fit Worldwidestereo $198.00 ->
+  $228.00, WH-1000XM6 Audio46 $349.99 -> $379.99, SoundLink Max
+  Beach $289.00 -> $299.00. Verified ranking unchanged: 191
+  models, 212 matched. Site snapshot: 606 models, 2,537 offers,
+  524 models with offers.
+- Browser verification batch (158 rows over $5, six parallel
+  subagents; Walmart rows read via the Walmart connector):
+  41 CONFIRMED, 66 FALSIFIED (+61 KNOWN_BAD; 5 stale-crawl
+  falsified kept unverified, not blocklisted — INZONE E9
+  Audio46, KBD-H75 Focus Camera, MDR-M1 Audio46, G502 Hero and
+  PRO X 2 BrandsMart, where the page crawl predated the sale
+  end and the list price may now be real), 51 UNVERIFIED (many
+  tool-side 429 from parallel opens and Sony-direct 403s; kept
+  in snapshot, not reported as confirmed — a higher unverified
+  count than usual because the move count tripled). Confirmed
+  incl. ULT Tower Max Abt $1,198.00, tactix 8 Tridot $1,299.99,
+  Edge 850 Playtristore $599.99, SoundLink Max Target $399.99,
+  Osmo Pocket 3 DJI $439.00, AirPods Max 2 NFM $444.51 (OOS),
+  MDR-MV1 B&H $418.00 / Audio46 $419.99 (OOS), MDR-M1 B&H
+  $268.00, LinkBuds Clip ListenUp $228.00, ULT Wear $148.00 at
+  B&H / BuyDig / Sweetwater, Pixel Buds Pro 2 B&H $229.99,
+  PlayStation Portal Ourlum $532.26. Falsified: marketplace
+  sellers behind Walmart / Best Buy / Macy's / Target
+  (Datavision, Ozeal, AnkerDirect, Focus Camera, DataVision,
+  WackyJacky, Spice Mobile with an international Tab S10 Lite,
+  ATHQ, Great Office Deals, Electronic Express); wrong
+  variants (Pixel Buds 2a Iris at B&H and Best Buy, AirPods
+  Max 2 Orange, Descent G2 Paloma, Lily 2 Classic leather,
+  Era 100 SL White, SRS-XB100 Orange, XTREME 4 Blue, Instinct
+  3 Solar for AMOLED, AW2725DM for AW2725D, Legion/IdeaPad
+  wrong MPNs, M650 L for M650, LinkBuds Clip /V and INZONE H3
+  black URL variants); comp/list-price feed rows (ULT Field
+  5/1 RC Willey still on sale, SoundLink Flex and MDR-7506 and
+  Space One Pro at Abt, Nordstrom Sony rows still at sale
+  prices on fresh crawls); bundle/pre-owned/affiliate (Quest
+  3S 256GB EDU bundle Knoxlabs, PS5 two-controller Macy's,
+  Sleep A30 Target bundle, Tune Buds 2 pre-owned Plug, 140W
+  adapter Amazon-affiliate Primetechsupport). Post-rebuild
+  surfaced rows unverified: Legion 5a Lenovo $2,489.99, Space
+  2 Pro Walmart $314.97, IdeaPad 5 Best Buy $1,129.63.
+- Lowest-price analysis (final snapshot): 114 models changed
+  lowest price; 20 lost all Meta quotes, 15 gained.
+- Rotation: Apple patrol (subagent, sequential searches, no
+  429). 47/57 verified at exactly the 2026-12-23 price, 0
+  price/stock/delisting changes, same 3 delisted (iPad mini
+  A17 Pro, AirPods 4 ANC, Watch Ultra 3), 7 high-end configs
+  unverified (same set). MPN flags unchanged: Magic Keyboard
+  Touch ID pinned MXCK3LL/A still not live (live MJLY4LL/A
+  $149 InStock), HomePod pinned MQJ73LL/A still not live (live
+  MDEW4LL/A $349). List-only candidates rechecked, none added:
+  HomeView $299, AirPods 5 Wireless $149, Vision Pro $3,699,
+  Magic Keyboard iPad Pro 11 $299. Next patrol: Sony. MX
+  Master 4 retailer hunt stays PAUSED. M6 UPC resolved
+  2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 28 (52 days, 8,795 points,
+  192 models). History tests re-pinned to Dec 28 (coverage end,
+  days, XM5 days_with_data, history_points, matched-snapshot
+  date). Tests 66 passed. Eval: 606 models, 270 verified, 496
+  with quotes, 2,336 suspected (Meta snapshot); site snapshot
+  524 with offers.
+- Watch items: Meta Quest 3s identified endpoint still 404
+  (Beach Camera); Garmin Edge 1050 @ 6ave still 404; Magic
+  Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check; PS5 Pro Macy's UPC decision still awaits user nod;
+  Nothing Headphone (1) Pro catalog naming flag; Insta360 GO
+  3S naming flag; new Macs suspected-only until identified
+  collection reaches them; Logitech MPN flags from 2026-12-26;
+  Hisense QD7 flag from 2026-12-27; 51 unverified feed rows
+  kept in snapshot (above), incl. Sony-direct sale-end rows
+  corroborated only by other merchants.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
