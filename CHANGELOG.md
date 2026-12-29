@@ -71,6 +71,43 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-29: 81 price moves after verification
+  rebuild (pre-verification 129 moves, 115 over $5), 487 new
+  quotes, 525 disappeared; snapshot 2,277 offers, 502 models
+  with quotes (prev 2,336 / 496). Meta sweep 606/606 OK in four
+  parallel shards, 0 failed, 12,114 raw listings. Identified
+  stream: 68 models, 78 offers, 7 skipped (same set), 11 moves,
+  mostly Garmin sale-end +$100 (Edge 1050 Contender/Focus
+  $599.99 -> $699.99, Edge 850 Contender $499.99 -> $599.99,
+  Forerunner 570 42mm Raspberry $449.99 -> $549.99, Instinct 3
+  AMOLED $249.99 -> $349.99, Venu 4 $449.99 -> $549.99) plus
+  Bose Beach Camera rises (QC Ultra 2 $349 -> $369, Ultra Open
+  $269 -> $289, SoundLink Plus $239 -> $249) and WF-1000XM6
+  Moon Audio $329.99 -> $328.00; verified ranking unchanged
+  (191 models, 212 matched). Page verification of 115 rows over
+  $5 in six batches: 45 confirmed, 52 falsified, 18 unverified
+  (kept in snapshot, not confirmed). Confirmed incl. Garmin
+  sale-end rises (Edge 850 $599.99 x3, Edge 1050 $699.99,
+  tactix 8 $1,299.99), Samsung HW-Q990H Lowe's $1,999.99,
+  Odyssey G9 NFM $999.99, Mac mini M6 24GB/512GB NFM $1,198.00,
+  Osmo Pocket 3 B&H $439.00. Falsified (+51 KNOWN_BAD; GoPro
+  HERO13 B&H $499.99 falsified on UPC conflict but kept
+  unverified pending identifier review): marketplace sellers
+  behind Walmart / Best Buy / Macy's (AnkerDirect, SPOGLINK,
+  FrontRow Tech, 6AVE, Focus Camera, Beach Camera, Ozeal,
+  World Wide Stereo, Adorama), wrong variants (Descent G2
+  Paloma, Mk3i 51mm for Mk3 43mm, Forerunner 570 size/color
+  swaps, Venu 3S for Venu 3, Studio Display tilt+height,
+  ZenWiFi BT10 1-pack for 2-pack, Tab S10 FE+ SM-X620 for FE,
+  Xbox Series X Digital White), bundles (Soundcore Boom 2 2x,
+  Space 2 Pro, ULT Field 7 pair). Sony patrol: 16/55 verified
+  fresh, 0 confirmed changes vs 2026-12-24 (Pulse Elite/Explore
+  $149, Access Controller $89 unchanged; Sony Direct still
+  showing sale prices on Dec 25-26 crawls, unlike retailers);
+  list-only candidates rechecked (WH-CH730N $98, COLLEXION
+  Platinum $498, DualSense LE variants), none added. Next
+  patrol: Nintendo. MX Master 4 hunt stays paused. Price
+  history 53 days / 8,986 points; tests 66 passed.
 - Daily refresh 2026-12-28: 120 price moves after verification
   rebuild (pre-verification 174 moves, 158 over $5 — holiday
   sale-end wave), 444 new quotes, 383 disappeared; snapshot

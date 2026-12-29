@@ -12789,3 +12789,92 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 191 — 2026-12-29: Daily refresh — 81 moves, 45 page-confirmed, 52 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards; 12,114 raw
+  listings. Final snapshot (after verification rebuild) 2,277
+  offers / 502 models (prev 2,336 / 496); 81 moves, 487 new / 525
+  disappeared quotes; pairs 2,208 -> 2,170. Exclusions (final
+  rebuild): title-mismatch 6,307, known-bad 403, non-us/blocked
+  2,566, marketplace 308, prev-median-sanity 60. Pre-verification
+  diff was 129 moves (115 over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set as
+  2026-12-28; first collect run was killed by SIGTERM at ~10 min
+  with no file written, rerun detached completed). 11 moves:
+  Garmin sale-end +$100 (Edge 1050 Contender/Focus $599.99 ->
+  $699.99, Edge 850 Contender $499.99 -> $599.99, Forerunner 570
+  42mm Raspberry Recovery For Athletes $449.99 -> $549.99,
+  Instinct 3 AMOLED 45mm $249.99 -> $349.99, Venu 4 45mm
+  $449.99 -> $549.99), Edge 1050 Beach $679.99 -> $699.99, Bose
+  Beach Camera QC Ultra 2 $349 -> $369 / Ultra Open $269 -> $289
+  / SoundLink Plus $239 -> $249, WF-1000XM6 Moon Audio $329.99
+  -> $328.00. Verified ranking unchanged: 191 models, 212
+  matched. Site snapshot: 606 models, 2,477 offers, 527 models
+  with offers.
+- Browser verification batch (115 rows over $5, six parallel
+  subagents; Walmart rows via Walmart connector): 45 CONFIRMED,
+  52 FALSIFIED (+51 KNOWN_BAD; GoPro HERO13 B&H $499.99 falsified
+  on UPC conflict — page UPC 810116381616 is Scuba CHDHX-131-RW
+  vs pinned CHDHX-131-TH / 810116381821 — kept unverified in
+  snapshot pending identifier review, not blocklisted), 18
+  UNVERIFIED (kept, not reported as confirmed; incl. 1 stale
+  crawl Crutchfield Edge 840). Confirmed incl. Edge 850
+  $599.99 at Eriksbikeshop/Playtrisarasota/Wheelandsprocket,
+  Edge 1050 Garmin/Gearwest $699.99, tactix 8 Unchartedsupplyco
+  $1,299.99, HW-Q990H Lowe's $1,999.99, Odyssey G9 G91F NFM
+  $999.99, Mac mini M6 24GB/512GB NFM $1,198.00, Osmo Pocket 3
+  B&H $439.00, INZONE E9 Macy's $148.00, MDR-MV1 Pro Audio
+  Design $419.99. Falsified: marketplace sellers behind Walmart
+  / Best Buy / Macy's (AnkerDirect, SPOGLINK, Hooray Store,
+  Hidden Path, FrontRow Tech, 6AVE, Focus Camera, Certified
+  Brands, Beach Camera, PC Heaven, antonline, EXPO PLANET,
+  CM Products, Sport AI, Ozeal, World Wide Stereo, Adorama,
+  Global Mobiles); wrong variants (Descent G2 Paloma x2, Mk3i
+  51mm for Mk3 43mm Scheels $1,599.99, Forerunner 570 size/color
+  swaps, Venu 3S for Venu 3, tactix 8 51mm Solar variant URL,
+  Studio Display tilt+height MFEW4LL/A, Falchion White, Strix
+  Scope NX Storm/Black swaps, ZenWiFi BT10 1-pack x2, Tab S10
+  FE+ SM-X620 x2, WH-1000XM6 Platinum Silver URL, G515 GL
+  Linear, Wolverine V3 Pro 8K, Legion CTO, Keychron K2M-O3Z,
+  vivoactive 6 Pink, Nest Hub Chalk, K950 Spanish/Raw White,
+  Xbox Series X Digital White / Series S Region Free);
+  bundles (Boom 2 2x $279.98, Space 2 Pro +4 GO, ULT Field 7
+  pair $696).
+- Lowest-price analysis (final snapshot): 120 models changed
+  lowest price; 19 lost all Meta quotes, 25 gained.
+- Rotation: Sony patrol (subagent). Coverage 16/55 verified fresh
+  (PlayStation Direct crawled today: PS5 Pro $899, Slim 1TB
+  $649, Digital $599, DualSense White $74, Edge $199, Portal
+  $249, Access $89, Pulse Elite/Explore Midnight Black $149,
+  Pulse White $99; Sony Direct Dec 25-26 crawls: WH-1000XM6
+  $348, WF-1000XM6 $248 silver proxy, WF-C710N $78, ULT Field 1
+  $79.99, Bar 7 $619.99, Bar 9 $1,499.99 list), 39 unverified,
+  no delisting confirmed, 0 confirmed changes vs 2026-12-24.
+  Sony Direct had not reverted sale prices as of Dec 25-26
+  crawls (retailers had); WH-CH720N Pink back to $179.99 list
+  suggests $78 sale ended, Black unconfirmed. List-only
+  candidates: WH-CH730N $98, 1000X COLLEXION Platinum $498,
+  Bar 5 $249.99 OOS (stale), DualSense LE variants $64-$84;
+  INZONE M10S II / Bar System 6 unverified. None added. Next
+  patrol: Nintendo. MX Master 4 retailer hunt stays PAUSED. M6
+  UPC resolved 2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 29 (53 days, 8,986 points,
+  192 models). History tests re-pinned to Dec 29 (coverage end,
+  days, XM5 days_with_data, history_points, matched-snapshot
+  date). Tests 66 passed. Eval: 606 models, 270 verified, 502
+  with quotes, 2,277 suspected (Meta snapshot); site snapshot
+  527 with offers.
+- Watch items: Meta Quest 3s identified endpoint still 404
+  (Beach Camera); Garmin Edge 1050 @ 6ave still 404; Magic
+  Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check; PS5 Pro Macy's UPC decision still awaits user nod;
+  Nothing Headphone (1) Pro catalog naming flag; Insta360 GO 3S
+  naming flag; new Macs suspected-only until identified
+  collection reaches them; Logitech MPN flags from 2026-12-26;
+  Hisense QD7 flag from 2026-12-27; GoPro HERO13 B&H UPC
+  conflict flag (above); 18 unverified feed rows kept in
+  snapshot.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
