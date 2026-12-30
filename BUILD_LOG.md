@@ -12878,3 +12878,59 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 192 — 2026-12-30: Daily refresh — 65 moves, 25 page-confirmed, 14 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards. Final
+  snapshot (after verification rebuild) 2,318 offers / 495 models
+  (prev 2,277 / 502); 65 moves, 396 new / 363 disappeared quotes;
+  pairs 2,170 -> 2,203. Pre-verification diff was 77 moves (60
+  over $5).
+- Identified stream: 68 models, 78 offers, 7 skipped (same set;
+  first run hit the 900 s timeout with no file, second run was
+  killed by a service restart, third detached run completed).
+  0 moves, 0 new, 0 disappeared. Verified ranking unchanged:
+  191 models, 212 matched. Site snapshot: 606 models, 2,525
+  offers, 525 models with offers.
+- Browser verification batch (60 rows over $5, three parallel
+  subagents; Walmart rows via Walmart connector): 25 CONFIRMED,
+  14 FALSIFIED (+14 KNOWN_BAD), 21 UNVERIFIED (kept in snapshot,
+  not confirmed; incl. browser.open 429 rate-limit rows not
+  retried). Confirmed incl. Garmin sale-end rises continuing
+  (Edge 1050 $699.99, Edge 850 $599.99, Enduro 3 $799.99-$899.99,
+  Venu X1 Bass Pro $699.99, Edge 1040 Solar Kohl's $749.99),
+  Lenovo Legion 5a $2,066.99, DJI Neo 2 B&H $259.00, Sony INZONE
+  H9 Unique Photo $199.00, Corsair rises (K65 Pro Mini $149.99,
+  HS80 Max $149.99) and K70 Pro TKL $119.99, ASUS RT-BE92U
+  $289.99 (out of stock). Falsified: marketplace sellers behind
+  Walmart/Best Buy (Eternal Photo, Delight Tech, Chuanyue,
+  AVC Photo, WackyJacky, Yasin Retailers, antonline, HotDeals,
+  Platinum Supply Group), wrong variant (Mac mini M6 B&H $799 is
+  16GB/256GB, Shokz OpenDots 2 Grey not Black), bundle (JBL
+  PartyBox 520 + cover at Macy's), non-US (Easyourlife GBP/EU
+  listing, Galaxy Tab S10 Lite International Version).
+- Rotation: Nintendo patrol. Coverage 16/18 verified fresh on
+  nintendo.com US product pages, 0 price changes vs 2026-12-25,
+  no delistings; Switch Lite Turquoise JSON-LD flipped
+  InStock -> OutOfStock (unconfirmed, JSON-LD has flipped both
+  ways). List-only candidates unchanged, none added. Next
+  patrol: Logitech. MX Master 4 retailer hunt stays PAUSED.
+  M6 UPC resolved 2026-11-07. DualSense White UPC: no new
+  evidence.
+- Price history: rebuild added Dec 30 (54 days, 9,177 points,
+  192 models). History tests re-pinned to Dec 30 (coverage end,
+  days, XM5 days_with_data, history_points, matched-snapshot
+  date). Tests 66 passed. Eval: 606 models, 270 verified, 495
+  with quotes, 2,318 suspected (Meta snapshot); site snapshot
+  525 with offers.
+- Watch items: Meta Quest 3s identified endpoint still 404
+  (Beach Camera); Garmin Edge 1050 @ 6ave still 404; Magic
+  Keyboard Touch ID + HomePod 2 MPN flags await identifier
+  re-check; PS5 Pro Macy's UPC decision still awaits user nod;
+  Logitech MPN flags from 2026-12-26; Hisense QD7 flag from
+  2026-12-27; GoPro HERO13 B&H UPC conflict flag; 21 unverified
+  feed rows kept in snapshot (incl. Sony WH-CH520 Target
+  suspect bundle slug).
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.

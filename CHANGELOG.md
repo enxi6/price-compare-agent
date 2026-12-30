@@ -71,6 +71,24 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-30: 65 price moves after verification
+  rebuild (pre-verification 77 moves, 60 over $5), 396 new
+  quotes, 363 disappeared; snapshot 2,318 offers, 495 models
+  with quotes (prev 2,277 / 502). Meta sweep 606/606 OK in four
+  parallel shards, 0 failed. Identified stream: 68 models, 78
+  offers, 7 skipped (same set), 0 moves; verified ranking
+  unchanged (191 models, 212 matched). Page verification of 60
+  rows over $5 in three batches: 25 confirmed, 14 falsified
+  (+14 KNOWN_BAD), 21 unverified (kept in snapshot, not
+  confirmed). Confirmed incl. Garmin sale-end rises (Edge 1050
+  $699.99, Edge 850 $599.99, Enduro 3 $799.99-$899.99, Venu X1
+  $699.99), Lenovo Legion 5a $2,066.99, DJI Neo 2 B&H $259.00,
+  Sony INZONE H9 $199.00. Falsified: marketplace sellers behind
+  Walmart/Best Buy, wrong variants (Mac mini M6 B&H $799 is
+  16GB/256GB), a bundle, non-US listings. Nintendo patrol:
+  16/18 verified, 0 price changes vs 2026-12-25, no delistings,
+  candidates list-only, none added. Price history extended to
+  54 days / 9,177 points. Tests 66 passed.
 - Daily refresh 2026-12-29: 81 price moves after verification
   rebuild (pre-verification 129 moves, 115 over $5), 487 new
   quotes, 525 disappeared; snapshot 2,277 offers, 502 models
