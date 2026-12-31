@@ -71,6 +71,36 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2026-12-31: 38 price moves after verification
+  rebuild (pre-verification 51 moves, 41 over $5), 304 new
+  quotes, 311 disappeared; snapshot 2,313 offers, 496 models
+  with quotes (prev 2,318 / 495). Meta sweep 606/606 OK in four
+  parallel shards, 0 failed, 12,113 raw listings. Identified
+  stream: 62 models, 67 offers, 18 skipped (11 extra skips were
+  HTTP 429 rate-limits, logged not worked around; missing models
+  fall back to their previous identified quotes in the merge),
+  4 moves (HyperX Alloy Rise 75 $99.99 -> $169.99, QuadCast 2 S
+  $199.99 -> $159.99, Bose SoundLink Flex 2 $119 -> $159,
+  SoundLink Max $299 -> $275); verified ranking unchanged
+  (191 models, 212 matched). Page verification of 41 rows over
+  $5 in three batches: 19 confirmed, 16 falsified
+  (+16 KNOWN_BAD), 6 unverified (kept in snapshot, not
+  confirmed). Confirmed incl. ThinkPad T16 Gen 4 B&H $1,899,
+  Mac Studio M5 Max Costco $2,249.99 (out of stock), ROG Strix
+  OLED XG27ACDMS ASUS $649, Garmin Edge 540/840 Abt $349.99 /
+  $449.99, Bose Soundbar 600 $369 at Beach Camera/BuyDig,
+  Surface Thunderbolt 4 Dock Microsoft $234.99 / Antonline
+  $195. Falsified: marketplace sellers behind Walmart/Best Buy/
+  Bloomingdale's, wrong model (MSI MAG 321UPD IPS for 321UP
+  QD-OLED, Pulsefire mouse for Cloud Alpha headset), a bundle,
+  Crowns-only redemption pricing, stale feed prices. Logitech
+  patrol: 39/42 verified at logitech.com US, holiday direct
+  sale ended (MX Anywhere 3S $69.99 -> $89.99 sold out, MX
+  Vertical $99.99 -> $119.99, G305 $29.99 -> $59.99, PRO X TKL
+  -> $219.99, Astro A50 X $299.99 -> $349.99; MX Master 4
+  Graphite $119.99 in stock unchanged), candidates list-only,
+  none added. Price history extended to 55 days / 9,368
+  points. Tests 66 passed.
 - Daily refresh 2026-12-30: 65 price moves after verification
   rebuild (pre-verification 77 moves, 60 over $5), 396 new
   quotes, 363 disappeared; snapshot 2,318 offers, 495 models

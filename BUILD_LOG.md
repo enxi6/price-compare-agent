@@ -12934,3 +12934,76 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 193 — 2026-12-31: Daily refresh — 38 moves, 19 page-confirmed, 16 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards, 12,113
+  raw listings. Final snapshot (after verification rebuild)
+  2,313 offers / 496 models (prev 2,318 / 495); 38 moves, 304
+  new / 311 disappeared quotes; pairs 2,203 -> 2,196.
+  Pre-verification diff was 51 moves (41 over $5). Exclusions
+  (final rebuild): title-mismatch 6,305, known-bad 377,
+  non-us/blocked 2,550, marketplace 302, prev-median-sanity 67.
+- Identified stream: 62 models, 67 offers, 18 skipped. The 11
+  extra skips vs the usual 7 were HTTP 429 rate-limits (Golf+
+  VR, JustPressPlay, Focus Camera, ListenUp, Moon Audio,
+  ShopCGX, Beach Camera, Heart Rate Monitors USA, Recovery For
+  Athletes, CompTechDirect, Expercom, Audio46) — logged, not
+  worked around; the merge falls back to each missing model's
+  previous identified quotes, so the verified ranking is
+  unchanged: 191 models, 212 matched. 4 moves: HyperX Alloy
+  Rise 75 $99.99 -> $169.99, QuadCast 2 S $199.99 -> $159.99,
+  Bose SoundLink Flex 2 Beach $119 -> $159, SoundLink Max
+  Beach $299 -> $275. Site snapshot: 606 models, 2,519 offers,
+  524 models with offers.
+- Browser verification batch (41 rows over $5, three parallel
+  subagents; Walmart rows via Walmart connector): 19 CONFIRMED,
+  16 FALSIFIED (+16 KNOWN_BAD), 6 UNVERIFIED (kept in snapshot,
+  not confirmed). Confirmed incl. ThinkPad T16 Gen 4 B&H
+  $1,899.00, Mac Studio M5 Max 36GB/512GB Costco $2,249.99
+  (out of stock), ROG Strix OLED XG27ACDMS ASUS $649.00,
+  MDR-MV1 Guitar Center $418.00, Edge 540/840 Abt
+  $349.99/$449.99, Bose Soundbar 600 $369.00 x2, Surface Dock
+  Microsoft $234.99 / Antonline $195.00, HyperX rises/falls
+  matching the identified stream. Falsified: marketplace
+  sellers behind Walmart (Lagselectronics, Cowboy Joe's,
+  Daily Spirit Deals, Al's Variety bundle, IOT Warehouse,
+  HP-via-Walmart, The Deal Source), Best Buy (Video & Audio
+  Center, IPC-STORE) and Bloomingdale's; wrong model (MSI
+  MAG 321UPD IPS $501.44 for 321UP QD-OLED, Pulsefire Haste 2
+  mouse for Cloud Alpha headset); DraftKings Crowns-only
+  $679; stale feed prices (Macy's Xbox $758.99 vs page
+  $754.99, Joy-Con grip $33.99 vs $39.88, LinkBuds Fit Macy's
+  $198 vs $228). Post-rebuild surfaced rows unverified:
+  QuadCast 2 Walmart $116.90, Xbox Series S Macy's $819.99 /
+  Walmart $699.90.
+- Rotation: Logitech patrol (subagent, logitech.com US).
+  Coverage 39/42 (36 in stock, 2 sold out, 1 not available;
+  K380 original, PRO X3 Black, Zone Vibe 125 absent). Holiday
+  direct sale ended: MX Anywhere 3S $69.99 -> $89.99 sold out,
+  MX Vertical $99.99 -> $119.99, G502 HERO $39.99 -> $49.99,
+  G305 $29.99 -> $59.99, PRO X TKL -> $219.99, Astro A50 X
+  $299.99 -> $349.99; MX Master 4 Graphite $119.99 in stock,
+  Brio 500 $99.99 unchanged. G915 X pair back in index with
+  live PDPs; G502 X Plus/Lightspeed HERO 44K-refresh MPN flags
+  stand. List-only candidates noted, none added. Next patrol:
+  small brands. MX Master 4 retailer hunt stays PAUSED. M6 UPC
+  resolved 2026-11-07. DualSense White UPC: no new evidence.
+- Price history: rebuild added Dec 31 (55 days, 9,368 points,
+  192 models). History tests re-pinned to Dec 31 (coverage
+  end, days, XM5 days_with_data, history_points). Tests 66
+  passed. Eval: 606 models, 270 verified, 496 with quotes,
+  2,313 suspected (Meta snapshot); site snapshot 524 with
+  offers.
+- Watch items: identified-stream 429 skips today (11 merchants,
+  above) — watch whether they clear tomorrow; Meta Quest 3s
+  identified endpoint still 404 (Beach Camera); Garmin Edge
+  1050 @ 6ave still 404; Magic Keyboard Touch ID + HomePod 2
+  MPN flags await identifier re-check; PS5 Pro Macy's UPC
+  decision still awaits user nod; Logitech MPN flags from
+  2026-12-26 stand; Hisense QD7 flag from 2026-12-27; GoPro
+  HERO13 B&H UPC conflict flag; 6 unverified feed rows kept in
+  snapshot.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
