@@ -71,6 +71,38 @@ releases; breaking changes are called out in the release notes.
   Verified 257 → 256; ranking 194 → 193 and matched 215 → 214
   (the B&H $89.99 row that had matched under the wrong UPC
   dropped out — the false match being removed, not a regression).
+- Daily refresh 2027-01-01: 59 price moves after verification
+  rebuild (pre-verification 88 moves, 68 over $5), 413 new
+  quotes, 392 disappeared; snapshot 2,331 offers, 499 models
+  with quotes (prev 2,313 / 496). Meta sweep 606/606 OK in four
+  parallel shards, 0 failed, 12,113 raw listings. Identified
+  stream: 53 models, 55 offers, 30 skipped (26 HTTP 429
+  rate-limits, logged not worked around; missing models fall
+  back to their previous identified quotes in the merge),
+  5 moves, all Keychron sale-end rises (K2 Max Banana $86.24
+  -> $114.99, K2 HE Special $111.99 -> $139.99, Q1 Max Carbon
+  $203.99 -> $229.99, K8 Ultra 8K $107.99 -> $119.99, B40
+  $42.49 -> $49.99); verified ranking unchanged (191 models,
+  212 matched). Page verification of 68 rows over $5 in four
+  batches: 22 confirmed, 33 falsified (+33 KNOWN_BAD), 13
+  unverified (kept in snapshot, not confirmed). Confirmed
+  incl. LG OLED C6 65 B&H $1,599.99 (holiday price ended),
+  Legion 5a B&H $1,799.99, Sony ULT Tower 10 Best Buy
+  $1,199.99, ZenWiFi BT10 2-pack B&H $799.99, Forerunner 970
+  Fleet Feet $749.99, DJI Osmo Pocket 3 $439, Kindle 16GB
+  Best Buy $119.99, Echo Time Target $199.99, Surface Dock
+  Target $198.99. Falsified: marketplace sellers behind
+  Walmart/Best Buy, wrong variant/config/color (Keychron
+  switch/color variants x6, Bose QC Ultra 2 Midnight Violet,
+  tactix 8 51mm Solar, Switch OLED White, Tab S11 256GB),
+  non-US (HiCart Lebanon, Solaris Japan), stale/list feed
+  prices. Small-brands patrol: 28/34 verified, 13 confirmed
+  sale-end rises (Shokz line, Insta360 X5 $549.99 / X6
+  $699.99, LG C6 Best Buy $1,599.99, GoPro LIT Hero $269.99,
+  Sonos Era 100 $219, Skullcandy Crusher Evo $209.99 / ANC 2
+  $239.99, Nothing Headphone (1) Pro $399, WHOOP Peak
+  $239/yr), candidates list-only, none added. Price history
+  extended to 56 days / 9,559 points. Tests 66 passed.
 - Daily refresh 2026-12-31: 38 price moves after verification
   rebuild (pre-verification 51 moves, 41 over $5), 304 new
   quotes, 311 disappeared; snapshot 2,313 offers, 496 models

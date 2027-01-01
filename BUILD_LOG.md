@@ -13007,3 +13007,81 @@ why, and how it turned out — recorded truthfully, including ugly numbers.
 - Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
   changes, no DECISIONS.md changes, no models added, no Amazon
   touch, no spending, no registrations, no purchases.
+
+## 194 — 2027-01-01: Daily refresh — 59 moves, 22 page-confirmed, 33 falsified, ranking unchanged (191)
+
+- Meta sweep 606/606 OK, 0 failed, four parallel shards, 12,113
+  raw listings. Final snapshot (after verification rebuild)
+  2,331 offers / 499 models (prev 2,313 / 496); 59 moves, 413
+  new / 392 disappeared quotes; pairs 2,196 -> 2,217.
+  Pre-verification diff was 88 moves (68 over $5). Exclusions
+  (final rebuild): title-mismatch 6,277, known-bad 408,
+  non-us/blocked 2,518, marketplace 309, prev-median-sanity 68.
+- Identified stream: 53 models, 55 offers, 30 skipped. 26 of
+  the skips were HTTP 429 rate-limits (up from 11 extra on
+  2026-12-31) — logged, not worked around; the merge falls
+  back to each missing model's previous identified quotes, so
+  the verified ranking is unchanged: 191 models, 212 matched.
+  5 moves, all Keychron sale-end rises: K2 Max Banana $86.24
+  -> $114.99, K2 HE Special $111.99 -> $139.99, Q1 Max Carbon
+  $203.99 -> $229.99, K8 Ultra 8K $107.99 -> $119.99, B40
+  $42.49 -> $49.99. Site snapshot: 606 models, 2,530 offers,
+  523 models with offers.
+- Browser verification batch (68 rows over $5, four parallel
+  subagents; Walmart rows via Walmart connector): 22 CONFIRMED,
+  33 FALSIFIED (+33 KNOWN_BAD), 13 UNVERIFIED (kept in
+  snapshot, not confirmed; incl. Sam's Club Studio Display
+  $3,599 robot-check block, feed title suggests XDR nano
+  variant). Confirmed incl. LG OLED C6 65 B&H $1,599.99,
+  Legion 5a B&H $1,799.99, Sony ULT Tower 10 Best Buy
+  $1,199.99, ZenWiFi BT10 2-pack B&H $799.99, RT-BE86U B&H
+  $299.99, Forerunner 970 Fleet Feet $749.99, DJI Osmo Pocket
+  3 $439.00, Kindle 16GB Best Buy $119.99, Kindle Colorsoft
+  Target $229.99, Echo Time Target $199.99, Fire TV Stick 4K
+  Max Abt $84.99, Surface Thunderbolt 4 Dock Target $198.99,
+  Razer Viper V3 Pro XoticPC $129.00, WHOOP Peak Best Buy
+  $239.00, PRO X TKL B&H $189.99. Falsified: marketplace
+  sellers behind Walmart (6AVE, Walts TV, Digitalonline365
+  bundle, antonline, Choice Electronics, Daily Spirit Deals,
+  Southeast Wholesale) and Best Buy (Michael Electronics 2,
+  JAZZER SHACK x2, AnkerDirect, HP Inc, Beach Camera); wrong
+  variant/config/color (Keychron switch/color x6, Bose QC
+  Ultra 2 Midnight Violet, tactix 8 51mm Solar, Lily 2
+  Classic leather, Switch OLED White, Tab S11 256GB, Kindle
+  Scribe Graphite no-front-light, ZenWiFi BT10 1-pack, LG C6
+  + 5-year coverage bundle, MX Brio Black); non-US (HiCart
+  Lebanon, Solaris Japan import); stale/list feed prices
+  (JBL Vibe Buds 2 list $64.95 vs sale $39.95, Xbox Elite 2
+  feed $159.99 vs page $199.99, Xbox Series S Macy's feed
+  $763.99 vs page $760.99).
+- Rotation: small-brands patrol (subagent, official US pages,
+  sequential opens). Coverage 28/34 price-verified (up from
+  13/34 on 2026-12-27, no 429). 13 confirmed sale-end rises,
+  0 stock flips: Shokz OpenRun Air 2 $129.95, OpenDots Air
+  $129.95, OpenRun Gray $99.95, OpenFit 2 SE Costco $149.99;
+  Insta360 X5 $549.99, X6 $699.99; Nothing Headphone (1) Pro
+  $399; LG C6 Best Buy $1,599.99; GoPro LIT Hero $269.99;
+  Sonos Era 100 $219; Skullcandy Crusher Evo $209.99,
+  Crusher ANC 2 $239.99; WHOOP Peak $239/yr. List-only
+  candidates noted, none added. Next patrol: Apple. MX Master
+  4 retailer hunt stays PAUSED. M6 UPC resolved 2026-11-07.
+  DualSense White UPC: no new evidence.
+- Price history: rebuild added Jan 1 (56 days, 9,559 points,
+  192 models). History tests re-pinned to Jan 1 (coverage
+  end, days, XM5 days_with_data, history_points). Tests 66
+  passed. Eval: 606 models, 270 verified, 499 with quotes,
+  2,331 suspected (Meta snapshot); site snapshot 523 with
+  offers.
+- Watch items: identified-stream 429 skips worsening (26
+  today) — watch whether they clear; Meta Quest 3s identified
+  endpoint still 404 (Beach Camera); Garmin Edge 1050 @ 6ave
+  connection closed today (was 404); Magic Keyboard Touch ID
+  + HomePod 2 MPN flags await identifier re-check; PS5 Pro
+  Macy's UPC decision still awaits user nod; Logitech MPN
+  flags from 2026-12-26 stand; Hisense QD7 flag from
+  2026-12-27 (patrol: exact model still not found, delisting
+  possible); GoPro HERO13 B&H UPC conflict flag; 13 unverified
+  feed rows kept in snapshot.
+- Kindle pin unchanged (B0CFPL6CFY). No catalog identifier
+  changes, no DECISIONS.md changes, no models added, no Amazon
+  touch, no spending, no registrations, no purchases.
